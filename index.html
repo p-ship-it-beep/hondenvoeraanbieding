@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
+  <link rel="preload" as="image" href="/img/hero-honden-1280.webp" type="image/webp" fetchpriority="high"
+        imagesrcset="/img/hero-honden-800.webp 800w, /img/hero-honden-1280.webp 1280w, /img/hero-honden-1672.webp 1672w" imagesizes="100vw"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>HondenvoerDeal.nl – Beste hondenvoer aanbiedingen per merk</title>
   <meta name="description" content="Vergelijk de beste hondenvoer aanbiedingen van grote dierenwinkels. Kies je merk en vind direct de scherpste kortingen op Royal Canin, Hill's, Purina en meer." />
@@ -51,26 +53,58 @@
     .header-nav a{color:rgba(255,255,255,.85);text-decoration:none;font-size:14px;font-weight:600}
     .header-nav a:hover{color:var(--wit)}
 
-    /* HERO */
-    .hero{background:linear-gradient(135deg,var(--groen) 0%,var(--groen-mid) 100%);padding:48px 20px 76px;text-align:center}
-    .hero h1{font-size:clamp(28px,5vw,48px);font-weight:900;color:var(--wit);line-height:1.08;margin-bottom:12px;letter-spacing:-1px}
-    .hero h1 em{color:var(--groen-licht);font-style:normal}
-    .hero p{color:rgba(255,255,255,.85);font-size:16px;max-width:520px;margin:0 auto 26px;line-height:1.6}
-    .stats{display:flex;justify-content:center;gap:36px;flex-wrap:wrap}
-    .stat{color:var(--wit);text-align:center}
-    .stat-num{font-size:28px;font-weight:900;color:var(--groen-licht);display:block;letter-spacing:-0.5px}
-    .stat-label{font-size:12px;opacity:.8;letter-spacing:.5px;text-transform:uppercase}
+    .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
-    /* MERK KIEZER */
-    .kiezer-wrap{max-width:700px;margin:-36px auto 0;padding:0 20px;position:relative;z-index:10}
-    .kiezer-box{background:var(--wit);border-radius:18px;padding:22px;box-shadow:0 16px 48px rgba(45,90,39,.18);border:1px solid var(--rand)}
-    .kiezer-label{font-size:12px;font-weight:800;color:var(--grijs);letter-spacing:1px;text-transform:uppercase;margin-bottom:10px;display:block}
-    .kiezer-select-wrap{display:flex;gap:10px}
-    .kiezer-select{flex:1;font:600 16px 'DM Sans',sans-serif;color:var(--tekst);background:var(--groen-ultra);border:2px solid var(--rand);border-radius:12px;padding:14px 18px;cursor:pointer}
-    .kiezer-select:focus{outline:none;border-color:var(--groen-mid)}
-    .kiezer-btn{background:var(--groen);color:var(--wit);border:none;border-radius:12px;padding:14px 24px;font:800 15px 'DM Sans',sans-serif;cursor:pointer;white-space:nowrap}
-    .kiezer-btn:hover{background:var(--groen-mid)}
-    @media(max-width:520px){.kiezer-select-wrap{flex-direction:column}.header-nav{display:none}}
+    /* HERO MET FOTO: tekst linksonder op het gras, zodat de koppen van de honden vrij blijven */
+    .hero{position:relative;height:clamp(480px,46vw,620px);overflow:hidden;background:#3d6b34}
+    .hero-foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+    .hero::after{content:'';position:absolute;inset:0;pointer-events:none;
+      background:linear-gradient(to top,rgba(13,30,10,.9) 0%,rgba(13,30,10,.62) 30%,rgba(13,30,10,0) 60%)}
+    .hero-inhoud{position:absolute;left:0;right:0;bottom:0;z-index:1;max-width:1100px;margin:0 auto;padding:0 20px 30px}
+    .hero h1{font-size:clamp(30px,4.2vw,50px);font-weight:900;color:var(--wit);line-height:1.04;letter-spacing:-1px;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+    .hero h1 em{color:#a9e08f;font-style:normal}
+    .hero p{color:rgba(255,255,255,.92);font-size:17px;max-width:560px;margin:10px 0 18px;line-height:1.5;text-shadow:0 1px 8px rgba(0,0,0,.45)}
+    .kiezer{display:flex;gap:8px;max-width:560px;background:var(--wit);padding:7px;border-radius:16px;box-shadow:0 14px 40px rgba(0,0,0,.28)}
+    .kiezer-select{flex:1;min-width:0;font:600 16px 'DM Sans',sans-serif;color:var(--tekst);background:var(--groen-ultra);border:2px solid transparent;border-radius:11px;padding:13px 16px;cursor:pointer}
+    .kiezer-select:focus{outline:none;border-color:var(--groen-licht)}
+    .kiezer-btn{background:var(--oranje);color:var(--wit);border:none;border-radius:11px;padding:13px 22px;font:800 15px 'DM Sans',sans-serif;cursor:pointer;white-space:nowrap}
+    .kiezer-btn:hover{background:#d4631c}
+    .stats{display:flex;gap:20px;flex-wrap:wrap;margin-top:14px}
+    .stat{color:rgba(255,255,255,.85);font-size:14px;text-shadow:0 1px 6px rgba(0,0,0,.4)}
+    .stat-num{font-weight:900;color:var(--wit);margin-right:5px}
+    .stat-label{text-transform:lowercase}
+
+    @media(max-width:640px){
+      .header-nav{display:none}
+      .hero{height:auto;background:var(--groen)}
+      .hero-foto{position:relative;display:block;height:240px}
+      .hero::after{display:none}
+      .hero-inhoud{position:static;padding:22px 20px 26px}
+      .hero h1,.hero p{text-shadow:none}
+      .kiezer{flex-direction:column}
+    }
+
+    /* BLOG UITGELICHT */
+    .blog-uitgelicht{margin-top:44px}
+    .blog-kop{display:flex;align-items:baseline;gap:16px}
+    .blog-kop .sectie-titel{flex:1}
+    .blog-alle{font-size:14px;font-weight:800;color:var(--groen);text-decoration:none;white-space:nowrap;margin-bottom:18px}
+    .blog-alle:hover{text-decoration:underline}
+    .blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .blog-tegel{background:var(--wit);border:1px solid var(--rand);border-radius:18px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s}
+    .blog-tegel:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(45,90,39,.16)}
+    .blog-foto{position:relative;aspect-ratio:16/9;background:var(--groen-pale)}
+    .blog-foto img{width:100%;height:100%;object-fit:cover;display:block}
+    .blog-label{position:absolute;left:12px;top:12px;background:var(--wit);color:var(--groen);font-size:11px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;padding:5px 10px;border-radius:20px}
+    .blog-tekst{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+    .blog-titel{font-size:18px;font-weight:800;line-height:1.25;color:var(--tekst)}
+    .blog-intro{font-size:14px;color:var(--grijs);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+    .blog-meta{margin-top:auto;padding-top:6px;display:flex;justify-content:space-between;font-size:13px;color:var(--grijs)}
+    .blog-meta strong{color:var(--groen);font-weight:800}
+    @media(max-width:860px){
+      .blog-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+      .blog-tegel{scroll-snap-align:start}
+    }
 
     /* SECTIES */
     .sectie{max-width:1100px;margin:56px auto 0;padding:0 20px}
@@ -149,28 +183,41 @@
 </header>
 
 <section class="hero">
-  <h1>Kies je merk,<br>vind de <em>beste prijs</em></h1>
-  <p>Wij vergelijken elke dag de prijzen van online dierenwinkels. Kies je hondenvoermerk en zie direct waar je het voordeligst koopt.</p>
-  <div class="stats">
-<!--STATS:START-->
-    <div class="stat"><span class="stat-num">Dagelijks</span><span class="stat-label">Bijgewerkt</span></div>
-<!--STATS:END-->
-  </div>
-</section>
-
-<div class="kiezer-wrap">
-  <div class="kiezer-box">
-    <label class="kiezer-label" for="merkSelect">Kies een merk</label>
-    <div class="kiezer-select-wrap">
+  <img class="hero-foto"
+       src="/img/hero-honden-1280.webp"
+       srcset="/img/hero-honden-800.webp 800w, /img/hero-honden-1280.webp 1280w, /img/hero-honden-1672.webp 1672w"
+       sizes="100vw" width="1672" height="941" fetchpriority="high" decoding="async"
+       alt="Vrolijke honden rennen samen over een grasveld in de zon">
+  <div class="hero-inhoud">
+    <h1>Kies je merk,<br>vind de <em>beste prijs</em></h1>
+    <p>Wij vergelijken elke dag de prijzen van online dierenwinkels. Kies je hondenvoermerk en zie direct waar je het voordeligst koopt.</p>
+    <div class="kiezer">
+      <label class="sr-only" for="merkSelect">Kies een merk</label>
       <select class="kiezer-select" id="merkSelect">
-        <option value="">— Selecteer een merk —</option>
+        <option value="">Kies een merk…</option>
 <!--OPTIES:START-->
 <!--OPTIES:END-->
       </select>
       <button class="kiezer-btn" id="gaNaar">Bekijk prijzen →</button>
     </div>
+    <div class="stats">
+<!--STATS:START-->
+      <div class="stat"><span class="stat-num">Dagelijks</span><span class="stat-label">Bijgewerkt</span></div>
+<!--STATS:END-->
+    </div>
   </div>
-</div>
+</section>
+
+<section class="sectie blog-uitgelicht">
+  <div class="blog-kop">
+    <p class="sectie-titel">Uit onze blog</p>
+    <a class="blog-alle" href="/blog.html">Alle artikelen →</a>
+  </div>
+  <div class="blog-grid">
+<!--BLOG:START-->
+<!--BLOG:END-->
+  </div>
+</section>
 
 <section class="sectie" id="merken">
   <p class="sectie-titel">Merken met actuele prijzen</p>

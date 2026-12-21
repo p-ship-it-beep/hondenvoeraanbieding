@@ -43,3 +43,8 @@
   from = "/:merk"
   to = "/subpage.html"
   status = 200
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"

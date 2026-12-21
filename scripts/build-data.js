@@ -73,6 +73,33 @@ function dealKaart(d) {
     </a>`;
 }
 
+// Blogberichten die op de voorpagina uitgelicht worden. Titel, intro, foto en leestijd komen
+// uit het blogbestand zelf; hier alleen de keuze en het label.
+const UITGELICHT = [
+  { bestand: "besparen-op-hondenvoer.html", label: "Bespaartips" },
+  { bestand: "welk-hondenvoer-is-het-beste.html", label: "Gids" },
+  { bestand: "royal-canin-vs-hills.html", label: "Vergelijking" },
+];
+
+function blogTegel({ bestand, label }) {
+  const html = fs.readFileSync(path.join(ROOT, "blog", bestand), "utf8");
+  const metaInhoud = naam => (html.match(new RegExp(`<meta[^>]*(?:name|property)="${naam}"[^>]*content="([^"]*)"`, "i")) || [])[1] || "";
+  const titel = ((html.match(/<title>([^<]*)<\/title>/i) || [])[1] || "").replace(/\s*\|\s*HondenvoerDeal\.nl\s*$/i, "").trim();
+  const intro = metaInhoud("description");
+  // Unsplash-foto kleiner opvragen voor de tegel
+  const foto = metaInhoud("og:image").replace(/([?&])w=\d+/, "$1w=640").replace(/([?&])h=\d+/, "$1h=360");
+  const woorden = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ").replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
+  const minuten = Math.max(2, Math.round(woorden / 200));
+  return `    <a class="blog-tegel" href="/blog/${bestand}">
+      <span class="blog-foto">${foto ? `<img src="${esc(foto)}" alt="" decoding="async" width="640" height="360">` : ""}<span class="blog-label">${esc(label)}</span></span>
+      <span class="blog-tekst">
+        <span class="blog-titel">${esc(titel)}</span>
+        <span class="blog-intro">${esc(intro)}</span>
+        <span class="blog-meta"><span>${minuten} min lezen</span><strong>Lees meer →</strong></span>
+      </span>
+    </a>`;
+}
+
 async function main() {
   const t0 = Date.now();
   const { deals, debugInfo, stats } = await haalAlleDeals({ timeoutMs: 180000 });
@@ -150,6 +177,7 @@ async function main() {
     <div class="stat"><span class="stat-num">${merken.length}</span><span class="stat-label">Merken</span></div>
     <div class="stat"><span class="stat-num">${winkels.length}</span><span class="stat-label">${winkels.length === 1 ? "Winkel" : "Winkels"}</span></div>`);
   index = vervangBlok(index, "WINKELS", esc(winkels.join(" · ")));
+  index = vervangBlok(index, "BLOG", UITGELICHT.map(blogTegel).join("\n"));
   fs.writeFileSync(path.join(ROOT, "index.html"), index);
 
   let sub = fs.readFileSync(path.join(ROOT, "subpage.html"), "utf8");
