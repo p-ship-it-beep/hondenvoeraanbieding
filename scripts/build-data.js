@@ -32,6 +32,7 @@ const slim = d => ({
   prijs: d.prijs, prijsOud: d.prijsOud, korting: d.korting, besparing: d.besparing,
   afbeelding: d.afbeelding, url: d.url, gratis_verzending: d.gratis_verzending,
   product: d.product, productNaam: d.productNaam,
+  ...(d.ean ? { ean: d.ean } : {}), // om de productkoppeling te kunnen controleren
 });
 
 function vervangBlok(html, naam, inhoud) {
