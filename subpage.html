@@ -327,9 +327,12 @@
       .replace(/^-+|-+$/g,'');
   }
   function detectKg(naam) {
+    // Multipacks: "2 x 15 kg", "2x15kg", "24x400g", "12 x 400 g"
+    const mp = naam.match(/(\d+)\s*x\s*(\d+[,.]?\d*)\s*(kg|g|gr|gram)\b/i);
+    if (mp) { const w = parseFloat(mp[2].replace(',','.')); return parseInt(mp[1]) * (/^k/i.test(mp[3]) ? w : w/1000); }
     const m = naam.match(/(\d+[,.]?\d*)\s*kg/i);
     if (m) return parseFloat(m[1].replace(',','.'));
-    const g = naam.match(/(\d+)\s*g\b/i);
+    const g = naam.match(/(\d+)\s*(g|gr|gram)\b/i);
     if (g) return parseInt(g[1])/1000;
     return null;
   }
@@ -346,10 +349,11 @@
   function groeperNaarProducten(deals) {
     const groepen = new Map();
     for (const d of deals) {
-      const slug = slugify(d.naam);
+      // d.product koppelt hetzelfde product bij verschillende winkels (zie lib/producten.js)
+      const slug = d.product || slugify(d.naam);
       if (!groepen.has(slug)) {
         groepen.set(slug, {
-          slug, naam: d.naam, merk: d.merk, merkNaam: d.merkNaam,
+          slug, naam: d.productNaam || d.naam, merk: d.merk, merkNaam: d.merkNaam,
           textuur: d.textuur, fase: d.fase, graanvrij: d.graanvrij, biologisch: d.biologisch,
           afbeelding: d.afbeelding,
           bestePrijs: parseFloat(d.prijs), besteDeal: d, winkels: []
@@ -476,7 +480,7 @@
       const logo = MERKLOGOS[p.merk] || { bg:'var(--groen)', color:'#fff', text:(p.merkNaam||'').toUpperCase() };
       const foto = p.afbeelding || `${ph}${encodeURIComponent(p.merkNaam||p.naam)}`;
       const kp   = kpLabel(p.bestePrijs, p.naam);
-      const n    = p.winkels.length;
+      const n    = new Set(p.winkels.map(w => w.winkel)).size;
 
       return `
       <div class="deal-card" style="animation-delay:${i*0.04}s"

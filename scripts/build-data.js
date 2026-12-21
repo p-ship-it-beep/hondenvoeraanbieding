@@ -10,6 +10,7 @@
 const fs = require("fs");
 const path = require("path");
 const { haalAlleDeals, MERK_NAMEN, POPULARITEIT } = require("../lib/feeds");
+const { koppelProducten } = require("../lib/producten");
 
 const ROOT = path.join(__dirname, "..");
 const DATA = path.join(ROOT, "data");
@@ -30,6 +31,7 @@ const slim = d => ({
   textuur: d.textuur, fase: d.fase, graanvrij: d.graanvrij, biologisch: d.biologisch,
   prijs: d.prijs, prijsOud: d.prijsOud, korting: d.korting, besparing: d.besparing,
   afbeelding: d.afbeelding, url: d.url, gratis_verzending: d.gratis_verzending,
+  product: d.product, productNaam: d.productNaam,
 });
 
 function vervangBlok(html, naam, inhoud) {
@@ -81,12 +83,18 @@ async function main() {
     process.exit(1);
   }
 
-  // Groeperen per merk
+  // Groeperen per merk, en per merk hetzelfde product bij verschillende winkels koppelen
   const perMerk = new Map();
   for (const d of deals) {
     if (!perMerk.has(d.merk)) perMerk.set(d.merk, []);
     perMerk.get(d.merk).push(d);
   }
+  let productenTotaal = 0, inMeerdereWinkels = 0;
+  for (const lijst of perMerk.values()) {
+    const r = koppelProducten(lijst);
+    productenTotaal += r.groepen; inMeerdereWinkels += r.samengevoegd;
+  }
+  console.log(`Productkoppeling: ${deals.length} aanbiedingen → ${productenTotaal} producten, ${inMeerdereWinkels} bij meerdere winkels`);
 
   fs.rmSync(DATA, { recursive: true, force: true });
   fs.mkdirSync(path.join(DATA, "merk"), { recursive: true });
@@ -96,7 +104,7 @@ async function main() {
   const merken = [...perMerk.entries()].map(([slug, lijst]) => ({
     slug,
     naam: MERK_NAMEN[slug] || lijst[0].merkNaam || slug,
-    aantal: lijst.length,
+    aantal: new Set(lijst.map(d => d.product)).size,
     maxKorting: Math.max(...lijst.map(d => d.korting)),
     // "vanaf" op basis van voer; alleen snacks als het merk niets anders heeft
     vanaf: Math.min(...(lijst.some(d => d.textuur !== "snacks") ? lijst.filter(d => d.textuur !== "snacks") : lijst).map(d => +d.prijs)),
@@ -137,7 +145,7 @@ async function main() {
     ? `  <section class="topdeals-sectie">\n  <p class="sectie-titel">Hoogste kortingen van vandaag</p>\n  <div class="topdeals-grid">\n${topDeals.map(dealKaart).join("\n")}\n  </div>\n  </section>`
     : "");
   index = vervangBlok(index, "OPTIES", opNaam.map(m => `        <option value="${m.slug}">${esc(m.naam)}</option>`).join("\n"));
-  index = vervangBlok(index, "STATS", `    <div class="stat"><span class="stat-num">${deals.length.toLocaleString("nl-NL")}</span><span class="stat-label">Producten</span></div>
+  index = vervangBlok(index, "STATS", `    <div class="stat"><span class="stat-num">${productenTotaal.toLocaleString("nl-NL")}</span><span class="stat-label">Producten</span></div>
     <div class="stat"><span class="stat-num">${merken.length}</span><span class="stat-label">Merken</span></div>
     <div class="stat"><span class="stat-num">${winkels.length}</span><span class="stat-label">${winkels.length === 1 ? "Winkel" : "Winkels"}</span></div>`);
   index = vervangBlok(index, "WINKELS", esc(winkels.join(" · ")));
@@ -150,7 +158,7 @@ async function main() {
   sub = vervangBlok(sub, "OPTIES", opNaam.map(m => `          <option value="${m.slug}">${esc(m.naam)}</option>`).join("\n"));
   fs.writeFileSync(path.join(ROOT, "subpage.html"), sub);
 
-  console.log(`Klaar: ${deals.length} producten, ${merken.length} merken, ${winkels.length} winkels in ${((Date.now() - t0) / 1000).toFixed(1)}s`);
+  console.log(`Klaar: ${deals.length} aanbiedingen, ${merken.length} merken, ${winkels.length} winkels in ${((Date.now() - t0) / 1000).toFixed(1)}s`);
   if (onbekend.length) console.log("Meest voorkomende onbekende merken:", onbekend.slice(0, 15).map(([k, n]) => `${k} (${n})`).join(", "));
 }
 

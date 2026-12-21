@@ -165,9 +165,12 @@
   }
 
   function detectKg(naam) {
+    // Multipacks: "2 x 15 kg", "2x15kg", "24x400g", "12 x 400 g"
+    const mp = naam.match(/(\d+)\s*x\s*(\d+[,.]?\d*)\s*(kg|g|gr|gram)\b/i);
+    if (mp) { const w = parseFloat(mp[2].replace(',','.')); return parseInt(mp[1]) * (/^k/i.test(mp[3]) ? w : w/1000); }
     const m = naam.match(/(\d+[,.]?\d*)\s*kg/i);
     if (m) return parseFloat(m[1].replace(',','.'));
-    const g = naam.match(/(\d+)\s*g\b/i);
+    const g = naam.match(/(\d+)\s*(g|gr|gram)\b/i);
     if (g) return parseInt(g[1])/1000;
     return null;
   }
@@ -192,14 +195,17 @@
       if (res.status === 404) { renderNietGevonden(); return; }
       const data = await res.json();
       if (data.naam) merkNaam = data.naam;
-      const deals = (data.deals || []).filter(d => slugify(d.naam) === productSlug);
+      // d.product koppelt hetzelfde product bij verschillende winkels; oude links op naam blijven werken
+      let deals = (data.deals || []).filter(d => d.product === productSlug);
+      if (deals.length === 0) deals = (data.deals || []).filter(d => slugify(d.naam) === productSlug);
 
       if (deals.length === 0) {
         renderNietGevonden();
         return;
       }
 
-      const ref = deals[0];
+      const basis = deals.find(d => d.afbeelding) || deals[0];
+      const ref = { ...basis, naam: basis.productNaam || basis.naam };
       const winkels = [...deals].sort((a,b) => parseFloat(a.prijs) - parseFloat(b.prijs));
       renderProduct(ref, winkels);
     } catch(e) {
@@ -264,14 +270,17 @@
       <div class="vergelijk-wrap">
         <h2 class="vergelijk-kop">Prijsvergelijking (${winkels.length} ${winkels.length===1?'winkel':'winkels'})</h2>
         ${winkels.map((w,i) => {
-          const vkp = kpLabel(w.prijs, ref.naam);
+          const vkp = kpLabel(w.prijs, w.naam || ref.naam);
           const isBeste = i === 0;
+          // Toon de naam bij de winkel als die afwijkt, zodat je ziet dat het hetzelfde product is
+          const eigenNaam = w.naam && w.naam !== ref.naam ? w.naam : '';
           return `
           <a class="verg-rij${isBeste?' beste':''}" href="${w.url}" target="_blank" rel="noopener sponsored">
             <span class="verg-positie">${i===0?'🏆':i+1}</span>
             <div class="verg-winkel-info">
               ${isBeste?'<span class="verg-beste-badge">BESTE PRIJS</span>':''}
               <p class="verg-winkel-naam">${w.winkelnaam}</p>
+              ${eigenNaam?`<p class="verg-winkel-sub">${eigenNaam}</p>`:''}
               ${vkp?`<p class="verg-winkel-sub">${vkp}</p>`:''}
             </div>
             <div class="verg-prijs-blok">
