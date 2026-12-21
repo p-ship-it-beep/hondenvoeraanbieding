@@ -31,7 +31,9 @@ async function haal(url, timeoutMs = 30000) {
   return res.text();
 }
 
-const locs = xml => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].trim());
+// XML-entiteiten in de sitemap ombuigen ("kip-&amp;-lam" → "kip-&-lam"), anders 404
+const locs = xml => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].trim()
+  .replace(/&amp;/g, "&").replace(/&apos;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">"));
 const meta = (html, prop) => {
   const m = html.match(new RegExp(`<meta[^>]*(?:property|name)="${prop}"[^>]*content="([^"]*)"`, "i"))
          || html.match(new RegExp(`<meta[^>]*content="([^"]*)"[^>]*(?:property|name)="${prop}"`, "i"));
