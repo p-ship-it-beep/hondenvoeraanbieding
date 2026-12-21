@@ -88,6 +88,11 @@
     .verg-btn:hover{background:var(--groen-mid)}
     .verg-beste-badge{background:var(--groen);color:#fff;font-size:10px;font-weight:700;padding:2px 8px;border-radius:8px;display:inline-block;margin-bottom:3px;letter-spacing:.5px}
     @media(max-width:520px){.verg-rij{flex-wrap:wrap;gap:10px}.verg-btn{width:100%;justify-content:center}}
+    /* Amazon: alleen een zoeklink, zonder prijs (prijzen mogen alleen uit de Amazon-API komen) */
+    .verg-rij.amazon-rij{border-style:dashed;background:transparent}
+    .verg-rij.amazon-rij .verg-positie{font-size:18px}
+    .verg-btn.verg-btn-licht{background:var(--wit);color:var(--groen);border:2px solid var(--groen)}
+    .verg-rij.amazon-rij:hover .verg-btn-licht{background:var(--groen-pale)}
 
     /* TERUG LINK */
     .terug-link{max-width:960px;margin:0 auto 20px;padding:0 20px}
@@ -139,6 +144,8 @@
     <a href="/over-ons.html" style="color:rgba(255,255,255,.75);text-decoration:none;font-size:13px">ℹ️ Over ons</a>
   </nav>
   <p style="margin-top:10px;font-size:11px">Deze site bevat affiliate links. Bij aankoop ontvangen wij een kleine commissie — zonder extra kosten voor jou.</p>
+<!--AMAZON:START-->
+<!--AMAZON:END-->
 </footer>
 
 <script>
@@ -178,6 +185,17 @@
     const kg = detectKg(naam);
     if (!kg||kg<=0) return '';
     return `€${(parseFloat(prijs)/kg).toFixed(2).replace('.',',')}/kg`;
+  }
+
+  // Amazon.nl Partnerprogramma: de build zet de partnertag (AMAZON_TAG) in de footer.
+  // Zonder tag geen Amazon-link.
+  const AMAZON_TAG = document.querySelector('[data-amazon-tag]')?.dataset.amazonTag || '';
+  function amazonZoekLink(zoek) {
+    if (!/hond|dog|puppy/i.test(zoek)) zoek += ' hond';
+    return `https://www.amazon.nl/s?k=${encodeURIComponent(zoek)}&tag=${encodeURIComponent(AMAZON_TAG)}`;
+  }
+  function escAttr(s) {
+    return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
   }
 
   // URL: /:merk/product/:slug
@@ -291,6 +309,15 @@
             <span class="verg-btn">Bekijk →</span>
           </a>`;
         }).join('')}
+        ${AMAZON_TAG ? `
+          <a class="verg-rij amazon-rij" href="${escAttr(amazonZoekLink(ref.naam))}" target="_blank" rel="noopener sponsored nofollow">
+            <span class="verg-positie">🔎</span>
+            <div class="verg-winkel-info">
+              <p class="verg-winkel-naam">Ook bij Amazon.nl</p>
+              <p class="verg-winkel-sub">Zoek dit product op Amazon. De prijs en levertijd zie je daar.</p>
+            </div>
+            <span class="verg-btn verg-btn-licht">Zoek op Amazon →</span>
+          </a>` : ''}
       </div>
 
       <div class="terug-link">
@@ -310,6 +337,7 @@
         <span class="laden-icon">🔍</span>
         <p>Dit product is helaas niet meer beschikbaar of de aanbieding is verlopen.</p>
         <p style="margin-top:16px"><a href="/${merkSlug}/" style="color:var(--groen-mid);font-weight:600">← Bekijk alle ${merkNaam} producten</a></p>
+        ${AMAZON_TAG && productSlug ? `<p style="margin-top:8px"><a href="${escAttr(amazonZoekLink(productSlug.replace(/-/g,' ')))}" target="_blank" rel="noopener sponsored nofollow" style="color:var(--groen-mid);font-weight:600">Zoek dit product op Amazon.nl →</a></p>` : ''}
       </div>`;
   }
 

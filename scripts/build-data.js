@@ -5,7 +5,8 @@
 //   data/merk/<slug>.json     alle producten van één merk (subpagina's, productpagina's)
 //   data/top-deals.json       hoogste kortingen
 //   data/build-rapport.json   per feed: status, regels, deals; plus onbekende merken
-// En vult de voorpagina (index.html) en het merkmenu (subpage.html) met de merken die nu producten hebben.
+// En vult de voorpagina (index.html) en het merkmenu (subpage.html) met de merken die nu producten hebben,
+// en zet de Amazon-partnertag (AMAZON_TAG) in de footer van index.html, subpage.html en product.html.
 
 const fs = require("fs");
 const path = require("path");
@@ -40,6 +41,18 @@ function vervangBlok(html, naam, inhoud) {
   if (!re.test(html)) throw new Error(`Markering ${naam} niet gevonden`);
   return html.replace(re, `$1\n${inhoud}\n$2`);
 }
+
+// Amazon.nl Partnerprogramma. Met AMAZON_TAG (bijv. "hondenvoerdeal-21") krijgen de merk- en
+// productpagina's een zoeklink naar Amazon, zonder prijs, en zet de footer de verplichte melding.
+// De pagina's lezen de tag uit data-amazon-tag. Zonder tag: geen links en geen melding.
+const AMAZON_TAG = (() => {
+  const tag = (process.env.AMAZON_TAG || "").trim();
+  if (tag && !/^[\w-]{3,40}$/.test(tag)) { console.warn(`AMAZON_TAG "${tag}" lijkt geen partnertag, Amazon-links staan uit`); return ""; }
+  return tag;
+})();
+const AMAZON_BLOK = AMAZON_TAG
+  ? `  <p class="amazon-melding" data-amazon-tag="${AMAZON_TAG}" style="font-size:11px">Als Amazon-partner verdien ik aan gekwalificeerde aankopen.</p>`
+  : "";
 
 // Logo's met witte letters krijgen een eigen achtergrondkleur (logos/achtergrond.json)
 const LOGO_ACHTERGROND = (() => {
@@ -178,6 +191,7 @@ async function main() {
     <div class="stat"><span class="stat-num">${winkels.length}</span><span class="stat-label">${winkels.length === 1 ? "Winkel" : "Winkels"}</span></div>`);
   index = vervangBlok(index, "WINKELS", esc(winkels.join(" · ")));
   index = vervangBlok(index, "BLOG", UITGELICHT.map(blogTegel).join("\n"));
+  index = vervangBlok(index, "AMAZON", AMAZON_BLOK);
   fs.writeFileSync(path.join(ROOT, "index.html"), index);
 
   let sub = fs.readFileSync(path.join(ROOT, "subpage.html"), "utf8");
@@ -185,7 +199,12 @@ async function main() {
   sub = vervangBlok(sub, "WINKELFILTER", winkelSlugs.map(([slug, naam]) =>
     `      <button class="fbtn" data-winkel="${slug}">${esc(naam)}</button>`).join("\n"));
   sub = vervangBlok(sub, "OPTIES", opNaam.map(m => `          <option value="${m.slug}">${esc(m.naam)}</option>`).join("\n"));
+  sub = vervangBlok(sub, "AMAZON", AMAZON_BLOK);
   fs.writeFileSync(path.join(ROOT, "subpage.html"), sub);
+
+  const productPagina = path.join(ROOT, "product.html");
+  fs.writeFileSync(productPagina, vervangBlok(fs.readFileSync(productPagina, "utf8"), "AMAZON", AMAZON_BLOK));
+  console.log(AMAZON_TAG ? `Amazon: zoeklinks aan met tag ${AMAZON_TAG}` : "Amazon: uit (geen AMAZON_TAG)");
 
   console.log(`Klaar: ${deals.length} aanbiedingen, ${merken.length} merken, ${winkels.length} winkels in ${((Date.now() - t0) / 1000).toFixed(1)}s`);
   if (onbekend.length) console.log("Meest voorkomende onbekende merken:", onbekend.slice(0, 15).map(([k, n]) => `${k} (${n})`).join(", "));

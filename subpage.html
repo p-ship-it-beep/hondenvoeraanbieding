@@ -113,6 +113,15 @@
     .geen-resultaten{text-align:center;padding:60px 20px}
     .geen-resultaten p{color:var(--grijs);font-size:16px;line-height:2.2}
 
+    /* AMAZON: zoeklink zonder prijs, onder de producten */
+    .amazon-balk{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px;padding:18px 22px;border:2px dashed var(--rand);border-radius:14px;color:var(--tekst);text-decoration:none;transition:border-color .2s}
+    .amazon-balk[hidden]{display:none}
+    .amazon-balk:hover{border-color:var(--groen-mid)}
+    .amazon-balk-tekst strong{display:block;font-size:15px}
+    .amazon-balk-tekst span{font-size:13px;color:var(--grijs)}
+    .amazon-balk-knop{background:var(--wit);color:var(--groen);border:2px solid var(--groen);border-radius:8px;padding:9px 16px;font-size:13px;font-weight:700;white-space:nowrap}
+    .amazon-balk:hover .amazon-balk-knop{background:var(--groen-pale)}
+
     /* MODAL */
     .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:500;display:none;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(4px)}
     .modal-overlay.open{display:flex}
@@ -256,6 +265,10 @@
     <p>🐶 Geen aanbiedingen gevonden voor deze combinatie.<br>
     <a href="/" style="color:var(--groen-mid);font-weight:600">← Terug naar alle merken</a></p>
   </div>
+  <a class="amazon-balk" id="amazon-balk" hidden target="_blank" rel="noopener sponsored nofollow">
+    <span class="amazon-balk-tekst"><strong id="amazon-balk-titel">Ook kijken op Amazon.nl?</strong><span>De prijs en levertijd zie je bij Amazon.</span></span>
+    <span class="amazon-balk-knop">Zoek op Amazon →</span>
+  </a>
 </div>
 
 <!-- MODAL -->
@@ -275,6 +288,8 @@
     <a href="/over-ons.html" style="color:rgba(255,255,255,.75);text-decoration:none;font-size:13px">ℹ️ Over ons</a>
   </nav>
   <p style="margin-top:10px;font-size:11px">Deze site bevat affiliate links. Bij aankoop ontvangen wij een kleine commissie — zonder extra kosten voor jou.</p>
+<!--AMAZON:START-->
+<!--AMAZON:END-->
 </footer>
 
 <script>
@@ -421,6 +436,22 @@
     bindFilter('filter-bijzonder','bijzonder');
     bindFilter('filter-winkel','winkel');
     document.getElementById('sortering').addEventListener('change', renderProducten);
+    toonAmazon(merkNaam);
+  }
+
+  // ── AMAZON ──
+  // Amazon.nl Partnerprogramma: de build zet de partnertag (AMAZON_TAG) in de footer.
+  // Alleen een zoeklink, zonder prijs. Zonder tag blijft de balk verborgen.
+  function toonAmazon(merkNaam) {
+    const tag = document.querySelector('[data-amazon-tag]')?.dataset.amazonTag;
+    if (!tag || !merkNaam) return;
+    const soort = { droogvoer:'hondenbrokken', natvoer:'natvoer hond', snacks:'hondensnacks' }[soortSlug] || 'hondenvoer';
+    const fase  = faseSlug && faseSlug !== 'adult' ? ' ' + faseSlug : '';
+    const zoek  = `${merkNaam} ${soort}${fase}`;
+    const balk  = document.getElementById('amazon-balk');
+    balk.href = `https://www.amazon.nl/s?k=${encodeURIComponent(zoek)}&tag=${encodeURIComponent(tag)}`;
+    document.getElementById('amazon-balk-titel').textContent = `Ook kijken op Amazon.nl? Zoek ${merkNaam} ${soort}${fase}`;
+    balk.hidden = false;
   }
 
   // ── LADEN ──
@@ -511,7 +542,7 @@
             ${kp?`<span class="kiloprijs">${kp}</span>`:''}
           </div>
           <button class="deal-btn" onclick="event.stopPropagation();window.location.href='/${p.merk}/product/${p.slug}/'">
-            Vergelijk prijzen →
+            Vergelijk prijzen
           </button>
         </div>
         <div class="card-footer">
