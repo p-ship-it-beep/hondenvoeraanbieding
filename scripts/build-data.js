@@ -98,7 +98,8 @@ async function main() {
     naam: MERK_NAMEN[slug] || lijst[0].merkNaam || slug,
     aantal: lijst.length,
     maxKorting: Math.max(...lijst.map(d => d.korting)),
-    vanaf: Math.min(...lijst.map(d => +d.prijs)),
+    // "vanaf" op basis van voer; alleen snacks als het merk niets anders heeft
+    vanaf: Math.min(...(lijst.some(d => d.textuur !== "snacks") ? lijst.filter(d => d.textuur !== "snacks") : lijst).map(d => +d.prijs)),
     winkels: [...new Set(lijst.map(d => d.winkelnaam))],
     logo: logoPad(slug),
   })).sort((a, b) => rang(a.slug) - rang(b.slug) || b.aantal - a.aantal);
@@ -123,11 +124,19 @@ async function main() {
   // ── Voorpagina en merkmenu vullen ──
   const winkels = [...new Set(deals.map(d => d.winkelnaam))];
   let index = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
-  index = vervangBlok(index, "MERKEN", merken.map((m, i) => merkKaart(m, i)).join("\n"));
+  // De 30 populairste merken als kaart, de rest als compacte lijst (A-Z)
+  const KAARTEN = 30;
+  const opNaam = [...merken].sort((a, b) => a.naam.localeCompare(b.naam, "nl"));
+  index = vervangBlok(index, "MERKEN", merken.slice(0, KAARTEN).map((m, i) => merkKaart(m, i)).join("\n"));
+  const rest = merken.slice(KAARTEN).sort((a, b) => a.naam.localeCompare(b.naam, "nl"));
+  index = vervangBlok(index, "MEERMERKEN", rest.length
+    ? `  <p class="sectie-titel meer-titel">Nog ${rest.length} merken</p>\n  <div class="merken-rest">\n${rest.map(m =>
+        `    <a href="/${m.slug}/">${esc(m.naam)} <span>${m.aantal}</span></a>`).join("\n")}\n  </div>`
+    : "");
   index = vervangBlok(index, "TOPDEALS", topDeals.length
     ? `  <section class="topdeals-sectie">\n  <p class="sectie-titel">Hoogste kortingen van vandaag</p>\n  <div class="topdeals-grid">\n${topDeals.map(dealKaart).join("\n")}\n  </div>\n  </section>`
     : "");
-  index = vervangBlok(index, "OPTIES", merken.map(m => `        <option value="${m.slug}">${esc(m.naam)}</option>`).join("\n"));
+  index = vervangBlok(index, "OPTIES", opNaam.map(m => `        <option value="${m.slug}">${esc(m.naam)}</option>`).join("\n"));
   index = vervangBlok(index, "STATS", `    <div class="stat"><span class="stat-num">${deals.length.toLocaleString("nl-NL")}</span><span class="stat-label">Producten</span></div>
     <div class="stat"><span class="stat-num">${merken.length}</span><span class="stat-label">Merken</span></div>
     <div class="stat"><span class="stat-num">${winkels.length}</span><span class="stat-label">${winkels.length === 1 ? "Winkel" : "Winkels"}</span></div>`);
@@ -135,7 +144,7 @@ async function main() {
   fs.writeFileSync(path.join(ROOT, "index.html"), index);
 
   let sub = fs.readFileSync(path.join(ROOT, "subpage.html"), "utf8");
-  sub = vervangBlok(sub, "OPTIES", merken.map(m => `          <option value="${m.slug}">${esc(m.naam)}</option>`).join("\n"));
+  sub = vervangBlok(sub, "OPTIES", opNaam.map(m => `          <option value="${m.slug}">${esc(m.naam)}</option>`).join("\n"));
   fs.writeFileSync(path.join(ROOT, "subpage.html"), sub);
 
   console.log(`Klaar: ${deals.length} producten, ${merken.length} merken, ${winkels.length} winkels in ${((Date.now() - t0) / 1000).toFixed(1)}s`);
