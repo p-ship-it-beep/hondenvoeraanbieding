@@ -106,7 +106,7 @@ async function main() {
 
   for (const [slug, lijst] of perMerk) {
     fs.writeFileSync(path.join(DATA, "merk", `${slug}.json`),
-      JSON.stringify({ merk: slug, naam: MERK_NAMEN[slug] || slug, bijgewerkt, deals: lijst.map(slim) }));
+      JSON.stringify({ merk: slug, naam: MERK_NAMEN[slug] || lijst[0].merkNaam || slug, bijgewerkt, deals: lijst.map(slim) }));
   }
   fs.writeFileSync(path.join(DATA, "merken.json"), JSON.stringify({ bijgewerkt, merken }));
 
@@ -144,6 +144,9 @@ async function main() {
   fs.writeFileSync(path.join(ROOT, "index.html"), index);
 
   let sub = fs.readFileSync(path.join(ROOT, "subpage.html"), "utf8");
+  const winkelSlugs = [...new Map(deals.map(d => [d.winkel, d.winkelnaam])).entries()];
+  sub = vervangBlok(sub, "WINKELFILTER", winkelSlugs.map(([slug, naam]) =>
+    `      <button class="fbtn" data-winkel="${slug}">${esc(naam)}</button>`).join("\n"));
   sub = vervangBlok(sub, "OPTIES", opNaam.map(m => `          <option value="${m.slug}">${esc(m.naam)}</option>`).join("\n"));
   fs.writeFileSync(path.join(ROOT, "subpage.html"), sub);
 

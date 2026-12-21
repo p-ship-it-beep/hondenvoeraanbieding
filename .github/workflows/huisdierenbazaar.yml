@@ -1,0 +1,52 @@
+name: Huisdierenbazaar producten
+
+# Elke nacht om 03:00 UTC, vóór de dagelijkse Netlify-build van 05:00 UTC.
+# Handmatig starten kan via Actions → Huisdierenbazaar producten → Run workflow.
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+    inputs:
+      max_paginas:
+        description: "Maximaal aantal productpagina's in deze run"
+        default: "400"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: huisdierenbazaar
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Producten ophalen
+        run: node scripts/crawl-huisdierenbazaar.js
+        env:
+          MAX_PAGINAS: ${{ github.event.inputs.max_paginas || '400' }}
+          MAX_MINUTEN: "55"
+
+      - name: Wijzigingen opslaan
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add extern/huisdierenbazaar.json
+          if git diff --cached --quiet; then
+            echo "Geen wijzigingen"
+            exit 0
+          fi
+          # Geplande runs: geen eigen deploy, de Netlify-build van 05:00 neemt het mee.
+          # Handmatige runs: direct deployen.
+          if [ "${{ github.event_name }}" = "schedule" ]; then SKIP=" [skip netlify]"; else SKIP=""; fi
+          git commit -m "Huisdierenbazaar: producten bijgewerkt${SKIP}"
+          git pull --rebase origin main
+          git push origin HEAD:main

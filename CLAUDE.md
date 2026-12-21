@@ -15,4 +15,5 @@ This repo is connected to GitHub (`p-ship-it-beep/hondenvoeraanbieding`, branch 
 - If no feed returns any product the build fails on purpose, so Netlify keeps the previous deploy live.
 - `netlify/functions/dagelijkse-update.js` is a scheduled function (05:00 UTC) that POSTs to `BUILD_HOOK_URL` to refresh prices daily.
 - `netlify/functions/deals.js` is only a live diagnostic (`?debug=1`); pages do not use it.
+- Shops without an affiliate feed are crawled separately: `scripts/crawl-huisdierenbazaar.js` runs nightly as a GitHub Action (`.github/workflows/huisdierenbazaar.yml`, 03:00 UTC, max 400 pages, 2 s apart) and commits `extern/huisdierenbazaar.json`. `lib/feeds.js` reads it as a `bestand` feed, takes brands from the file (`merkenUitFeed`) and adds UTM tags to the links.
 - Brand recognition: `MERK_MAP` / `MERK_NAMEN` / `POPULARITEIT` in `lib/feeds.js`. Logos live in `logos/<slug>.(svg|png|webp)`; brands without a logo get a text tile. `logos/achtergrond.json` sets a background colour for logos with white lettering.
