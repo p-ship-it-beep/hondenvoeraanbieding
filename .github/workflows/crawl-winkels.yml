@@ -1,0 +1,72 @@
+name: Winkels crawlen
+
+# Winkels zonder affiliate feed: elke nacht om 03:00 UTC, vóór de Netlify-build van 05:00 UTC.
+# Handmatig starten kan via Actions → Winkels crawlen → Run workflow.
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+    inputs:
+      winkel:
+        description: "Alleen deze winkel (leeg = alle)"
+        default: ""
+      max_paginas:
+        description: "Maximaal aantal productpagina's per winkel (leeg = standaard)"
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      matrix:
+        winkel: [huisdierenbazaar, pharmapets]
+    steps:
+      - name: Overslaan als een andere winkel gekozen is
+        id: kies
+        run: |
+          if [ -n "${{ github.event.inputs.winkel }}" ] && [ "${{ github.event.inputs.winkel }}" != "${{ matrix.winkel }}" ]; then
+            echo "doen=nee" >> "$GITHUB_OUTPUT"
+          else
+            echo "doen=ja" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.kies.outputs.doen == 'ja'
+
+      - uses: actions/setup-node@v4
+        if: steps.kies.outputs.doen == 'ja'
+        with:
+          node-version: "22"
+
+      - name: Producten ophalen
+        if: steps.kies.outputs.doen == 'ja'
+        run: node scripts/crawl-winkel.js ${{ matrix.winkel }}
+        env:
+          MAX_PAGINAS: ${{ github.event.inputs.max_paginas }}
+          MAX_MINUTEN: "55"
+
+      - name: Wijzigingen opslaan
+        if: steps.kies.outputs.doen == 'ja'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add extern/${{ matrix.winkel }}.json
+          if git diff --cached --quiet; then
+            echo "Geen wijzigingen"
+            exit 0
+          fi
+          # Geplande runs: geen eigen deploy, de Netlify-build van 05:00 neemt het mee.
+          # Handmatige runs: direct deployen.
+          if [ "${{ github.event_name }}" = "schedule" ]; then SKIP=" [skip netlify]"; else SKIP=""; fi
+          git commit -m "${{ matrix.winkel }}: producten bijgewerkt${SKIP}"
+          # Beide winkels draaien tegelijk; bij een gelijktijdige push opnieuw proberen
+          for poging in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((poging * 10))
+          done
+          exit 1

@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-21T10:42:23.203Z",
+ "bijgewerkt": "2026-12-21T11:55:46.025Z",
  "producten": {
   "https://huisdierenbazaar.nl/acana-adult-large-breed-dog-17-kg": {
    "naam": "Acana Adult Large Breed Dog 17 kg",
@@ -209,6 +209,14 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_mini_sensitive_lamb_1_33ff.jpg",
    "gecontroleerd": "2026-12-21T10:41:38.537Z"
   },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-mobility-fish-delicacy-low-grain-2-kg": {
+   "naam": "Amanova Dog Adult Mobility Fish Delicacy Low Grain 2 kg",
+   "prijs": "21.6",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/d/adult_mobility_fish_delicacy_front_56bc.png",
+   "gecontroleerd": "2026-12-21T11:55:44.019Z"
+  },
   "https://huisdierenbazaar.nl/amanova-dog-adult-obesity-turkey-delight-low-grain-10-kg": {
    "naam": "Amanova Dog Adult Obesity Turkey Delight Low Grain 10 kg",
    "prijs": "80.85",
@@ -305,29 +313,9 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/p/u/puppy_mini_exquisite_chicken_front_5dad.png",
    "gecontroleerd": "2026-12-21T10:41:10.736Z"
   },
-  "https://huisdierenbazaar.nl/beaphar-milquestra-hond-vanaf-5-kg-2-tabletten": {
-   "geenVoer": true,
-   "gecontroleerd": "2026-12-21T10:27:06.146Z"
-  },
-  "https://huisdierenbazaar.nl/beaphar-milquestra-hond-vanaf-5-kg-4-tabletten": {
-   "geenVoer": true,
-   "gecontroleerd": "2026-12-21T10:27:09.258Z"
-  },
   "https://huisdierenbazaar.nl/beaphar-vlo-kill-hond-vanaf-11-kg": {
    "geenVoer": true,
    "gecontroleerd": "2026-12-21T10:23:55.930Z"
-  },
-  "https://huisdierenbazaar.nl/beaphar-wormtabletten-hond-17-5-tot-70-kg-2-tabletten": {
-   "geenVoer": true,
-   "gecontroleerd": "2026-12-21T10:27:36.178Z"
-  },
-  "https://huisdierenbazaar.nl/beaphar-wormtabletten-hond-2-5-tot-20-kg-2-tabletten": {
-   "geenVoer": true,
-   "gecontroleerd": "2026-12-21T10:23:59.049Z"
-  },
-  "https://huisdierenbazaar.nl/beaphar-wormtabletten-hond-2-5-tot-40-kg-4-tabletten": {
-   "geenVoer": true,
-   "gecontroleerd": "2026-12-21T10:27:33.063Z"
   },
   "https://huisdierenbazaar.nl/beeztees-hondensnack-kauwribbies-eend-6-stuks": {
    "naam": "Beeztees hondensnack Kauwribbies Eend 6 stuks",
@@ -432,38 +420,6 @@
   "https://huisdierenbazaar.nl/beeztees-zwemvest-rood-40-cm-voor-honden-tot-45-4-kg": {
    "geenVoer": true,
    "gecontroleerd": "2026-12-21T10:40:10.490Z"
-  },
-  "https://huisdierenbazaar.nl/bolfo-gold-vlooienmiddel-hond-100-4-tot-10-kg-2-pipetten": {
-   "geenVoer": true,
-   "gecontroleerd": "2026-12-21T10:26:17.942Z"
-  },
-  "https://huisdierenbazaar.nl/bolfo-gold-vlooienmiddel-hond-100-4-tot-10-kg-4-pipetten": {
-   "geenVoer": true,
-   "gecontroleerd": "2026-12-21T10:24:14.842Z"
-  },
-  "https://huisdierenbazaar.nl/bolfo-gold-vlooienmiddel-hond-250-10-tot-25-kg-2-pipetten": {
-   "geenVoer": true,
-   "gecontroleerd": "2026-12-21T10:26:21.098Z"
-  },
-  "https://huisdierenbazaar.nl/bolfo-gold-vlooienmiddel-hond-250-10-tot-25-kg-4-pipetten": {
-   "geenVoer": true,
-   "gecontroleerd": "2026-12-21T10:24:17.935Z"
-  },
-  "https://huisdierenbazaar.nl/bolfo-gold-vlooienmiddel-hond-40-4-kg-2-pipetten": {
-   "geenVoer": true,
-   "gecontroleerd": "2026-12-21T10:26:14.823Z"
-  },
-  "https://huisdierenbazaar.nl/bolfo-gold-vlooienmiddel-hond-40-4-kg-4-pipetten": {
-   "geenVoer": true,
-   "gecontroleerd": "2026-12-21T10:24:11.764Z"
-  },
-  "https://huisdierenbazaar.nl/bolfo-gold-vlooienmiddel-hond-400-25-kg-2-pipetten": {
-   "geenVoer": true,
-   "gecontroleerd": "2026-12-21T10:26:24.228Z"
-  },
-  "https://huisdierenbazaar.nl/bolfo-gold-vlooienmiddel-hond-400-25-kg-4-pipetten": {
-   "geenVoer": true,
-   "gecontroleerd": "2026-12-21T10:24:21.079Z"
   },
   "https://huisdierenbazaar.nl/bravoer-geperst-hondenvoer-meesterlijk-malse-lam-15-kg": {
    "naam": "Bravoer Geperst hondenvoer Meesterlijk Malse Lam 15 kg",
@@ -1496,30 +1452,6 @@
   "https://huisdierenbazaar.nl/fiprodog-20-40-kg-3-pip": {
    "geenVoer": true,
    "gecontroleerd": "2026-12-21T10:23:53.424Z"
-  },
-  "https://huisdierenbazaar.nl/frontline-combo-hond-10-20-kg-3-pipetten": {
-   "geenVoer": true,
-   "gecontroleerd": "2026-12-21T10:24:05.558Z"
-  },
-  "https://huisdierenbazaar.nl/frontline-combo-hond-10-20-kg-6-pipetten": {
-   "geenVoer": true,
-   "gecontroleerd": "2026-12-21T10:25:07.937Z"
-  },
-  "https://huisdierenbazaar.nl/frontline-combo-hond-2-10-kg-3-pipetten": {
-   "geenVoer": true,
-   "gecontroleerd": "2026-12-21T10:24:02.168Z"
-  },
-  "https://huisdierenbazaar.nl/frontline-combo-hond-2-10-kg-6-pipetten": {
-   "geenVoer": true,
-   "gecontroleerd": "2026-12-21T10:25:04.716Z"
-  },
-  "https://huisdierenbazaar.nl/frontline-combo-hond-20-40-kg-3-pipetten": {
-   "geenVoer": true,
-   "gecontroleerd": "2026-12-21T10:24:08.675Z"
-  },
-  "https://huisdierenbazaar.nl/frontline-combo-hond-20-40-kg-4-+-2-pipetten": {
-   "geenVoer": true,
-   "gecontroleerd": "2026-12-21T10:25:11.059Z"
   },
   "https://huisdierenbazaar.nl/go-native-grain-free-dog-chicken-with-potato-broccoli-12-kg": {
    "naam": "Go Native Grain Free Dog Chicken with Potato & Broccoli 12 kg",
@@ -2617,6 +2549,14 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/r/e/renske_super_premium_puppy_chicken_lamb_600g_2kg_12kg_9161.png",
    "gecontroleerd": "2026-12-21T10:30:31.843Z"
   },
+  "https://huisdierenbazaar.nl/renske-vers-puppy-junior-kip-&-lam-10-x-395-gram": {
+   "naam": "Renske Vers Puppy/Junior Kip & Lam 10 x 395 gram",
+   "prijs": "34.5",
+   "merk": "Renske",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/R/_REN604__Renske_Vers_Puppy_10_x_395_gr_6d40.jpg",
+   "gecontroleerd": "2026-12-21T11:55:41.899Z"
+  },
   "https://huisdierenbazaar.nl/riverwood-hondensnack-butchers-beef-gullet-flat-150-gram": {
    "naam": "Riverwood hondensnack Butchers Beef Gullet Flat 150 gram",
    "prijs": "7.75",
@@ -2992,14 +2932,6 @@
    "categorie": "hond > hondenvoer > graanvrij",
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/p/u/puppy_2kg_61bb.png",
    "gecontroleerd": "2026-12-21T10:27:26.854Z"
-  },
-  "https://huisdierenbazaar.nl/seresto-vlooien-en-tekenband-hond-tot-8-kg": {
-   "geenVoer": true,
-   "gecontroleerd": "2026-12-21T10:25:17.166Z"
-  },
-  "https://huisdierenbazaar.nl/seresto-vlooien-en-tekenband-hond-vanaf-8-kg": {
-   "geenVoer": true,
-   "gecontroleerd": "2026-12-21T10:25:20.334Z"
   },
   "https://huisdierenbazaar.nl/smolke-hond-vers-gestoomd-kip-395-gram": {
    "naam": "Smolke Hond Vers Gestoomd Kip 395 gram",
