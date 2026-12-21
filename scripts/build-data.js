@@ -1,0 +1,145 @@
+// Draait bij elke Netlify-build (en dagelijks via de build hook).
+// Haalt alle feeds één keer op en schrijft kleine statische bestanden, zodat bezoekers
+// nooit op de feeds hoeven te wachten:
+//   data/merken.json          overzicht van merken met producten (voorpagina, menu's)
+//   data/merk/<slug>.json     alle producten van één merk (subpagina's, productpagina's)
+//   data/top-deals.json       hoogste kortingen
+//   data/build-rapport.json   per feed: status, regels, deals; plus onbekende merken
+// En vult de voorpagina (index.html) en het merkmenu (subpage.html) met de merken die nu producten hebben.
+
+const fs = require("fs");
+const path = require("path");
+const { haalAlleDeals, MERK_NAMEN, POPULARITEIT } = require("../lib/feeds");
+
+const ROOT = path.join(__dirname, "..");
+const DATA = path.join(ROOT, "data");
+
+const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const euro = n => "€" + Number(n).toFixed(2).replace(".", ",");
+
+function logoPad(slug) {
+  for (const ext of ["svg", "png", "webp"]) {
+    if (fs.existsSync(path.join(ROOT, "logos", `${slug}.${ext}`))) return `/logos/${slug}.${ext}`;
+  }
+  return null;
+}
+
+// Alleen velden die de pagina's gebruiken, om de bestanden klein te houden
+const slim = d => ({
+  winkel: d.winkel, winkelnaam: d.winkelnaam, naam: d.naam, merk: d.merk, merkNaam: d.merkNaam,
+  textuur: d.textuur, fase: d.fase, graanvrij: d.graanvrij, biologisch: d.biologisch,
+  prijs: d.prijs, prijsOud: d.prijsOud, korting: d.korting, besparing: d.besparing,
+  afbeelding: d.afbeelding, url: d.url, gratis_verzending: d.gratis_verzending,
+});
+
+function vervangBlok(html, naam, inhoud) {
+  const re = new RegExp(`(<!--${naam}:START-->)[\\s\\S]*?(<!--${naam}:END-->)`);
+  if (!re.test(html)) throw new Error(`Markering ${naam} niet gevonden`);
+  return html.replace(re, `$1\n${inhoud}\n$2`);
+}
+
+// Logo's met witte letters krijgen een eigen achtergrondkleur (logos/achtergrond.json)
+const LOGO_ACHTERGROND = (() => {
+  try { return JSON.parse(fs.readFileSync(path.join(ROOT, "logos", "achtergrond.json"), "utf8")); } catch { return {}; }
+})();
+
+function merkKaart(m, i) {
+  // De eerste rijen direct laden, de rest pas bij scrollen
+  const laden = i < 10 ? (i < 5 ? `fetchpriority="high"` : "") : `loading="lazy"`;
+  const beeld = m.logo
+    ? `<img class="merk-logo" src="${m.logo}" alt="${esc(m.naam)} logo" ${laden} decoding="async">`
+    : `<span class="merk-woordmerk">${esc(m.naam)}</span>`;
+  const bg = LOGO_ACHTERGROND[m.slug];
+  const korting = m.maxKorting > 0 ? `<span class="merk-korting">tot -${m.maxKorting}%</span>` : "";
+  return `    <a class="merk-card" href="/${m.slug}/">
+      ${korting}
+      <span class="merk-beeld${bg ? " merk-beeld-vlak" : ""}"${bg ? ` style="background:${bg}"` : ""}>${beeld}</span>
+      <span class="merk-naam">${esc(m.naam)}</span>
+      <span class="merk-meta">${m.aantal} ${m.aantal === 1 ? "product" : "producten"} · vanaf ${euro(m.vanaf)}</span>
+    </a>`;
+}
+
+function dealKaart(d) {
+  return `    <a class="top-deal" href="${esc(d.url)}" target="_blank" rel="noopener sponsored">
+      <span class="top-deal-badge">-${d.korting}%</span>
+      <span class="top-deal-foto">${d.afbeelding ? `<img src="${esc(d.afbeelding)}" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ""}</span>
+      <span class="top-deal-merk">${esc(d.merkNaam)}</span>
+      <span class="top-deal-naam">${esc(d.naam)}</span>
+      <span class="top-deal-prijs"><strong>${euro(d.prijs)}</strong> <s>${euro(d.prijsOud)}</s></span>
+      <span class="top-deal-winkel">bij ${esc(d.winkelnaam)}</span>
+    </a>`;
+}
+
+async function main() {
+  const t0 = Date.now();
+  const { deals, debugInfo, stats } = await haalAlleDeals({ timeoutMs: 180000 });
+  for (const f of debugInfo) console.log(`  ${f.winkel.padEnd(13)} ${f.url.padEnd(10)} ${String(f.status ?? "").padEnd(4)} regels=${f.aantalRegels ?? "-"} deals=${f.deals} ${f.seconden}s${f.fout ? " FOUT: " + f.fout : ""}`);
+
+  if (deals.length === 0) {
+    // Build laten mislukken: Netlify houdt dan de vorige, werkende versie online.
+    console.error("Geen enkele deal uit de feeds. Build gestopt, de vorige versie blijft online.");
+    process.exit(1);
+  }
+
+  // Groeperen per merk
+  const perMerk = new Map();
+  for (const d of deals) {
+    if (!perMerk.has(d.merk)) perMerk.set(d.merk, []);
+    perMerk.get(d.merk).push(d);
+  }
+
+  fs.rmSync(DATA, { recursive: true, force: true });
+  fs.mkdirSync(path.join(DATA, "merk"), { recursive: true });
+  const bijgewerkt = new Date().toISOString();
+
+  const rang = slug => { const i = POPULARITEIT.indexOf(slug); return i === -1 ? 999 : i; };
+  const merken = [...perMerk.entries()].map(([slug, lijst]) => ({
+    slug,
+    naam: MERK_NAMEN[slug] || lijst[0].merkNaam || slug,
+    aantal: lijst.length,
+    maxKorting: Math.max(...lijst.map(d => d.korting)),
+    vanaf: Math.min(...lijst.map(d => +d.prijs)),
+    winkels: [...new Set(lijst.map(d => d.winkelnaam))],
+    logo: logoPad(slug),
+  })).sort((a, b) => rang(a.slug) - rang(b.slug) || b.aantal - a.aantal);
+
+  for (const [slug, lijst] of perMerk) {
+    fs.writeFileSync(path.join(DATA, "merk", `${slug}.json`),
+      JSON.stringify({ merk: slug, naam: MERK_NAMEN[slug] || slug, bijgewerkt, deals: lijst.map(slim) }));
+  }
+  fs.writeFileSync(path.join(DATA, "merken.json"), JSON.stringify({ bijgewerkt, merken }));
+
+  // Topdeals: hoogste korting, maximaal 2 per merk voor variatie
+  const perMerkTeller = {};
+  const topDeals = deals.filter(d => d.korting > 0 && d.afbeelding).filter(d => {
+    perMerkTeller[d.merk] = (perMerkTeller[d.merk] || 0) + 1;
+    return perMerkTeller[d.merk] <= 2;
+  }).slice(0, 8).map(slim);
+  fs.writeFileSync(path.join(DATA, "top-deals.json"), JSON.stringify({ bijgewerkt, deals: topDeals }));
+
+  const onbekend = Object.entries(stats.onbekend).sort((a, b) => b[1] - a[1]).slice(0, 100);
+  fs.writeFileSync(path.join(DATA, "build-rapport.json"), JSON.stringify({ bijgewerkt, feeds: debugInfo, onbekendeMerken: onbekend }, null, 1));
+
+  // ── Voorpagina en merkmenu vullen ──
+  const winkels = [...new Set(deals.map(d => d.winkelnaam))];
+  let index = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
+  index = vervangBlok(index, "MERKEN", merken.map((m, i) => merkKaart(m, i)).join("\n"));
+  index = vervangBlok(index, "TOPDEALS", topDeals.length
+    ? `  <section class="topdeals-sectie">\n  <p class="sectie-titel">Hoogste kortingen van vandaag</p>\n  <div class="topdeals-grid">\n${topDeals.map(dealKaart).join("\n")}\n  </div>\n  </section>`
+    : "");
+  index = vervangBlok(index, "OPTIES", merken.map(m => `        <option value="${m.slug}">${esc(m.naam)}</option>`).join("\n"));
+  index = vervangBlok(index, "STATS", `    <div class="stat"><span class="stat-num">${deals.length.toLocaleString("nl-NL")}</span><span class="stat-label">Producten</span></div>
+    <div class="stat"><span class="stat-num">${merken.length}</span><span class="stat-label">Merken</span></div>
+    <div class="stat"><span class="stat-num">${winkels.length}</span><span class="stat-label">${winkels.length === 1 ? "Winkel" : "Winkels"}</span></div>`);
+  index = vervangBlok(index, "WINKELS", esc(winkels.join(" · ")));
+  fs.writeFileSync(path.join(ROOT, "index.html"), index);
+
+  let sub = fs.readFileSync(path.join(ROOT, "subpage.html"), "utf8");
+  sub = vervangBlok(sub, "OPTIES", merken.map(m => `          <option value="${m.slug}">${esc(m.naam)}</option>`).join("\n"));
+  fs.writeFileSync(path.join(ROOT, "subpage.html"), sub);
+
+  console.log(`Klaar: ${deals.length} producten, ${merken.length} merken, ${winkels.length} winkels in ${((Date.now() - t0) / 1000).toFixed(1)}s`);
+  if (onbekend.length) console.log("Meest voorkomende onbekende merken:", onbekend.slice(0, 15).map(([k, n]) => `${k} (${n})`).join(", "));
+}
+
+main().catch(err => { console.error(err); process.exit(1); });

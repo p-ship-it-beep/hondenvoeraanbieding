@@ -1,9 +1,28 @@
 [build]
   publish = "."
+  command = "node scripts/build-data.js"
   functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "22"
 
 [functions]
   node_bundler = "esbuild"
+
+# Elke dag om 05:00 UTC nieuwe prijzen ophalen (via een nieuwe build)
+[functions."dagelijkse-update"]
+  schedule = "0 5 * * *"
+
+# Data verandert alleen bij een deploy; Netlify leegt de CDN-cache bij elke deploy.
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=600, must-revalidate"
+
+[[headers]]
+  for = "/logos/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
 
 [[redirects]]
   from = "/:merk/product/:slug"

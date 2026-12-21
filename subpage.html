@@ -185,27 +185,8 @@
         <label class="nav-select-label">Merk</label>
         <select class="nav-select" id="sel-merk">
           <option value="">— Kies een merk —</option>
-          <option value="royal-canin">Royal Canin</option>
-          <option value="hills">Hill's Science</option>
-          <option value="purina">Purina Pro Plan</option>
-          <option value="purina-beneful">Purina Beneful</option>
-          <option value="eukanuba">Eukanuba</option>
-          <option value="pedigree">Pedigree</option>
-          <option value="josera">Josera</option>
-          <option value="frolic">Frolic</option>
-          <option value="edgard-cooper">Edgard &amp; Cooper</option>
-          <option value="iams">Iams</option>
-          <option value="bonzo">Bonzo</option>
-          <option value="perfect-fit">Perfect Fit</option>
-          <option value="acana">Acana</option>
-          <option value="orijen">Orijen</option>
-          <option value="farmina">Farmina</option>
-          <option value="ziwi">Ziwi Peak</option>
-          <option value="animonda">Animonda</option>
-          <option value="wolfsblut">Wolfsblut</option>
-          <option value="taste-of-the-wild">Taste of the Wild</option>
-          <option value="happy-dog">Happy Dog</option>
-          <option value="bella-duke">Bella &amp; Duke</option>
+<!--OPTIES:START-->
+<!--OPTIES:END-->
         </select>
       </div>
 
@@ -392,7 +373,8 @@
 
   // ── PAGINA INITIALISEREN ──
   function initPagina() {
-    const merkNaam  = MERKEN[merkSlug]  || merkSlug || '';
+    const optie     = document.querySelector(`#sel-merk option[value="${merkSlug}"]`);
+    const merkNaam  = MERKEN[merkSlug] || (optie && optie.textContent) || merkSlug || '';
     const soortNaam = SOORTEN[soortSlug] || '';
     const faseNaam  = FASEN[faseSlug]   || '';
 
@@ -442,10 +424,11 @@
       <div style="font-size:40px;margin-bottom:12px">🐾</div>
       <p style="font-size:16px">Producten laden...</p></div>`;
     try {
-      const res  = await fetch('/.netlify/functions/deals');
+      if (!merkSlug) { window.location.href = '/'; return; }
+      const res  = await fetch(`/data/merk/${merkSlug}.json`);
+      if (res.status === 404) { alleProducten = []; renderProducten(); return; }
       const data = await res.json();
       let deals  = data.deals || [];
-      if (merkSlug)  deals = deals.filter(d => d.merk    === merkSlug);
       if (soortSlug) deals = deals.filter(d => d.textuur === soortSlug);
       if (faseSlug)  deals = deals.filter(d => d.fase    === faseSlug);
       alleProducten = groeperNaarProducten(deals);

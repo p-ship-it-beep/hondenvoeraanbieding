@@ -181,18 +181,18 @@
   const urlParts = window.location.pathname.replace(/^\/|\/$/g,'').split('/').filter(Boolean);
   const merkSlug    = urlParts[0] || '';
   const productSlug = urlParts[2] || '';
-  const merkNaam    = MERKEN[merkSlug] || merkSlug;
+  let   merkNaam    = MERKEN[merkSlug] || merkSlug;
 
   const soortEmoji = { droogvoer:'🥣', natvoer:'🥫', snacks:'🦴' };
   const faseNamen  = { puppy:'Puppy', adult:'Adult', senior:'Senior' };
 
   async function laadProduct() {
     try {
-      const res  = await fetch('/.netlify/functions/deals');
+      const res  = await fetch(`/data/merk/${merkSlug}.json`);
+      if (res.status === 404) { renderNietGevonden(); return; }
       const data = await res.json();
-      const deals = (data.deals || []).filter(d =>
-        d.merk === merkSlug && slugify(d.naam) === productSlug
-      );
+      if (data.naam) merkNaam = data.naam;
+      const deals = (data.deals || []).filter(d => slugify(d.naam) === productSlug);
 
       if (deals.length === 0) {
         renderNietGevonden();

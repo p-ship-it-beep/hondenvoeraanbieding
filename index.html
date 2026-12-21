@@ -10,7 +10,7 @@
   <meta property="og:type"        content="website" />
   <meta property="og:url"         content="https://hondenvoerdeal.nl/" />
   <meta property="og:title"       content="HondenvoerDeal.nl – Beste hondenvoer aanbiedingen per merk" />
-  <meta property="og:description" content="Kies je merk en vergelijk dagelijks de beste hondenvoer aanbiedingen van Zooplus, Brekz, Medpets en meer. Tot 60% korting op topmerken." />
+  <meta property="og:description" content="Kies je merk en vergelijk dagelijks de prijzen en aanbiedingen van grote online dierenwinkels." />
   <meta property="og:image"       content="https://hondenvoerdeal.nl/og-image.png" />
   <meta property="og:locale"      content="nl_NL" />
   <meta property="og:site_name"   content="HondenvoerDeal.nl" />
@@ -24,76 +24,104 @@
   }
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;0,9..40,900;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,800;9..40,900&display=swap" rel="stylesheet" />
   <style>
     :root{
       --groen:#2d5a27;--groen-mid:#4a7c3f;--groen-licht:#7ab369;
-      --groen-pale:#e8f5e3;--groen-ultra:#f3faf0;
-      --wit:#ffffff;--tekst:#1a2e17;--grijs:#6b7c6a;--rand:#d4e8ce;
+      --groen-pale:#e8f5e3;--groen-ultra:#f3faf0;--oranje:#e8742a;
+      --wit:#ffffff;--tekst:#1a2e17;--grijs:#5f705e;--rand:#d4e8ce;
       --schaduw:0 4px 24px rgba(45,90,39,.10);
-      --schaduw-hover:0 12px 40px rgba(45,90,39,.18);
     }
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    body{font-family:'DM Sans',sans-serif;background:var(--groen-ultra);color:var(--tekst);min-height:100vh}
+    body{font-family:'DM Sans',system-ui,sans-serif;background:var(--groen-ultra);color:var(--tekst);min-height:100vh}
+    a{color:inherit}
 
     /* HEADER */
-    header{background:var(--groen);background-image:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none'%3E%3Cg fill='%234a7c3f' fill-opacity='0.3'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");padding:0 20px;position:sticky;top:0;z-index:100;box-shadow:0 2px 20px rgba(0,0,0,.2)}
+    header{background:var(--groen);padding:0 20px;position:sticky;top:0;z-index:100;box-shadow:0 2px 20px rgba(0,0,0,.2)}
     .header-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:64px}
     .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
-    .logo-paw{font-size:26px;animation:wag 2s ease-in-out infinite;filter:drop-shadow(0 2px 4px rgba(0,0,0,.2))}
-    @keyframes wag{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
-    .logo-text{display:flex;align-items:baseline;gap:0;line-height:1}
+    .logo-paw{font-size:26px}
+    .logo-text{display:flex;align-items:baseline;line-height:1}
     .logo-hondenvoer{font-size:19px;font-weight:800;color:var(--wit);letter-spacing:-0.5px}
     .logo-deal{font-size:19px;font-weight:900;color:var(--groen-licht);letter-spacing:-0.5px}
-    .logo-nl{font-size:13px;font-weight:500;color:rgba(255,255,255,.55);align-self:flex-end;margin-bottom:1px;margin-left:1px}
+    .logo-nl{font-size:13px;font-weight:600;color:rgba(255,255,255,.55);margin-left:1px}
     .logo-dot{color:var(--groen-licht);font-weight:900}
-    .header-badge{background:var(--groen-licht);color:var(--wit);font-size:12px;font-weight:600;padding:6px 14px;border-radius:20px;letter-spacing:.5px}
+    .header-nav{display:flex;gap:18px}
+    .header-nav a{color:rgba(255,255,255,.85);text-decoration:none;font-size:14px;font-weight:600}
+    .header-nav a:hover{color:var(--wit)}
 
     /* HERO */
-    .hero{background:linear-gradient(135deg,var(--groen) 0%,var(--groen-mid) 100%);padding:52px 20px 80px;text-align:center;position:relative;overflow:hidden}
-    .hero::before{content:'';position:absolute;bottom:-30px;left:0;right:0;height:60px;background:var(--groen-ultra);clip-path:ellipse(60% 100% at 50% 100%)}
-    .hero-dogs{display:flex;justify-content:center;gap:12px;margin-bottom:24px;flex-wrap:wrap}
-    .dog-bubble{background:rgba(255,255,255,.12);border-radius:50%;width:80px;height:80px;display:flex;align-items:center;justify-content:center;font-size:44px;backdrop-filter:blur(4px);border:2px solid rgba(255,255,255,.2);animation:bobble 3s ease-in-out infinite}
-    .dog-bubble:nth-child(2){animation-delay:.4s;width:96px;height:96px;font-size:54px}
-    .dog-bubble:nth-child(3){animation-delay:.8s}
-    @keyframes bobble{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-    .hero h1{font-size:clamp(26px,5vw,48px);font-weight:900;color:var(--wit);line-height:1.1;margin-bottom:12px;letter-spacing:-1px}
+    .hero{background:linear-gradient(135deg,var(--groen) 0%,var(--groen-mid) 100%);padding:48px 20px 76px;text-align:center}
+    .hero h1{font-size:clamp(28px,5vw,48px);font-weight:900;color:var(--wit);line-height:1.08;margin-bottom:12px;letter-spacing:-1px}
     .hero h1 em{color:var(--groen-licht);font-style:normal}
-    .hero p{color:rgba(255,255,255,.82);font-size:16px;max-width:480px;margin:0 auto 28px;line-height:1.6}
-    .stats{display:flex;justify-content:center;gap:32px;flex-wrap:wrap}
+    .hero p{color:rgba(255,255,255,.85);font-size:16px;max-width:520px;margin:0 auto 26px;line-height:1.6}
+    .stats{display:flex;justify-content:center;gap:36px;flex-wrap:wrap}
     .stat{color:var(--wit);text-align:center}
-    .stat-num{font-size:26px;font-weight:800;color:var(--groen-licht);display:block;letter-spacing:-0.5px}
-    .stat-label{font-size:12px;opacity:.75;letter-spacing:.5px}
+    .stat-num{font-size:28px;font-weight:900;color:var(--groen-licht);display:block;letter-spacing:-0.5px}
+    .stat-label{font-size:12px;opacity:.8;letter-spacing:.5px;text-transform:uppercase}
 
     /* MERK KIEZER */
-    .kiezer-wrap{max-width:700px;margin:-28px auto 0;padding:0 20px;position:relative;z-index:10}
-    .kiezer-box{background:var(--wit);border-radius:20px;padding:28px 28px 24px;box-shadow:0 16px 48px rgba(45,90,39,.18);border:2px solid var(--rand)}
-    .kiezer-label{font-size:13px;font-weight:700;color:var(--grijs);letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;display:block}
-    .kiezer-select-wrap{display:flex;gap:10px;align-items:stretch}
-    .kiezer-select{flex:1;font-family:'DM Sans',sans-serif;font-size:16px;font-weight:600;color:var(--tekst);background:var(--groen-ultra);border:2px solid var(--rand);border-radius:12px;padding:14px 18px;appearance:none;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%236b7c6a' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;transition:border-color .2s}
+    .kiezer-wrap{max-width:700px;margin:-36px auto 0;padding:0 20px;position:relative;z-index:10}
+    .kiezer-box{background:var(--wit);border-radius:18px;padding:22px;box-shadow:0 16px 48px rgba(45,90,39,.18);border:1px solid var(--rand)}
+    .kiezer-label{font-size:12px;font-weight:800;color:var(--grijs);letter-spacing:1px;text-transform:uppercase;margin-bottom:10px;display:block}
+    .kiezer-select-wrap{display:flex;gap:10px}
+    .kiezer-select{flex:1;font:600 16px 'DM Sans',sans-serif;color:var(--tekst);background:var(--groen-ultra);border:2px solid var(--rand);border-radius:12px;padding:14px 18px;cursor:pointer}
     .kiezer-select:focus{outline:none;border-color:var(--groen-mid)}
-    .kiezer-btn{background:var(--groen);color:var(--wit);border:none;border-radius:12px;padding:14px 24px;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:700;cursor:pointer;white-space:nowrap;transition:background .2s,transform .15s}
-    .kiezer-btn:hover{background:var(--groen-mid);transform:scale(1.02)}
-    @media(max-width:520px){.kiezer-select-wrap{flex-direction:column}}
+    .kiezer-btn{background:var(--groen);color:var(--wit);border:none;border-radius:12px;padding:14px 24px;font:800 15px 'DM Sans',sans-serif;cursor:pointer;white-space:nowrap}
+    .kiezer-btn:hover{background:var(--groen-mid)}
+    @media(max-width:520px){.kiezer-select-wrap{flex-direction:column}.header-nav{display:none}}
+
+    /* SECTIES */
+    .sectie{max-width:1100px;margin:56px auto 0;padding:0 20px}
+    .sectie-titel{font-size:13px;font-weight:800;color:var(--grijs);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:18px;display:flex;align-items:center;gap:12px}
+    .sectie-titel::after{content:'';flex:1;height:1px;background:var(--rand)}
 
     /* MERK GRID */
-    .merken-sectie{max-width:1100px;margin:60px auto 20px;padding:0 20px}
-    .merken-titel{font-size:13px;font-weight:700;color:var(--grijs);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:20px;display:flex;align-items:center;gap:10px}
-    .merken-titel::after{content:'';flex:1;height:1px;background:var(--rand)}
-    .merken-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
-    .merk-card{background:var(--wit);border:2px solid var(--rand);border-radius:14px;padding:18px 16px 14px;text-align:center;text-decoration:none;transition:all .2s;display:flex;flex-direction:column;align-items:center;gap:8px}
-    .merk-card:hover{border-color:var(--groen-mid);transform:translateY(-3px);box-shadow:var(--schaduw)}
-    .merk-logo-pill{padding:6px 14px;border-radius:20px;font-size:11px;font-weight:900;letter-spacing:.5px;display:inline-block}
-    .merk-naam{font-size:13px;font-weight:700;color:var(--tekst)}
-    .merk-pijl{font-size:12px;color:var(--grijs)}
+    .merken-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+    .merk-card{position:relative;background:var(--wit);border:1px solid var(--rand);border-radius:16px;padding:38px 16px 16px;text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;transition:transform .18s,box-shadow .18s,border-color .18s}
+    .merk-card:hover{border-color:var(--groen-licht);transform:translateY(-3px);box-shadow:var(--schaduw)}
+    .merk-beeld{height:72px;width:100%;display:flex;align-items:center;justify-content:center;margin-bottom:8px}
+    .merk-logo{max-height:72px;max-width:85%;object-fit:contain}
+    .merk-beeld-vlak{border-radius:12px;padding:6px}
+    .merk-beeld-vlak .merk-logo{max-height:60px}
+    .merk-woordmerk{font-size:22px;font-weight:900;letter-spacing:-0.5px;color:var(--groen);line-height:1.05;border:2px solid var(--groen-pale);border-radius:10px;padding:10px 14px;background:var(--groen-ultra)}
+    .merk-naam{font-size:15px;font-weight:800;color:var(--tekst)}
+    .merk-meta{font-size:12.5px;color:var(--grijs)}
+    .merk-korting{position:absolute;top:10px;right:10px;background:var(--oranje);color:var(--wit);font-size:11px;font-weight:800;padding:3px 8px;border-radius:20px}
+
+    /* TOP DEALS */
+    .topdeals-sectie{max-width:1100px;margin:56px auto 0;padding:0 20px}
+    .topdeals-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+    .top-deal{position:relative;background:var(--wit);border:1px solid var(--rand);border-radius:16px;padding:14px;text-decoration:none;display:flex;flex-direction:column;gap:4px;transition:transform .18s,box-shadow .18s}
+    .top-deal:hover{transform:translateY(-3px);box-shadow:var(--schaduw)}
+    .top-deal-badge{position:absolute;top:10px;left:10px;background:var(--oranje);color:var(--wit);font-size:13px;font-weight:900;padding:4px 10px;border-radius:20px;z-index:1}
+    .top-deal-foto{height:150px;display:flex;align-items:center;justify-content:center;margin-bottom:8px}
+    .top-deal-foto img{max-height:150px;max-width:100%;object-fit:contain}
+    .top-deal-merk{font-size:11px;font-weight:800;color:var(--groen-mid);text-transform:uppercase;letter-spacing:.8px}
+    .top-deal-naam{font-size:14px;font-weight:600;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+    .top-deal-prijs{margin-top:4px;font-size:14px;color:var(--grijs)}
+    .top-deal-prijs strong{font-size:20px;color:var(--tekst);font-weight:900}
+    .top-deal-winkel{font-size:12px;color:var(--grijs)}
+
+    @media(max-width:520px){
+      .merken-grid,.topdeals-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+      .merk-card{padding:34px 10px 12px}
+      .merk-beeld{height:56px}.merk-logo{max-height:56px}
+      .merk-woordmerk{font-size:17px;padding:8px 10px}
+      .top-deal-foto{height:110px}.top-deal-foto img{max-height:110px}
+      .top-deal-prijs strong{font-size:17px}
+    }
 
     /* INFO SECTIE */
-    .info-sectie{max-width:800px;margin:60px auto 80px;padding:0 20px}
-    .info-sectie h2{font-size:22px;font-weight:800;color:var(--tekst);margin-bottom:12px;letter-spacing:-0.3px}
+    .info-sectie{max-width:800px;margin:64px auto 72px;padding:0 20px}
+    .info-sectie h2{font-size:22px;font-weight:800;margin-bottom:12px;letter-spacing:-0.3px}
     .info-sectie p{font-size:15px;color:var(--grijs);line-height:1.7;margin-bottom:10px}
 
     /* FOOTER */
-    footer{background:var(--groen);color:rgba(255,255,255,.7);text-align:center;padding:28px 20px;font-size:13px;line-height:1.8}
+    footer{background:var(--groen);color:rgba(255,255,255,.75);text-align:center;padding:28px 20px;font-size:13px;line-height:1.8}
+    footer nav{margin-top:14px;display:flex;justify-content:center;gap:20px;flex-wrap:wrap}
+    footer nav a{color:rgba(255,255,255,.8);text-decoration:none}
   </style>
 </head>
 <body>
@@ -106,126 +134,71 @@
         <span class="logo-hondenvoer">Hondenvoer</span><span class="logo-dot">.</span><span class="logo-deal">Deal</span><span class="logo-nl">.nl</span>
       </span>
     </a>
-    <span class="header-badge">Dagelijks bijgewerkt</span>
+    <nav class="header-nav">
+      <a href="#merken">Merken</a>
+      <a href="/blog.html">Blog</a>
+      <a href="/over-ons.html">Over ons</a>
+    </nav>
   </div>
 </header>
 
 <section class="hero">
-  <div class="hero-dogs">
-    <div class="dog-bubble">🐩</div>
-    <div class="dog-bubble">🐕</div>
-    <div class="dog-bubble">🦮</div>
-  </div>
-  <h1>Kies je merk,<br>vind de <em>beste deal</em></h1>
-  <p>Wij vergelijken dagelijks grote dierenwinkels. Kies je favoriete hondenvoermerk en zie direct waar je het goedkoopst koopt.</p>
+  <h1>Kies je merk,<br>vind de <em>beste prijs</em></h1>
+  <p>Wij vergelijken elke dag de prijzen van online dierenwinkels. Kies je hondenvoermerk en zie direct waar je het voordeligst koopt.</p>
   <div class="stats">
-    <div class="stat"><span class="stat-num">20+</span><span class="stat-label">Merken vergeleken</span></div>
-    <div class="stat"><span class="stat-num">Tot 60%</span><span class="stat-label">Korting mogelijk</span></div>
+<!--STATS:START-->
     <div class="stat"><span class="stat-num">Dagelijks</span><span class="stat-label">Bijgewerkt</span></div>
+<!--STATS:END-->
   </div>
 </section>
 
-<!-- MERK KIEZER -->
 <div class="kiezer-wrap">
   <div class="kiezer-box">
-    <span class="kiezer-label">Kies een merk om aanbiedingen te bekijken</span>
+    <label class="kiezer-label" for="merkSelect">Kies een merk</label>
     <div class="kiezer-select-wrap">
       <select class="kiezer-select" id="merkSelect">
         <option value="">— Selecteer een merk —</option>
-        <option value="royal-canin">Royal Canin</option>
-        <option value="hills">Hill's Science</option>
-        <option value="purina">Purina Pro Plan</option>
-        <option value="purina-beneful">Purina Beneful</option>
-        <option value="eukanuba">Eukanuba</option>
-        <option value="pedigree">Pedigree</option>
-        <option value="josera">Josera</option>
-        <option value="frolic">Frolic</option>
-        <option value="edgard-cooper">Edgard &amp; Cooper</option>
-        <option value="iams">Iams</option>
-        <option value="bonzo">Bonzo</option>
-        <option value="perfect-fit">Perfect Fit</option>
-        <option value="acana">Acana</option>
-        <option value="orijen">Orijen</option>
-        <option value="farmina">Farmina</option>
-        <option value="ziwi">Ziwi Peak</option>
-        <option value="animonda">Animonda</option>
-        <option value="wolfsblut">Wolfsblut</option>
-        <option value="taste-of-the-wild">Taste of the Wild</option>
-        <option value="happy-dog">Happy Dog</option>
-        <option value="bella-duke">Bella &amp; Duke</option>
+<!--OPTIES:START-->
+<!--OPTIES:END-->
       </select>
-      <button class="kiezer-btn" id="gaNaar">Bekijk aanbiedingen →</button>
+      <button class="kiezer-btn" id="gaNaar">Bekijk prijzen →</button>
     </div>
   </div>
 </div>
 
-<!-- MERK KAARTEN GRID -->
-<section class="merken-sectie">
-  <p class="merken-titel">Of klik direct op een merk</p>
-  <div class="merken-grid" id="merken-grid"></div>
+<section class="sectie" id="merken">
+  <p class="sectie-titel">Merken met actuele prijzen</p>
+  <div class="merken-grid">
+<!--MERKEN:START-->
+<!--MERKEN:END-->
+  </div>
 </section>
 
-<!-- SEO TEKST -->
+<!--TOPDEALS:START-->
+<!--TOPDEALS:END-->
+
 <section class="info-sectie">
-  <h2>Dagelijks de scherpste hondenvoer aanbiedingen</h2>
-  <p>HondenvoerDeal.nl vergelijkt continu de prijzen van grote dierenwinkels zoals Zooplus, Brekz, Medpets, Petsplace en Bol.com. Kies jouw favoriete merk — of het nu Royal Canin, Hill's Science, Purina Pro Plan of een ander topmerk is — en zie in één oogopslag waar je het voordeligst koopt.</p>
-  <p>Filter verder op soort (droogvoer, natvoer of snacks) en levensfase (puppy, adult of senior) om precies de aanbieding te vinden die bij jouw hond past.</p>
+  <h2>Elke dag de scherpste prijs voor hondenvoer</h2>
+  <p>HondenvoerDeal.nl haalt elke dag de actuele prijzen op bij online dierenwinkels. Kies jouw merk, of het nu Royal Canin, Hill's, Purina of een ander merk is, en zie in één oogopslag waar je het voordeligst koopt.</p>
+  <p>Filter daarna op soort (droogvoer, natvoer of snacks) en levensfase (puppy, adult of senior) om precies het voer te vinden dat bij jouw hond past.</p>
 </section>
 
 <footer>
-  <p><strong style="color:#fff">HondenvoerDeal.nl</strong> — Dagelijks de beste hondenvoer aanbiedingen</p>
-  <p>Wij vergelijken Zooplus · Brekz · Medpets · Petsplace · Bol.com · Bitiba en meer</p>
-  <nav style="margin-top:14px;display:flex;justify-content:center;gap:20px;flex-wrap:wrap">
-    <a href="/" style="color:rgba(255,255,255,.75);text-decoration:none;font-size:13px">🏠 Home</a>
-    <a href="/blog.html" style="color:rgba(255,255,255,.75);text-decoration:none;font-size:13px">📝 Blog</a>
-    <a href="/over-ons.html" style="color:rgba(255,255,255,.75);text-decoration:none;font-size:13px">ℹ️ Over ons</a>
+  <p><strong style="color:#fff">HondenvoerDeal.nl</strong> · Elke dag de beste prijzen voor hondenvoer</p>
+  <p>Wij vergelijken <!--WINKELS:START-->online dierenwinkels<!--WINKELS:END--></p>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/blog.html">Blog</a>
+    <a href="/over-ons.html">Over ons</a>
   </nav>
-  <p style="margin-top:10px;font-size:11px">Deze site bevat affiliate links. Bij aankoop ontvangen wij een kleine commissie — zonder extra kosten voor jou.</p>
+  <p style="margin-top:10px;font-size:11px">Deze site bevat affiliate links. Bij aankoop ontvangen wij een kleine commissie, zonder extra kosten voor jou.</p>
 </footer>
 
 <script>
-  const MERKEN = [
-    {slug:'royal-canin',   naam:'Royal Canin',       bg:'#c0392b',color:'#fff',pill:'ROYAL CANIN'},
-    {slug:'hills',         naam:"Hill's Science",     bg:'#e67e22',color:'#fff',pill:"HILL'S"},
-    {slug:'purina',        naam:'Purina Pro Plan',    bg:'#2980b9',color:'#fff',pill:'PRO PLAN'},
-    {slug:'purina-beneful',naam:'Purina Beneful',     bg:'#16a085',color:'#fff',pill:'BENEFUL'},
-    {slug:'eukanuba',      naam:'Eukanuba',           bg:'#8e44ad',color:'#fff',pill:'EUKANUBA'},
-    {slug:'pedigree',      naam:'Pedigree',           bg:'#d35400',color:'#fff',pill:'PEDIGREE'},
-    {slug:'josera',        naam:'Josera',             bg:'#27ae60',color:'#fff',pill:'JOSERA'},
-    {slug:'frolic',        naam:'Frolic',             bg:'#e91e8c',color:'#fff',pill:'FROLIC'},
-    {slug:'edgard-cooper', naam:'Edgard & Cooper',    bg:'#2c7873',color:'#fff',pill:'EDGARD'},
-    {slug:'iams',          naam:'Iams',               bg:'#1565c0',color:'#fff',pill:'IAMS'},
-    {slug:'bonzo',         naam:'Bonzo',              bg:'#6d4c41',color:'#fff',pill:'BONZO'},
-    {slug:'perfect-fit',   naam:'Perfect Fit',        bg:'#ad1457',color:'#fff',pill:'PERFECT FIT'},
-    {slug:'acana',         naam:'Acana',              bg:'#1b5e20',color:'#fff',pill:'ACANA'},
-    {slug:'orijen',        naam:'Orijen',             bg:'#004d40',color:'#fff',pill:'ORIJEN'},
-    {slug:'farmina',       naam:'Farmina',            bg:'#bf360c',color:'#fff',pill:'FARMINA'},
-    {slug:'ziwi',          naam:'Ziwi Peak',          bg:'#0d47a1',color:'#fff',pill:'ZIWI PEAK'},
-    {slug:'animonda',      naam:'Animonda',           bg:'#e65100',color:'#fff',pill:'ANIMONDA'},
-    {slug:'wolfsblut',     naam:'Wolfsblut',          bg:'#880e4f',color:'#fff',pill:'WOLFSBLUT'},
-    {slug:'taste-of-the-wild',naam:'Taste of the Wild',bg:'#33691e',color:'#fff',pill:'TOTW'},
-    {slug:'happy-dog',     naam:'Happy Dog',          bg:'#f57f17',color:'#fff',pill:'HAPPY DOG'},
-    {slug:'bella-duke',    naam:'Bella & Duke',       bg:'#1a3a5c',color:'#fff',pill:'BELLA & DUKE'},
-  ];
-
-  // Bouw merk-kaarten grid
-  document.getElementById('merken-grid').innerHTML = MERKEN.map(m => `
-    <a class="merk-card" href="/${m.slug}/">
-      <span class="merk-logo-pill" style="background:${m.bg};color:${m.color}">${m.pill}</span>
-      <span class="merk-naam">${m.naam}</span>
-      <span class="merk-pijl">Bekijk aanbiedingen →</span>
-    </a>`).join('');
-
-  // Dropdown + knop
   const sel = document.getElementById('merkSelect');
-  const btn = document.getElementById('gaNaar');
-
-  btn.addEventListener('click', () => {
-    if (sel.value) window.location.href = `/${sel.value}/`;
-  });
-  sel.addEventListener('change', () => {
-    if (sel.value) window.location.href = `/${sel.value}/`;
-  });
+  const ga = () => { if (sel.value) window.location.href = `/${sel.value}/`; };
+  document.getElementById('gaNaar').addEventListener('click', ga);
+  sel.addEventListener('change', ga);
 </script>
 
 <!-- TradeTracker SuperTag -->
