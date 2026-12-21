@@ -24,7 +24,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        winkel: [huisdierenbazaar, pharmapets]
+        # pharmapets staat uit: hun firewall blokkeert GitHub-servers (HTTP 403)
+        winkel: [huisdierenbazaar]
     steps:
       - name: Overslaan als een andere winkel gekozen is
         id: kies
