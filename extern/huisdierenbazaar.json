@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-21T11:55:46.025Z",
+ "bijgewerkt": "2026-12-22T10:18:44.373Z",
  "producten": {
   "https://huisdierenbazaar.nl/acana-adult-large-breed-dog-17-kg": {
    "naam": "Acana Adult Large Breed Dog 17 kg",
@@ -73,6 +73,46 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/3/7/37470747_cp51011_det0_ef11.jpg",
    "gecontroleerd": "2026-12-21T10:27:18.025Z"
   },
+  "https://huisdierenbazaar.nl/acana-singles-dog-free-run-duck-6-kg": {
+   "naam": "Acana Singles Dog Free Run Duck 6 kg",
+   "prijs": "71.49",
+   "merk": "Acana",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/c/Acana_Singles_Duck_Dog_6_kg_b2a8.jpg",
+   "gecontroleerd": "2026-12-22T10:04:30.567Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-brillian-beef-chicken-pouch-grain-free-100-gram": {
+   "naam": "Amanova Dog Adult Brillian Beef & Chicken Pouch Grain Free 100 gram",
+   "prijs": "1.56",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_pouch_100g_p_01_beef_chicken_front_4a87.png",
+   "gecontroleerd": "2026-12-22T10:00:42.654Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-brillian-beef-chicken-pouch-grain-free-300-gram": {
+   "naam": "Amanova Dog Adult Brillian Beef & Chicken Pouch Grain Free 300 gram",
+   "prijs": "3.99",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_pouch_100g_p_01_beef_chicken_front_1_1f08.png",
+   "gecontroleerd": "2026-12-22T10:00:46.081Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-delicious-lamb-grain-free-100-gram": {
+   "naam": "Amanova Dog Adult Delicious Lamb Grain Free 100 gram",
+   "prijs": "1.56",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_pouch_lamb_5599.jpg",
+   "gecontroleerd": "2026-12-22T10:01:06.692Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-delicious-lamb-grain-free-300-gram": {
+   "naam": "Amanova Dog Adult Delicious Lamb Grain Free 300 gram",
+   "prijs": "3.99",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_pouch_lamb_1_9e7d.jpg",
+   "gecontroleerd": "2026-12-22T10:01:09.126Z"
+  },
   "https://huisdierenbazaar.nl/amanova-dog-adult-digestive-divine-rabbit-grain-free-10-kg": {
    "naam": "Amanova Dog Adult Digestive Divine Rabbit Grain Free 10 kg",
    "prijs": "93.94",
@@ -105,6 +145,70 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/g/f/gf_adult_exigent_iberian_pork_front_6e76.png",
    "gecontroleerd": "2026-12-21T10:41:48.620Z"
   },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-exigent-venison-supreme-low-grain-10-kg": {
+   "naam": "Amanova Dog Adult Exigent Venison Supreme Low Grain 10 kg",
+   "prijs": "92.06",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/F/R/FRONT_ADULT_EXIGENT_VENISON_SUPREME__1__0a4e.jpg",
+   "gecontroleerd": "2026-12-22T10:03:42.319Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-exigent-venison-supremelow-grain-2-kg": {
+   "naam": "Amanova Dog Adult Exigent Venison Supreme Low Grain 2 kg",
+   "prijs": "24.43",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/F/R/FRONT_ADULT_EXIGENT_VENISON_SUPREME__1__1fad.jpg",
+   "gecontroleerd": "2026-12-22T10:03:45.520Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-exquisity-chicken-pouch-grain-free-100-gram": {
+   "naam": "Amanova Dog Adult Exquisity Chicken Pouch Grain Free 100 gram",
+   "prijs": "1.56",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_pouch_100g_p_03_chicken_front_054d.png",
+   "gecontroleerd": "2026-12-22T10:00:26.169Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-exquisity-chicken-pouch-grain-free-300-gram": {
+   "naam": "Amanova Dog Adult Exquisity Chicken Pouch Grain Free 300 gram",
+   "prijs": "3.99",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_pouch_100g_p_03_chicken_front_1_c01c.png",
+   "gecontroleerd": "2026-12-22T10:00:28.879Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-iberian-pork-pouch-grain-free-100-gram": {
+   "naam": "Amanova Dog Adult Iberian Pork Pouch Grain Free 100 gram",
+   "prijs": "1.56",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_pouch_100g_p_04_iberian_pork_front_e707.png",
+   "gecontroleerd": "2026-12-22T10:00:37.255Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-iberian-pork-pouch-grain-free-300-gram": {
+   "naam": "Amanova Dog Adult Iberian Pork Pouch Grain Free 300 gram",
+   "prijs": "3.99",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_pouch_100g_p_04_iberian_pork_front_1_fde6.png",
+   "gecontroleerd": "2026-12-22T10:00:39.964Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-irresistible-beef-pouch-grain-free-100-gram": {
+   "naam": "Amanova Dog Adult Irresistible Beef Pouch Grain Free 100 gram",
+   "prijs": "1.56",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_pouch_100g_p_02_beef_front_6e8c.png",
+   "gecontroleerd": "2026-12-22T10:00:48.838Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-irresistible-beef-pouch-grain-free-300-gram": {
+   "naam": "Amanova Dog Adult Irresistible Beef Pouch Grain Free 300 gram",
+   "prijs": "3.99",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_pouch_100g_p_02_beef_front_1_22a1.png",
+   "gecontroleerd": "2026-12-22T10:00:52.116Z"
+  },
   "https://huisdierenbazaar.nl/amanova-dog-adult-large-exquisity-chicken-low-grain-12-kg": {
    "naam": "Amanova Dog Adult Large Exquisity Chicken Low Grain 12 kg",
    "prijs": "68.04",
@@ -112,6 +216,22 @@
    "categorie": "hond > hondenvoer > adult",
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/d/adult_large_exquisite_chicken_front_faef.png",
    "gecontroleerd": "2026-12-21T10:41:41.057Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-luscious-lamb-pork-pouch-grain-free-100-gram": {
+   "naam": "Amanova Dog Adult Luscious Lamb & Pork Pouch Grain Free 100 gram",
+   "prijs": "1.56",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_pouch_100g_p_05_lamb___pork_front_fe15.png",
+   "gecontroleerd": "2026-12-22T10:00:55.363Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-luscious-lamb-pork-pouch-grain-free-300-gram": {
+   "naam": "Amanova Dog Adult Luscious Lamb & Pork Pouch Grain Free 300 gram",
+   "prijs": "3.99",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_pouch_100g_p_05_lamb___pork_front_1_7b7e.png",
+   "gecontroleerd": "2026-12-22T10:00:57.813Z"
   },
   "https://huisdierenbazaar.nl/amanova-dog-adult-medium-exquisity-chicken-low-grain-12-kg": {
    "naam": "Amanova Dog Adult Medium Exquisity Chicken Low Grain 12 kg",
@@ -209,6 +329,30 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_mini_sensitive_lamb_1_33ff.jpg",
    "gecontroleerd": "2026-12-21T10:41:38.537Z"
   },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-mini-sensitive-salmon-deluxe-grain-free-2-kg": {
+   "naam": "Amanova Dog Adult Mini Sensitive Salmon DeLuxe Grain Free 2 kg",
+   "prijs": "23.97",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/g/f/gf_adult_mini_sensitive_salmon_deluxe_front_0a4b.png",
+   "gecontroleerd": "2026-12-22T10:00:09.371Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-mini-sensitive-salmon-deluxe-grain-free-7-kg": {
+   "naam": "Amanova Dog Adult Mini Sensitive Salmon DeLuxe Grain Free 7 kg",
+   "prijs": "67.41",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/g/f/gf_adult_mini_sensitive_salmon_deluxe_front_1_6aa7.png",
+   "gecontroleerd": "2026-12-22T10:00:12.085Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-mobility-fish-delicacy-low-grain-10-kg": {
+   "naam": "Amanova Dog Adult Mobility Fish Delicacy Low Grain 10 kg",
+   "prijs": "80.85",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/d/adult_mobility_fish_delicacy_front_1_c731.png",
+   "gecontroleerd": "2026-12-22T09:59:54.191Z"
+  },
   "https://huisdierenbazaar.nl/amanova-dog-adult-mobility-fish-delicacy-low-grain-2-kg": {
    "naam": "Amanova Dog Adult Mobility Fish Delicacy Low Grain 2 kg",
    "prijs": "21.6",
@@ -249,6 +393,70 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/g/f/gf_adult_sensitive_delicious_lamb_front_0801.png",
    "gecontroleerd": "2026-12-21T10:41:30.943Z"
   },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-sensitive-salmon-deluxe-grain-free-10-kg": {
+   "naam": "Amanova Dog Adult Sensitive Salmon DeLuxe Grain Free 10 kg",
+   "prijs": "80.85",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/g/f/gf_adult_sensitive_salmon_deluxe_front_1_6228.png",
+   "gecontroleerd": "2026-12-22T10:00:17.865Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-sensitive-salmon-deluxe-grain-free-2-kg": {
+   "naam": "Amanova Dog Adult Sensitive Salmon DeLuxe Grain Free 2 kg",
+   "prijs": "23.97",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/g/f/gf_adult_sensitive_salmon_deluxe_front_abb1.png",
+   "gecontroleerd": "2026-12-22T10:00:15.426Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-tasty-salmon-turkey-grain-free-100-gram": {
+   "naam": "Amanova Dog Adult Tasty Salmon & Turkey Grain Free 100 gram",
+   "prijs": "1.56",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_pouch_100g_p_06_salmon___turkey_front_6ff0.png",
+   "gecontroleerd": "2026-12-22T10:01:00.495Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-tasty-salmon-turkey-grain-free-300-gram": {
+   "naam": "Amanova Dog Adult Tasty Salmon & Turkey Grain Free 300 gram",
+   "prijs": "3.99",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_pouch_100g_p_06_salmon___turkey_front_1_c46b.png",
+   "gecontroleerd": "2026-12-22T10:01:03.961Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-turkey-delight-pouch-grain-free-100-gram": {
+   "naam": "Amanova Dog Adult Turkey Delight Pouch Grain Free 100 gram",
+   "prijs": "1.56",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_pouch_100g_p_07_turket_front_22a3.png",
+   "gecontroleerd": "2026-12-22T10:00:31.603Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-adult-turkey-delight-pouch-grain-free-300-gram": {
+   "naam": "Amanova Dog Adult Turkey Delight Pouch Grain Free 300 gram",
+   "prijs": "3.99",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_pouch_100g_p_07_turket_front_1_acc7.png",
+   "gecontroleerd": "2026-12-22T10:00:34.053Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-dental-chews-medium-large-180-gram": {
+   "naam": "Amanova Dog Dental Chews Medium & Large 180 gram",
+   "prijs": "4.15",
+   "merk": "Amanova",
+   "categorie": "hond > snacks en botten > dentasticks",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_dental_chews_medium_large_f0f6.png",
+   "gecontroleerd": "2026-12-22T10:01:15.689Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-dental-chews-small-mini-110-gram": {
+   "naam": "Amanova Dog Dental Chews Small & Mini 110 gram",
+   "prijs": "3.1",
+   "merk": "Amanova",
+   "categorie": "hond > snacks en botten > dentasticks",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_dental_chews_mini_069c.png",
+   "gecontroleerd": "2026-12-22T10:01:12.306Z"
+  },
   "https://huisdierenbazaar.nl/amanova-dog-mature-delicacy-white-fish-low-grain-10-kg": {
    "naam": "Amanova Dog Mature Delicacy White Fish Low Grain 10 kg",
    "prijs": "80.85",
@@ -265,6 +473,22 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/d/adult_mature_fish_delicacy_front_c28f.png",
    "gecontroleerd": "2026-12-21T10:42:08.785Z"
   },
+  "https://huisdierenbazaar.nl/amanova-dog-mature-mini-fish-delicacy-low-grain-2-kg": {
+   "naam": "Amanova Dog Mature Mini Fish Delicacy Low Grain 2 kg",
+   "prijs": "23.26",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > senior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/F/R/FRONT_MATURE_MINI_FISH_DELICACY__1__eebc.jpg",
+   "gecontroleerd": "2026-12-22T10:03:36.944Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-mature-mini-fish-delicacy-low-grain-7-kg": {
+   "naam": "Amanova Dog Mature Mini Fish Delicacy Low Grain 7 kg",
+   "prijs": "66.4",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > senior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/F/R/FRONT_MATURE_MINI_FISH_DELICACY_fe39.jpg",
+   "gecontroleerd": "2026-12-22T10:03:39.621Z"
+  },
   "https://huisdierenbazaar.nl/amanova-dog-puppy-digestive-divine-rabbit-grain-free-2-kg": {
    "naam": "Amanova Dog Puppy Digestive Divine Rabbit Grain Free 2 kg",
    "prijs": "27.54",
@@ -280,6 +504,22 @@
    "categorie": "hond > hondenvoer > graanvrij",
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/g/f/gf_puppy_digestive_divine_rabbit_front_1_3c6c.png",
    "gecontroleerd": "2026-12-21T10:41:56.178Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-puppy-exquisity-chicken-pouch-grain-free-100-gram": {
+   "naam": "Amanova Dog Puppy Exquisity Chicken Pouch Grain Free 100 gram",
+   "prijs": "1.56",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_pouch_100g_p_08_puppy_chicken_front_1752.png",
+   "gecontroleerd": "2026-12-22T10:00:20.331Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-puppy-exquisity-chicken-pouch-grain-free-300-gram": {
+   "naam": "Amanova Dog Puppy Exquisity Chicken Pouch Grain Free 300 gram",
+   "prijs": "3.99",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/a/m/amanova_pouch_100g_p_08_puppy_chicken_front_1_09c6.png",
+   "gecontroleerd": "2026-12-22T10:00:22.783Z"
   },
   "https://huisdierenbazaar.nl/amanova-dog-puppy-large-exquisity-chicken-low-grain-12-kg": {
    "naam": "Amanova Dog Puppy Large Exquisity Chicken Low Grain 12 kg",
@@ -313,9 +553,425 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/p/u/puppy_mini_exquisite_chicken_front_5dad.png",
    "gecontroleerd": "2026-12-21T10:41:10.736Z"
   },
+  "https://huisdierenbazaar.nl/amanova-dog-puppy-sensitive-salmon-deluxe-grain-free-2-kg": {
+   "naam": "Amanova Dog Puppy Sensitive Salmon DeLuxe Grain Free 2 kg",
+   "prijs": "25.17",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/g/f/gf_puppy_sensitive_salmon_deluxe_front_f15e.png",
+   "gecontroleerd": "2026-12-22T09:59:56.919Z"
+  },
+  "https://huisdierenbazaar.nl/amanova-dog-puppy-sensitive-salmon-deluxe-grain-free-7-kg": {
+   "naam": "Amanova Dog Puppy Sensitive Salmon DeLuxe Grain Free 7 kg",
+   "prijs": "69.79",
+   "merk": "Amanova",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/g/f/gf_puppy_sensitive_salmon_deluxe_front_1_c1ac.png",
+   "gecontroleerd": "2026-12-22T09:59:59.646Z"
+  },
+  "https://huisdierenbazaar.nl/animonda-integra-protect-dog-intestinal-chicken-400-gram": {
+   "naam": "Animonda Integra Protect Dog Intestinal Chicken 400 gram",
+   "prijs": "3.8",
+   "merk": "Animonda",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/A/_AM86414__Integra_Dog_Intestinal_Pure_Chicken_400_gram_b527.jpg",
+   "gecontroleerd": "2026-12-22T10:10:30.519Z"
+  },
+  "https://huisdierenbazaar.nl/animonda-integra-protect-dog-intestinal-veterinary-diet-4-kg": {
+   "naam": "Animonda Integra Protect Dog Intestinal Veterinary Diet 4 kg",
+   "prijs": "28.75",
+   "merk": "Animonda",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/A/_AM86415__Integra_Dog_Intestinal_Droog__4_kg.__babe.jpg",
+   "gecontroleerd": "2026-12-22T10:10:45.587Z"
+  },
+  "https://huisdierenbazaar.nl/animonda-integra-protect-dog-renal-beef-400-gram": {
+   "naam": "Animonda Integra Protect Dog Renal Beef 400 gram",
+   "prijs": "3.8",
+   "merk": "Animonda",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/A/_AM86404__Integra_Dog_Nieren_Beef_400_gram_a90a.jpg",
+   "gecontroleerd": "2026-12-22T10:10:42.319Z"
+  },
+  "https://huisdierenbazaar.nl/animonda-integra-protect-dog-renal-chicken-150-gram": {
+   "naam": "Animonda Integra Protect Dog Renal Chicken 150 gram",
+   "prijs": "1.99",
+   "merk": "Animonda",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/A/_AM86400__Integra_Dog_Nieren_Chicken_150_gram_36a8.jpg",
+   "gecontroleerd": "2026-12-22T10:10:25.641Z"
+  },
+  "https://huisdierenbazaar.nl/animonda-integra-protect-dog-renal-pork-150-gram": {
+   "naam": "Animonda Integra Protect Dog Renal Pork 150 gram",
+   "prijs": "1.99",
+   "merk": "Animonda",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/A/_AM86534__Integra_Dog_Nieren_Pork_150_gram_fadc.jpg",
+   "gecontroleerd": "2026-12-22T10:10:22.923Z"
+  },
+  "https://huisdierenbazaar.nl/animonda-integra-protect-dog-sensitive-chicken-parsnip-150-gram": {
+   "naam": "Animonda Integra Protect Dog Sensitive Chicken & Parsnip 150 gram",
+   "prijs": "1.99",
+   "merk": "Animonda",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/A/_AM86538__Integra_Dog_Sensitive_Chicken_Parsnip_150_gram_fe91.jpg",
+   "gecontroleerd": "2026-12-22T10:10:32.980Z"
+  },
+  "https://huisdierenbazaar.nl/animonda-integra-protect-dog-sensitive-lamb-amaranth-400-gram": {
+   "naam": "Animonda Integra Protect Dog Sensitive Lamb & Amaranth 400 gram",
+   "prijs": "4.4",
+   "merk": "Animonda",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/A/_AM86420__Integra_Dog_Sensitive_Lamb_Amaranth_400_gram_87f4.jpg",
+   "gecontroleerd": "2026-12-22T10:10:51.619Z"
+  },
+  "https://huisdierenbazaar.nl/animonda-integra-protect-dog-sensitive-turkey-parsnip-150-gram": {
+   "naam": "Animonda Integra Protect Dog Sensitive Turkey & Parsnip 150 gram",
+   "prijs": "1.99",
+   "merk": "Animonda",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/A/_AM86539__Integra_Dog_Sensitive_Turkey_Parsnip_150_gram_e2fa.jpg",
+   "gecontroleerd": "2026-12-22T10:10:28.074Z"
+  },
+  "https://huisdierenbazaar.nl/animonda-integra-protect-dog-sensitive-veterinary-diet-4-kg": {
+   "naam": "Animonda Integra Protect Dog Sensitive Veterinary Diet 4 kg",
+   "prijs": "33.55",
+   "merk": "Animonda",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/A/_AM86448__Integra_Dog_Sensitive_Droog__4_kg.__7544.jpg",
+   "gecontroleerd": "2026-12-22T10:10:54.939Z"
+  },
+  "https://huisdierenbazaar.nl/animonda-vom-feinsten-dog-adult-gourmet-ei-150-gram": {
+   "naam": "Animonda Vom Feinsten Dog Adult Gourmet & Ei 150 gram",
+   "prijs": "1.49",
+   "merk": "Animonda",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/n/Animonda_Vom_Feinsten_Dog_Adult_Gourmet___Ei_150_gram_dbd3.jpg",
+   "gecontroleerd": "2026-12-22T10:16:00.745Z"
+  },
+  "https://huisdierenbazaar.nl/animonda-vom-feinsten-dog-adult-hert-150-gram": {
+   "naam": "Animonda Vom Feinsten Dog Adult Hert 150 gram",
+   "prijs": "1.49",
+   "merk": "Animonda",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/n/Animonda_Vom_Feinsten_Dog_Adult_Hert_150_gram_393d.jpg",
+   "gecontroleerd": "2026-12-22T10:16:08.927Z"
+  },
+  "https://huisdierenbazaar.nl/animonda-vom-feinsten-dog-adult-kalkoen-lam-150-gram": {
+   "naam": "Animonda Vom Feinsten Dog Adult Kalkoen & Lam 150 gram",
+   "prijs": "1.49",
+   "merk": "Animonda",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/A/_AM82611__Animonda_Vom_Feinsten_Dog_Adult_Kalk_Lam__150_gr.__eb0a.jpg",
+   "gecontroleerd": "2026-12-22T10:15:57.991Z"
+  },
+  "https://huisdierenbazaar.nl/animonda-vom-feinsten-dog-adult-rund-aardappel-150-gram": {
+   "naam": "Animonda Vom Feinsten Dog Adult Rund & Aardappel 150 gram",
+   "prijs": "1.49",
+   "merk": "Animonda",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/A/_AM82615__Animonda_Vom_Feinsten_Dog_Adult_Rund_Aard.__150_gr.__36c1.jpg",
+   "gecontroleerd": "2026-12-22T10:15:50.116Z"
+  },
+  "https://huisdierenbazaar.nl/animonda-vom-feinsten-dog-adult-rund-kalkoenhart-150-gram": {
+   "naam": "Animonda Vom Feinsten Dog Adult Rund & Kalkoenhart 150 gram",
+   "prijs": "1.49",
+   "merk": "Animonda",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/A/_AM82612__Anionda_Vom_Feinsten_Dog_Adult_Rund_Kalkoenhart__150_gr.__2973.jpg",
+   "gecontroleerd": "2026-12-22T10:15:52.553Z"
+  },
+  "https://huisdierenbazaar.nl/animonda-vom-feinsten-dog-adult-rund-kipfilet-150-gram": {
+   "naam": "Animonda Vom Feinsten Dog Adult Rund & Kipfilet 150 gram",
+   "prijs": "1.49",
+   "merk": "Animonda",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/A/_AM82301__Animonda_Feinsten_Dog_Adult_Rund_Kipfilet__22_x_150_gr.__2a6c.jpg",
+   "gecontroleerd": "2026-12-22T10:15:55.271Z"
+  },
+  "https://huisdierenbazaar.nl/animonda-vom-feinsten-dog-gourmet-adult-rund-ei-150-gram": {
+   "naam": "Animonda Vom Feinsten Dog Gourmet Adult Rund & Ei 150 gram",
+   "prijs": "1.49",
+   "merk": "Animonda",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/n/Animonda_Vom_Feinsten_Dog_Gourmet_Adult_Rund__Ei_150_gram_0571.jpg",
+   "gecontroleerd": "2026-12-22T10:16:06.209Z"
+  },
+  "https://huisdierenbazaar.nl/animonda-vom-feinsten-dog-senior-kalkoenhart-150-gram": {
+   "naam": "Animonda Vom Feinsten Dog Senior Kalkoenhart 150 gram",
+   "prijs": "1.49",
+   "merk": "Animonda",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/n/Animonda_Vom_Feinsten_Dog_Senior_Kalkoenhart_150_gram_4138.jpg",
+   "gecontroleerd": "2026-12-22T10:16:03.463Z"
+  },
+  "https://huisdierenbazaar.nl/arion-hondenvoer-essential-adult-basic-207-15-kg": {
+   "naam": "Arion hondenvoer Essential Adult Basic 20/7 15 kg",
+   "prijs": "29.99",
+   "merk": "Arion",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/r/Arion_Fresh_hondenvoer_Essential_Adult_Basic_15kg_3739.png",
+   "gecontroleerd": "2026-12-22T10:14:43.502Z"
+  },
+  "https://huisdierenbazaar.nl/arion-hondenvoer-essential-adult-croc-2510-15-kg": {
+   "naam": "Arion hondenvoer Essential Adult Croc 25/10 15 kg",
+   "prijs": "32.95",
+   "merk": "Arion",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/_/file.b0610579bf4a21c4ed8e6bb6981891899b3335b9_Arion_Fresh_hondenvoer_Essential_Adult_Croc_15kg",
+   "gecontroleerd": "2026-12-22T10:14:35.112Z"
+  },
+  "https://huisdierenbazaar.nl/arion-hondenvoer-essential-adult-sport-2915-15-kg": {
+   "naam": "Arion hondenvoer Essential Adult Sport 29/15 15 kg",
+   "prijs": "33.95",
+   "merk": "Arion",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/r/Arion_Fresh_hondenvoer_Essential_Adult_Sport_15kg_15ba.png",
+   "gecontroleerd": "2026-12-22T10:14:40.801Z"
+  },
+  "https://huisdierenbazaar.nl/arion-hondenvoer-fresh-adult-active-12-kg": {
+   "naam": "Arion hondenvoer Fresh Adult Active 12 kg",
+   "prijs": "39.95",
+   "merk": "Arion",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/r/Arion_Fresh_hondenvoer_Adult_Active_12kg_f38e.png",
+   "gecontroleerd": "2026-12-22T10:14:48.914Z"
+  },
+  "https://huisdierenbazaar.nl/arion-hondenvoer-fresh-adult-mediumlarge-12-kg": {
+   "naam": "Arion hondenvoer Fresh Adult Medium/Large 12 kg",
+   "prijs": "36.95",
+   "merk": "Arion",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/r/Arion_Fresh_hondenvoer_Adult_Medium_Large_12kg_e651.png",
+   "gecontroleerd": "2026-12-22T10:14:31.848Z"
+  },
+  "https://huisdierenbazaar.nl/arion-hondenvoer-fresh-adult-sensitive-12-kg": {
+   "naam": "Arion hondenvoer Fresh Adult Sensitive 12 kg",
+   "prijs": "39.95",
+   "merk": "Arion",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/r/Arion_Fresh_hondenvoer_Adult_Sensitive_12kg_c8a8.png",
+   "gecontroleerd": "2026-12-22T10:14:51.622Z"
+  },
+  "https://huisdierenbazaar.nl/arion-hondenvoer-fresh-junior-12-kg": {
+   "naam": "Arion hondenvoer Fresh Junior 12 kg",
+   "prijs": "36.95",
+   "merk": "Arion",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/r/Arion_Fresh_hondenvoer_Junior_12kg_caf9.png",
+   "gecontroleerd": "2026-12-22T10:14:38.355Z"
+  },
+  "https://huisdierenbazaar.nl/arion-hondenvoer-fresh-senior-light-12-kg": {
+   "naam": "Arion hondenvoer Fresh Senior Light 12 kg",
+   "prijs": "37.95",
+   "merk": "Arion",
+   "categorie": "hond > hondenvoer > senior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/r/Arion_Fresh_hondenvoer_Senior__Light_12kg_53a9.png",
+   "gecontroleerd": "2026-12-22T10:14:46.213Z"
+  },
+  "https://huisdierenbazaar.nl/arion-hondenvoer-original-adult-large-skin-coat-12-kg": {
+   "naam": "Arion hondenvoer Original Adult Large Skin & Coat 12 kg",
+   "prijs": "67.95",
+   "merk": "Arion",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/r/Arion_hondenvoer_Original_Adult_Large_Skin_Coat_12kg_bf0c.png",
+   "gecontroleerd": "2026-12-22T10:11:11.525Z"
+  },
+  "https://huisdierenbazaar.nl/arion-hondenvoer-original-adult-medium-skin-coat-12-kg": {
+   "naam": "Arion hondenvoer Original Adult Medium Skin & Coat 12 kg",
+   "prijs": "67.95",
+   "merk": "Arion",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/r/Arion_hondenvoer_Original_Adult_Medium_Skin_Coat_12kg_5997.png",
+   "gecontroleerd": "2026-12-22T10:11:00.368Z"
+  },
+  "https://huisdierenbazaar.nl/arion-hondenvoer-original-all-breed-high-energy-12-kg": {
+   "naam": "Arion hondenvoer Original All Breed High Energy 12 kg",
+   "prijs": "56.95",
+   "merk": "Arion",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/r/Arion_hondenvoer_Original_All_Breed_High_Energy_12kg_a23d.png",
+   "gecontroleerd": "2026-12-22T10:11:16.928Z"
+  },
+  "https://huisdierenbazaar.nl/arion-hondenvoer-original-all-breed-light-12-kg": {
+   "naam": "Arion hondenvoer Original All Breed Light 12 kg",
+   "prijs": "54.95",
+   "merk": "Arion",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/r/Arion_hondenvoer_Original_All_Breed_Light_12jg_2607.png",
+   "gecontroleerd": "2026-12-22T10:11:19.655Z"
+  },
+  "https://huisdierenbazaar.nl/arion-hondenvoer-original-maintenance-adult-giant-12-kg": {
+   "naam": "Arion hondenvoer Original  Maintenance Adult Giant 12 kg",
+   "prijs": "56.95",
+   "merk": "Arion",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/r/Arion_hondenvoer_Maintenance_Adult_Giant_12kg_d8b1.png",
+   "gecontroleerd": "2026-12-22T10:11:08.776Z"
+  },
+  "https://huisdierenbazaar.nl/arion-hondenvoer-original-maintenance-adult-large-12-kg": {
+   "naam": "Arion hondenvoer Original Maintenance Adult Large 12 kg",
+   "prijs": "54.95",
+   "merk": "Arion",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/r/Arion_hondenvoer_Maintenance_Adult_Large_12kg_51fd.png",
+   "gecontroleerd": "2026-12-22T10:11:05.520Z"
+  },
+  "https://huisdierenbazaar.nl/arion-hondenvoer-original-maintenance-adult-medium-12-kg": {
+   "naam": "Arion hondenvoer Original Maintenance Adult Medium 12 kg",
+   "prijs": "49.95",
+   "merk": "Arion",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/r/Arion_hondenvoer_Maintenance_Adult_Medium_12kg_19de.png",
+   "gecontroleerd": "2026-12-22T10:11:03.076Z"
+  },
+  "https://huisdierenbazaar.nl/arion-hondenvoer-original-maintenance-adult-sensitive-large-12-kg": {
+   "naam": "Arion hondenvoer Original Maintenance Adult Sensitive Large 12 kg",
+   "prijs": "67.95",
+   "merk": "Arion",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/r/Arion_hondenvoer_Maintenance_Adult_Sensitive_Large_12kg_ffcb.png",
+   "gecontroleerd": "2026-12-22T10:11:22.657Z"
+  },
+  "https://huisdierenbazaar.nl/arion-hondenvoer-original-maintenance-adult-sensitive-medium-12-kg": {
+   "naam": "Arion hondenvoer Original  Maintenance Adult Sensitive Medium 12 kg",
+   "prijs": "66.95",
+   "merk": "Arion",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/r/Arion_hondenvoer_Maintenance_Adult_Sensitive_Medium_12kg_b962.png",
+   "gecontroleerd": "2026-12-22T10:11:26.095Z"
+  },
+  "https://huisdierenbazaar.nl/arion-hondenvoer-original-mediumlarge-mature-7-12-kg": {
+   "naam": "Arion hondenvoer Original Medium/Large Mature + 7 12 kg",
+   "prijs": "54.95",
+   "merk": "Arion",
+   "categorie": "hond > hondenvoer > senior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/A/r/Arion_hondenvoer_Original_Medium_Large_Mature_12kg_9193.png",
+   "gecontroleerd": "2026-12-22T10:11:14.239Z"
+  },
   "https://huisdierenbazaar.nl/beaphar-vlo-kill-hond-vanaf-11-kg": {
    "geenVoer": true,
    "gecontroleerd": "2026-12-21T10:23:55.930Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-bagel-met-kip-en-lam-200-gram": {
+   "naam": "Beeztees Hondensnack Bagel met Kip en Lam 200 gram",
+   "prijs": "6.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782727_a43c.jpg",
+   "gecontroleerd": "2026-12-22T10:07:34.932Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-cookie-wraps-met-kip-maat-large-200-gram": {
+   "naam": "Beeztees Hondensnack Cookie Wraps met Kip Maat Large 200 gram",
+   "prijs": "6.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782714_7ce7.jpg",
+   "gecontroleerd": "2026-12-22T10:07:01.250Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-cookie-wraps-met-kip-maat-medium-200-gram": {
+   "naam": "Beeztees Hondensnack Cookie Wraps met Kip Maat Medium 200 gram",
+   "prijs": "6.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782712_ea20.jpg",
+   "gecontroleerd": "2026-12-22T10:06:28.416Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-cookie-wraps-met-kip-maat-medium-400-gram": {
+   "naam": "Beeztees Hondensnack Cookie Wraps met Kip Maat Medium 400 gram",
+   "prijs": "11.99",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782713_3052.jpg",
+   "gecontroleerd": "2026-12-22T10:06:55.637Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-cookie-wraps-met-kip-maat-small-200-gram": {
+   "naam": "Beeztees Hondensnack Cookie Wraps met Kip Maat Small 200 gram",
+   "prijs": "6.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782710_a3d8.jpg",
+   "gecontroleerd": "2026-12-22T10:06:50.237Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-cookie-wraps-met-kip-maat-small-400-gram": {
+   "naam": "Beeztees Hondensnack Cookie Wraps met Kip Maat Small 400 gram",
+   "prijs": "11.99",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782711_4f25.jpg",
+   "gecontroleerd": "2026-12-22T10:06:25.716Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-deli-mix-voordeelemmer-1400-gram": {
+   "naam": "Beeztees Hondensnack Deli Mix Voordeelemmer 1400 gram",
+   "prijs": "14.99",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > beloningsnacks",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0785091_06ca.jpg",
+   "gecontroleerd": "2026-12-22T10:02:26.721Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-dumbbells-met-kip-en-rijst-200-gram": {
+   "naam": "Beeztees Hondensnack Dumbbells met Kip en Rijst 200 gram",
+   "prijs": "6.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782704_2102.jpg",
+   "gecontroleerd": "2026-12-22T10:06:47.791Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-eend-staafjes-met-vis-200-gram": {
+   "naam": "Beeztees Hondensnack Eend Staafjes met Vis 200 gram",
+   "prijs": "6.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782721_242a.jpg",
+   "gecontroleerd": "2026-12-22T10:07:12.052Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-eenden-cubes-200-gram": {
+   "naam": "Beeztees Hondensnack Eenden Cubes 200 gram",
+   "prijs": "6.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782715_5a89.jpg",
+   "gecontroleerd": "2026-12-22T10:07:31.929Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-eenden-cubes-400-gram": {
+   "naam": "Beeztees Hondensnack Eenden Cubes 400 gram",
+   "prijs": "11.99",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782716_2aca.jpg",
+   "gecontroleerd": "2026-12-22T10:07:23.441Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-eendenfilet-200-gram": {
+   "naam": "Beeztees Hondensnack Eendenfilet 200 gram",
+   "prijs": "6.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782719_e37d.jpg",
+   "gecontroleerd": "2026-12-22T10:07:20.174Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-eendenfilet-400-gram": {
+   "naam": "Beeztees Hondensnack Eendenfilet 400 gram",
+   "prijs": "11.99",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782720_1715.jpg",
+   "gecontroleerd": "2026-12-22T10:07:14.767Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-fun-mix-voordeelemmer-1400-gram": {
+   "naam": "Beeztees Hondensnack Fun Mix Voordeelemmer 1400 gram",
+   "prijs": "12.99",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > beloningsnacks",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0785090_f16d.jpg",
+   "gecontroleerd": "2026-12-22T10:02:30.065Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-gevulde-honijnenoren-met-eend-voordeelverpakking-250-gram": {
+   "naam": "Beeztees Hondensnack Gevulde Konijnenoren met Eend Voordeelverpakking 250 gram",
+   "prijs": "8.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782555_9ee6.jpg",
+   "gecontroleerd": "2026-12-22T10:02:38.793Z"
   },
   "https://huisdierenbazaar.nl/beeztees-hondensnack-kauwribbies-eend-6-stuks": {
    "naam": "Beeztees hondensnack Kauwribbies Eend 6 stuks",
@@ -332,6 +988,190 @@
    "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/0/7/0779160_973d.jpg",
    "gecontroleerd": "2026-12-21T10:31:01.841Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-kip-bites-met-vis-200-gram": {
+   "naam": "Beeztees Hondensnack Kip Bites met Vis 200 gram",
+   "prijs": "6.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782703_66b7.jpg",
+   "gecontroleerd": "2026-12-22T10:06:39.646Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-kip-coins-met-vis-200-gram": {
+   "naam": "Beeztees Hondensnack Kip Coins met Vis 200 gram",
+   "prijs": "6.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782723_39e0.jpg",
+   "gecontroleerd": "2026-12-22T10:07:37.637Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-kip-coins-met-vis-400-gram": {
+   "naam": "Beeztees Hondensnack Kip Coins met Vis 400 gram",
+   "prijs": "11.99",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782724_1b41.jpg",
+   "gecontroleerd": "2026-12-22T10:07:28.627Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-kip-cubes-200-gram": {
+   "naam": "Beeztees Hondensnack Kip Cubes 200 gram",
+   "prijs": "6.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782717_d5d3.jpg",
+   "gecontroleerd": "2026-12-22T10:07:09.350Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-kip-cubes-400-gram": {
+   "naam": "Beeztees Hondensnack Kip Cubes 400 gram",
+   "prijs": "11.99",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782718_d27c.jpg",
+   "gecontroleerd": "2026-12-22T10:07:03.945Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-kip-staafjes-met-vis-200-gram": {
+   "naam": "Beeztees Hondensnack Kip Staafjes met Vis 200 gram",
+   "prijs": "6.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782722_0b30.jpg",
+   "gecontroleerd": "2026-12-22T10:07:17.467Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-kip-sushi-met-vis-200-gram": {
+   "naam": "Beeztees Hondensnack Kip Sushi met Vis 200 gram",
+   "prijs": "6.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782725_594e.jpg",
+   "gecontroleerd": "2026-12-22T10:07:06.649Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-kip-sushi-met-vis-400-gram": {
+   "naam": "Beeztees Hondensnack Kip Sushi met Vis 400 gram",
+   "prijs": "11.99",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782725_da98.jpg",
+   "gecontroleerd": "2026-12-22T10:07:25.916Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-kip-twirls-met-vis-200-gram": {
+   "naam": "Beeztees Hondensnack Kip Twirls met Vis 200 gram",
+   "prijs": "6.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782705_d83d.jpg",
+   "gecontroleerd": "2026-12-22T10:06:36.945Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-kip-twirls-met-vis-400-gram": {
+   "naam": "Beeztees Hondensnack Kip Twirls met Vis 400 gram",
+   "prijs": "11.99",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782706_6ee5.jpg",
+   "gecontroleerd": "2026-12-22T10:06:34.466Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-kipfilet-met-vis-400-gram": {
+   "naam": "Beeztees Hondensnack Kipfilet met Vis 400 gram",
+   "prijs": "10.99",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782673_2c84.jpg",
+   "gecontroleerd": "2026-12-22T10:03:19.003Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-kipfilet-strips-400-gram": {
+   "naam": "Beeztees Hondensnack Kipfilet Strips 400 gram",
+   "prijs": "10.99",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782670_79c7.jpg",
+   "gecontroleerd": "2026-12-22T10:03:31.001Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-kipfilet-strips-900-gram": {
+   "naam": "Beeztees Hondensnack Kipfilet Strips 900 gram",
+   "prijs": "21.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782675_40f7.jpg",
+   "gecontroleerd": "2026-12-22T10:03:27.663Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-kipfilet-strips-met-eend-400-gram": {
+   "naam": "Beeztees Hondensnack Kipfilet Strips met Eend 400 gram",
+   "prijs": "10.99",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782672_addd.jpg",
+   "gecontroleerd": "2026-12-22T10:03:24.952Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-kipfilet-strips-met-eend-900-gram": {
+   "naam": "Beeztees Hondensnack Kipfilet Strips met Eend 900 gram",
+   "prijs": "21.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782677_5fa0.jpg",
+   "gecontroleerd": "2026-12-22T10:03:12.448Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-kipfilet-strips-met-lam-400-gram": {
+   "naam": "Beeztees Hondensnack Kipfilet Strips met Lam 400 gram",
+   "prijs": "10.99",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782671_de71.jpg",
+   "gecontroleerd": "2026-12-22T10:03:06.501Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-kipfilet-strips-met-lam-900-gram": {
+   "naam": "Beeztees Hondensnack Kipfilet Strips met Lam 900 gram",
+   "prijs": "21.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782676_6439.jpg",
+   "gecontroleerd": "2026-12-22T10:03:22.269Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-kipfilet-strips-met-vis-900-gram": {
+   "naam": "Beeztees Hondensnack Kipfilet met Vis 900 gram",
+   "prijs": "21.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782678_e843.jpg",
+   "gecontroleerd": "2026-12-22T10:03:09.212Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-kippenborstfilets-400-gram": {
+   "naam": "Beeztees Hondensnack Kippenborstfilets 400 gram",
+   "prijs": "10.99",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782674_4f61.jpg",
+   "gecontroleerd": "2026-12-22T10:03:34.244Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-kippenborstfilets-900-gram": {
+   "naam": "Beeztees Hondensnack Kippenborstfilets 900 gram",
+   "prijs": "21.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782679_b200.jpg",
+   "gecontroleerd": "2026-12-22T10:03:15.706Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-lamskophuid-volumevoordeel-300-gram": {
+   "naam": "Beeztees Hondensnack Lamskophuid Volumevoordeel 300 gram",
+   "prijs": "8.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782308_6919.jpg",
+   "gecontroleerd": "2026-12-22T10:02:32.764Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-long-cubes-voordeelverpakking-250-gram": {
+   "naam": "Beeztees hondensnack Long Cubes Voordeelverpakking 250 gram",
+   "prijs": "8.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0781527_46e3.jpg",
+   "gecontroleerd": "2026-12-22T10:02:24.033Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-long-voordeelverpakking-400-gram": {
+   "naam": "Beeztees Hondensnack Long Voordeelverpakking 400 gram",
+   "prijs": "8.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782381_e072.jpg",
+   "gecontroleerd": "2026-12-22T10:02:41.507Z"
   },
   "https://huisdierenbazaar.nl/beeztees-hondensnack-mjammies-kip-450-gram": {
    "naam": "Beeztees hondensnack Mjammies Kip 450 gram",
@@ -356,6 +1196,94 @@
    "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/0/7/0785071_det1_5781.jpg",
    "gecontroleerd": "2026-12-21T10:30:19.415Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-party-bones-met-eend-200-gram": {
+   "naam": "Beeztees Hondensnack Party Bones met Eend 200 gram",
+   "prijs": "6.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782709_dbc0.jpg",
+   "gecontroleerd": "2026-12-22T10:06:22.414Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-party-bones-met-kip-200-gram": {
+   "naam": "Beeztees Hondensnack Party Bones met Kip 200 gram",
+   "prijs": "6.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782707_52ea.jpg",
+   "gecontroleerd": "2026-12-22T10:06:42.333Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-party-bones-met-kip-400-gram": {
+   "naam": "Beeztees Hondensnack Party Bones met Kip 400 gram",
+   "prijs": "11.99",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782708_c30a.jpg",
+   "gecontroleerd": "2026-12-22T10:06:58.091Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-varkensoorpitten-voordeelverpakking-520-gram": {
+   "naam": "Beeztees Hondensnack Varkensoorpitten Voordeelverpakking 520 gram",
+   "prijs": "8.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782379_51cf.jpg",
+   "gecontroleerd": "2026-12-22T10:02:36.084Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-yakstaaf-l-130-150-gram": {
+   "naam": "Beeztees Hondensnack Yakstaaf L 130-150 gram",
+   "prijs": "15.99",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0786152_6642.jpg",
+   "gecontroleerd": "2026-12-22T10:02:18.065Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-yakstaaf-m-100-120-gram": {
+   "naam": "Beeztees Hondensnack Yakstaaf M 100-120 gram",
+   "prijs": "12.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0786151_4554.jpg",
+   "gecontroleerd": "2026-12-22T10:02:21.345Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-yakstaaf-s-60-85-gram": {
+   "naam": "Beeztees Hondensnack Yakstaaf S 60-85 gram",
+   "prijs": "8.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0786150_d539.jpg",
+   "gecontroleerd": "2026-12-22T10:02:14.791Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-yakstaaf-xl_155_185_gram": {
+   "naam": "Beeztees Hondensnack Yakstaaf XL 155-185 gram",
+   "prijs": "17.99",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0786153_57c3.jpg",
+   "gecontroleerd": "2026-12-22T10:02:12.084Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-zoete-aardappel-bites-met-eend-200-gram": {
+   "naam": "Beeztees Hondensnack Zoete Aardappel Bites met Eend 200 gram",
+   "prijs": "6.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782701_5bea.jpg",
+   "gecontroleerd": "2026-12-22T10:06:52.936Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-zoete-aardappel-bites-met-eend-400-gram": {
+   "naam": "Beeztees Hondensnack Zoete Aardappel Bites met Eend 400 gram",
+   "prijs": "11.99",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782702_b9d4.jpg",
+   "gecontroleerd": "2026-12-22T10:06:45.090Z"
+  },
+  "https://huisdierenbazaar.nl/beeztees-hondensnack-zoete-aardappel-bites-met-kip-200-gram": {
+   "naam": "Beeztees Hondensnack Zoete Aardappel Bites met Kip 200 gram",
+   "prijs": "6.49",
+   "merk": "Beeztees",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/W/e/Webimage_0782700_680b.jpg",
+   "gecontroleerd": "2026-12-22T10:06:31.165Z"
   },
   "https://huisdierenbazaar.nl/beeztees-puppy-flatino-flamingo-draak-yi-groen-70-x-16-x-10-cm": {
    "geenVoer": true,
@@ -421,6 +1349,582 @@
    "geenVoer": true,
    "gecontroleerd": "2026-12-21T10:40:10.490Z"
   },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-geperst-adult-135-kg": {
+   "naam": "BF Petfood hondenvoer Geperst Adult 13,5 kg",
+   "prijs": "54.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > geperst",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/F/BFpetfood_hondenvoer_geperst_adult_13_5kg_e504.png",
+   "gecontroleerd": "2026-12-22T10:13:38.018Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-geperst-graanvrij-zalm-135-kg": {
+   "naam": "BF Petfood hondenvoer Geperst Graanvrij Zalm 13,5 kg",
+   "prijs": "89.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/F/BFpetfood_hondenvoer_geperst_graanvrij_Zalm_13_5kg_72f2.png",
+   "gecontroleerd": "2026-12-22T10:13:26.411Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-geperst-lam-135-kg": {
+   "naam": "BF Petfood hondenvoer Geperst Lam 13,5 kg",
+   "prijs": "59.45",
+   "merk": "",
+   "categorie": "hond > hondenvoer > geperst",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/F/BFpetfood_hondenvoer_geperst_lam_13_5kg_ed3f.png",
+   "gecontroleerd": "2026-12-22T10:13:18.578Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-geperst-minimedium-135-kg": {
+   "naam": "BF Petfood hondenvoer Geperst Mini/Medium 13,5 kg",
+   "prijs": "59.45",
+   "merk": "",
+   "categorie": "hond > hondenvoer > geperst",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/F/BFpetfood_hondenvoer_geperst_Mini_medium_13_5_kg_84d0.png",
+   "gecontroleerd": "2026-12-22T10:13:32.163Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-geperst-senior-135-kg": {
+   "naam": "BF Petfood hondenvoer Geperst Senior 13,5 kg",
+   "prijs": "55.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > geperst",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/F/BFpetfood_hondenvoer_geperst_senior_13_5kg_5e36.png",
+   "gecontroleerd": "2026-12-22T10:13:28.883Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-krokant-active-high-energy-125-kg": {
+   "naam": "BF Petfood hondenvoer Krokant Active High Energy 12,5 kg",
+   "prijs": "57.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/b/f/bf_petfood_hondenvoer_active_high_energy_12_5_kg_18b9.png",
+   "gecontroleerd": "2026-12-22T10:13:59.463Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-krokant-adult-125-kg": {
+   "naam": "BF Petfood hondenvoer Krokant Adult 12,5 kg",
+   "prijs": "54.5",
+   "merk": "",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/b/f/bf_petfood_hondenvoer_krokant_adult_12_5_kg_dd6d.png",
+   "gecontroleerd": "2026-12-22T10:13:35.319Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-krokant-adult-small-breed-5-kg": {
+   "naam": "BF Petfood hondenvoer Krokant Adult Small Breed 5 kg",
+   "prijs": "34.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/b/f/bf_petfood_hondenvoer_krokant_adult_small_breed_5_kg_1df6.png",
+   "gecontroleerd": "2026-12-22T10:14:07.589Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-krokant-control-small-breed-5-kg": {
+   "naam": "BF Petfood hondenvoer Krokant Control Small Breed 5 kg",
+   "prijs": "34.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/b/f/bf_petfood_hondenvoer_control_small_breed_5_kg_a506.png",
+   "gecontroleerd": "2026-12-22T10:13:46.143Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-krokant-giant-souplesse-125-kg": {
+   "naam": "BF Petfood hondenvoer Krokant Giant Souplesse 12,5 kg",
+   "prijs": "52.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/b/f/bf_petfood_hondenvoer_giant_souplesse_12_5_kg_aafa.png",
+   "gecontroleerd": "2026-12-22T10:13:51.543Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-krokant-graanvrij-kalkoen-125-kg": {
+   "naam": "BF Petfood hondenvoer Krokant Graanvrij Kalkoen 12,5 kg",
+   "prijs": "59.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/b/f/bf_petfood_hondenvoer_graanvrij_kalkoen_12_5_kg_44c7.png",
+   "gecontroleerd": "2026-12-22T10:14:02.169Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-krokant-lam-rijst-125-kg": {
+   "naam": "BF Petfood hondenvoer Krokant Lam & Rijst 12,5 kg",
+   "prijs": "57.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/b/f/bf_petfood_hondenvoer_lam_rijst_12_5_kg_9207.png",
+   "gecontroleerd": "2026-12-22T10:13:56.733Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-krokant-puppy-125-kg": {
+   "naam": "BF Petfood hondenvoer Krokant Puppy 12,5 kg",
+   "prijs": "57.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/b/f/bf_petfood_hondenvoer_krokant_puppy_12_5_kg_4bcb.png",
+   "gecontroleerd": "2026-12-22T10:13:21.266Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-krokant-puppy-small-breed-5-kg": {
+   "naam": "BF Petfood hondenvoer Krokant Puppy Small Breed 5 kg",
+   "prijs": "34.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/b/f/bf_petfood_hondenvoer_krokant_puppy_small_breed_5_kg_0f7b.png",
+   "gecontroleerd": "2026-12-22T10:13:40.729Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-krokant-senior-small-breed-5-kg": {
+   "naam": "BF Petfood hondenvoer Krokant Senior Small Breed 5 kg",
+   "prijs": "34.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > senior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/b/f/bf_petfood_hondenvoer_senior_small_breed_5_kg_6538.png",
+   "gecontroleerd": "2026-12-22T10:13:43.438Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-krokant-senior-souplesse-125-kg": {
+   "naam": "BF Petfood hondenvoer Krokant Senior Souplesse 12,5 kg",
+   "prijs": "52.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > senior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/b/f/bf_petfood_hondenvoer_krokant_senior_12_5_kg_72cf.png",
+   "gecontroleerd": "2026-12-22T10:13:23.972Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-krokant-sensitive-small-breed-5-kg": {
+   "naam": "BF Petfood hondenvoer Krokant Sensitive Small Breed 5 kg",
+   "prijs": "34.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/b/f/bf_petfood_hondenvoer_sensitive_small_breed_5_kg_87d0.png",
+   "gecontroleerd": "2026-12-22T10:13:48.843Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-krokant-weight-control-sterilised-125-kg": {
+   "naam": "BF Petfood hondenvoer Krokant Weight Control & Sterilised 12,5 kg",
+   "prijs": "57.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/b/f/bf_petfood_hondenvoer_weight_control_12_5_kg_7cbd.png",
+   "gecontroleerd": "2026-12-22T10:13:54.261Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-vleesvoeding-compleet-kipeend-7-x-90-gram": {
+   "naam": "BF Petfood hondenvoer Vleesvoeding Compleet Kip/Eend 7 x 90 gram",
+   "prijs": "6.5",
+   "merk": "",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/b/f/bf_petfood_hondenvoer_vleesvoeding_compleet_kip_eend_7_x_90gram_1105.png",
+   "gecontroleerd": "2026-12-22T10:14:21.155Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-vleesvoeding-compleet-kiplam-7-x-90-gram": {
+   "naam": "BF Petfood hondenvoer Vleesvoeding Compleet Kip/Lam 7 x 90 gram",
+   "prijs": "6.5",
+   "merk": "",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/b/f/bf_petfood_hondenvoer_vleesvoeding_compleet_kip_lam_7_x_90gram_75f5.png",
+   "gecontroleerd": "2026-12-22T10:14:04.881Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-vleesvoeding-compleet-kipzalm-7-x-90-gram": {
+   "naam": "BF Petfood hondenvoer Vleesvoeding Compleet Kip/Zalm 7 x 90 gram",
+   "prijs": "6.5",
+   "merk": "",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/b/f/bf_petfood_hondenvoer_vleesvoeding_compleet_kip_zalm_7_x_90gram_f13a.png",
+   "gecontroleerd": "2026-12-22T10:14:10.346Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-vleesvoeding-compleet-worst-kipeend-800-gram": {
+   "naam": "BF Petfood hondenvoer Vleesvoeding Compleet Worst Kip/Eend 800 gram",
+   "prijs": "5.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/b/f/bf_petfood_hondenvoer_vleesvoeding_compleet_kip_eend_800gram_0e20.png",
+   "gecontroleerd": "2026-12-22T10:14:13.060Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-vleesvoeding-compleet-worst-kiplam-800-gram": {
+   "naam": "BF Petfood hondenvoer Vleesvoeding Compleet Worst Kip/Lam 800 gram",
+   "prijs": "5.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/b/f/bf_petfood_hondenvoer_vleesvoeding_compleet_kip_lam_800gram_a18d.png",
+   "gecontroleerd": "2026-12-22T10:14:18.453Z"
+  },
+  "https://huisdierenbazaar.nl/bf-petfood-hondenvoer-vleesvoeding-compleet-worst-kipzalm-800-gram": {
+   "naam": "BF Petfood hondenvoer Vleesvoeding Compleet Worst Kip/Zalm 800 gram",
+   "prijs": "5.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/b/f/bf_petfood_hondenvoer_vleesvoeding_compleet_kip_zalm_800gram_a540.png",
+   "gecontroleerd": "2026-12-22T10:14:15.745Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondendsnack-butchery-beef-meat-flat-125-gram": {
+   "naam": "Braaaf Hondendsnack Butchery Beef Meat Flat 125 gram",
+   "prijs": "6.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Butchery_beef_meat_flat_125_gram_8cf4.png",
+   "gecontroleerd": "2026-12-22T10:07:53.374Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-beef-steak-filet-with-fish-12-cm-85-gram": {
+   "naam": "Braaaf Hondensnack Beef Steak Filet with Fish 12 cm 85 gram",
+   "prijs": "3.25",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_beef_steak_filet_with_fish_12_cm_85_gram_674b.png",
+   "gecontroleerd": "2026-12-22T10:09:43.418Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-butchery-beef-ear-2-stuks": {
+   "naam": "Braaaf Hondensnack Butchery Beef Ear 2 stuks",
+   "prijs": "5.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_hondensnack_runderoren_2stuks_330e.png",
+   "gecontroleerd": "2026-12-22T10:07:40.902Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-butchery-beef-head-skin-bites-150-gram": {
+   "naam": "Braaaf Hondensnack Butchery Beef Head Skin Bites 150 gram",
+   "prijs": "5.99",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Butchery_beef_head_skin_bites_150gr_e80e.png",
+   "gecontroleerd": "2026-12-22T10:08:16.918Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-butchery-beef-liver-strips-150-gram": {
+   "naam": "Braaaf Hondensnack Butchery Beef Liver Strips 150 gram",
+   "prijs": "6.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Butchery_beef_liver_strips_150_gram_8dfe.png",
+   "gecontroleerd": "2026-12-22T10:07:44.144Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-butchery-beef-lung-cubes-85-gram": {
+   "naam": "Braaaf Hondensnack Butchery Beef Lung Cubes 85 gram",
+   "prijs": "5.49",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Hondensnack_Butchery_Beef_Lung_Cubes_85_gram_515b.png",
+   "gecontroleerd": "2026-12-22T10:08:19.658Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-butchery-beef-sinew-150-gram": {
+   "naam": "Braaaf Hondensnack Butchery Beef Sinew 150 gram",
+   "prijs": "6.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Butchery_beef_sinew_150_gram_d86c.png",
+   "gecontroleerd": "2026-12-22T10:08:11.539Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-butchery-beef-trachea-85-gram": {
+   "naam": "Braaaf Hondensnack Butchery Beef Trachea 85 gram",
+   "prijs": "4.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Butchery_beef_trachea_85_gram_dfe8.png",
+   "gecontroleerd": "2026-12-22T10:08:08.842Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-butchery-chicken-necks-125-gram": {
+   "naam": "Braaaf Hondensnack Butchery Chicken Necks 125 gram",
+   "prijs": "5.25",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Butchery_chicken_necks_125_gram_cabd.png",
+   "gecontroleerd": "2026-12-22T10:07:56.084Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-butchery-lamb-bone-small-3-stuks": {
+   "naam": "Braaaf Hondensnack Butchery Lamb Bone Small 3 stuks",
+   "prijs": "5.49",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Butchery_lamb_bone_small_3_stuks_13d9.png",
+   "gecontroleerd": "2026-12-22T10:08:22.393Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-butchery-lamb-liver-bites-120-gram": {
+   "naam": "Braaaf Hondensnack Butchery Lamb Liver Bites 120 gram",
+   "prijs": "6.45",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Butchery_lamb_liver_bites_120_gram_0f42.png",
+   "gecontroleerd": "2026-12-22T10:07:47.416Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-butchery-lamb-lungs-85-gram": {
+   "naam": "Braaaf Hondensnack Butchery Lamb Lungs 85 gram",
+   "prijs": "4.45",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Butchery_lamb_lungs_85_gram_f853.png",
+   "gecontroleerd": "2026-12-22T10:08:14.240Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-butchery-lamb-skin-100-gram": {
+   "naam": "Braaaf Hondensnack Butchery Lamb Skin 100 gram",
+   "prijs": "4.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Butchery_lamb_skin_100_gram_787a.png",
+   "gecontroleerd": "2026-12-22T10:08:03.685Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-butchery-lamb-spaghetti-85-gram": {
+   "naam": "Braaaf Hondensnack Butchery Lamb Spaghetti 85 gram",
+   "prijs": "4.45",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Butchery_lamb_spaghetti_85_gram_7ec8.png",
+   "gecontroleerd": "2026-12-22T10:07:50.109Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-butchery-pork-bone-1-stuks": {
+   "naam": "Braaaf Hondensnack Butchery Pork Bone 1 stuks",
+   "prijs": "2.99",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Butchery_pork_bone_1_stuks_b0da.png",
+   "gecontroleerd": "2026-12-22T10:07:58.532Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-butchery-rabbit-ears-with-hair-80-gram": {
+   "naam": "Braaaf Hondensnack Butchery Rabbit Ears with Hair 80 gram",
+   "prijs": "5.25",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Butchery_rabbit_ears_with_hair_80_gram_3f54.png",
+   "gecontroleerd": "2026-12-22T10:08:00.983Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-butchery-rabbit-paws-100-gram": {
+   "naam": "Braaaf Hondensnack Butchery Rabbit Paws 100 gram",
+   "prijs": "4.59",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Butchery_rabbit_paws_100_gram_aa40.png",
+   "gecontroleerd": "2026-12-22T10:08:06.389Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-chicken-fish-sushi-85-gram": {
+   "naam": "Braaaf Hondensnack Chicken & Fish Sushi 85 gram",
+   "prijs": "3.25",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_chicken_and_fish_sushi_85_gram_63ee.png",
+   "gecontroleerd": "2026-12-22T10:09:46.646Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-chicken-strips-85-gram": {
+   "naam": "Braaaf Hondensnack Chicken Strips 85 gram",
+   "prijs": "3.25",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_chicken_strips_85_gram_91f2.png",
+   "gecontroleerd": "2026-12-22T10:09:40.179Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-duck-strips-85-gram": {
+   "naam": "Braaaf Hondensnack Duck Strips 85 gram",
+   "prijs": "3.25",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_duck_strips_85_gram_ab61.png",
+   "gecontroleerd": "2026-12-22T10:09:49.358Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-lamb-steak-cubes-with-fish-1-x-1-cm-85-gram": {
+   "naam": "Braaaf Hondensnack Lamb Steak Cubes with Fish 1 x 1 cm 85 gram",
+   "prijs": "3.25",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_lamb_steak_cubes_with_fish_1_x_1_cm_85_gram_fc5b.png",
+   "gecontroleerd": "2026-12-22T10:09:52.092Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-lamb-steak-slice-with-fish-12-cm-85-gram": {
+   "naam": "Braaaf Hondensnack Lamb Steak Slice with Fish 12 cm 85 gram",
+   "prijs": "3.25",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Hondensnack_Lamb_Steak_Slice_with_Fish_12_cm_85_gram_e763.png",
+   "gecontroleerd": "2026-12-22T10:09:37.480Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-roll-sticks-chicken-12-cm-30-stuks-300-gram": {
+   "naam": "Braaaf Hondensnack Roll Sticks Chicken 12 cm 30 stuks 300 gram",
+   "prijs": "9.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_roll_sticks_chicken_12cm__30_pcs__300gr_a766.png",
+   "gecontroleerd": "2026-12-22T10:08:28.474Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-roll-sticks-duck-12-cm-30-stuks-300-gram": {
+   "naam": "Braaaf Hondensnack Roll Sticks Duck 12 cm 30 stuks 300 gram",
+   "prijs": "9.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Hondensnack_Roll_Sticks_Duck_12_cm_30_stuks_300_gram_d4c2.png",
+   "gecontroleerd": "2026-12-22T10:08:31.709Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-rollsticks-chicken-12-cm-8-stuks-80-gram": {
+   "naam": "Braaaf Hondensnack Rollsticks Chicken 12 cm 8 stuks 80 gram",
+   "prijs": "3.49",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Hondensnack_Rollsticks_Chicken_12_cm_8_stuks_80_gram_64b2.png",
+   "gecontroleerd": "2026-12-22T10:08:25.716Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-rollsticks-duck-12-cm-8-stuks-80-gram": {
+   "naam": "Braaaf Hondensnack Rollsticks Duck 12 cm 8 stuks 80 gram",
+   "prijs": "3.49",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Hondensnack_Rollsticks_Duck_12_cm_8_stuks_80_gram_b957.png",
+   "gecontroleerd": "2026-12-22T10:09:09.881Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-rollsticks-lamb-with-fish-12-cm-25-stuks-250-gram": {
+   "naam": "Braaaf Hondensnack Rollsticks Lamb with Fish 12 cm 25 stuks 250 gram",
+   "prijs": "9.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Hondensnack_Rollsticks_Lamb_with_Fish_12_cm_25_stuks_250_gram_c3b2.png",
+   "gecontroleerd": "2026-12-22T10:09:12.318Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-rollsticks-lamb-with-fish-12-cm-8-stuks-80-gram": {
+   "naam": "Braaaf Hondensnack Rollsticks Lamb with Fish 12 cm 8 stuks 80 gram",
+   "prijs": "3.49",
+   "merk": "",
+   "categorie": "hond > snacks en botten > beloningsnacks",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_rollsticks_12_lamb_with_fish_8_stuks_80_gram_5e83.png",
+   "gecontroleerd": "2026-12-22T10:08:37.084Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-salmon-bites-70-gram": {
+   "naam": "Braaaf Hondensnack Salmon Bites 70 gram",
+   "prijs": "5.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_salmon_bites_70_gram_7bbb.png",
+   "gecontroleerd": "2026-12-22T10:08:40.378Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-salmon-cube-15-x-15-cm-70-gram": {
+   "naam": "Braaaf Hondensnack Salmon Cube 1,5 x 1,5 cm 70 gram",
+   "prijs": "4.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_salmon_cube_1_5_x_1_5_cm_70_gram_a604.png",
+   "gecontroleerd": "2026-12-22T10:08:43.669Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-salmon-roll-sticks-12-cm-175-gram": {
+   "naam": "Braaaf Hondensnack Salmon Roll Sticks 12 cm 175 gram",
+   "prijs": "12.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Hondensnack_Salmon_Roll_Sticks_12_cm_175_gram_2be7.png",
+   "gecontroleerd": "2026-12-22T10:08:57.723Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-salmon-roll-sticks-12-cm-70-gram": {
+   "naam": "Braaaf Hondensnack Salmon Roll Sticks 12 cm 70 gram",
+   "prijs": "5.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_salmon_roll_sticks_12cm_70_gram_fd34.png",
+   "gecontroleerd": "2026-12-22T10:08:49.515Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-salmon-roll-sticks-8-stuks-20-cm-97-gram": {
+   "naam": "Braaaf Hondensnack Salmon Roll Sticks 8 stuks 20 cm 97 gram",
+   "prijs": "6.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Hondensnack_Salmon_Roll_Sticks_8_stuks_20_cm_97_gram_0d4e.png",
+   "gecontroleerd": "2026-12-22T10:08:52.267Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-tuna-stick-with-pumpkin-sellery-85-gram": {
+   "naam": "Braaaf Hondensnack Tuna Stick with Pumpkin & Sellery 85 gram",
+   "prijs": "3.25",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_tuna_stick_with_pumpkin___sellery_85_gram_c3de.png",
+   "gecontroleerd": "2026-12-22T10:10:02.939Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-twister-beef-with-fish-21-cm-3-stuks-180-gram": {
+   "naam": "Braaaf Hondensnack Twister Beef with Fish 21 cm 3 stuks 180 gram",
+   "prijs": "7.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_twister_21cm_beef_with_fish_3_stuks_180_gram_4de3.png",
+   "gecontroleerd": "2026-12-22T10:09:07.163Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-twister-beef-with-fish-21-cm-6-stuks-180-gram": {
+   "naam": "Braaaf Hondensnack Twister Beef with Fish 21 cm 6 stuks 180 gram",
+   "prijs": "7.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Hondensnack_Twister_Beef_with_Fish_21_cm_6_stuks_180_gram_a770.png",
+   "gecontroleerd": "2026-12-22T10:09:04.450Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-twister-double-3-stuks-60-gram": {
+   "naam": "Braaaf Hondensnack Twister Double 3 stuks 60 gram",
+   "prijs": "4.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Hondensnack_Twister_Double_3_stuks_60_gram_70c5.png",
+   "gecontroleerd": "2026-12-22T10:10:05.387Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-twister-lamb-with-fish-21-cm-3-stuks-180-gram": {
+   "naam": "Braaaf Hondensnack Twister Lamb with Fish 21 cm 3 stuks 180 gram",
+   "prijs": "7.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Hondensnack_Twister_Lamb_with_Fish_21_cm_3_stuks_180_gram_94e2.png",
+   "gecontroleerd": "2026-12-22T10:08:55.008Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-twister-lamb-with-fish-21-cm-6-stuks-180-gram": {
+   "naam": "Braaaf Hondensnack Twister Lamb with Fish 21 cm 6 stuks 180 gram",
+   "prijs": "7.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Hondensnack_Twister_Lamb_with_Fish_21_cm_6_stuks_180_gram_1267.png",
+   "gecontroleerd": "2026-12-22T10:08:46.804Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-twister-with-chicken-25-cm-8-stuks-240-gram": {
+   "naam": "Braaaf Hondensnack Twister with Chicken 25 cm 8 stuks 240 gram",
+   "prijs": "9.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_twister_with_chicken_25cm_8_stuks_240_gram_b1a3.png",
+   "gecontroleerd": "2026-12-22T10:08:34.394Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-twister-with-duck-25-cm-8-stuks-240-gram": {
+   "naam": "Braaaf Hondensnack Twister with Duck 25 cm 8 stuks 240 gram",
+   "prijs": "9.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Hondensnack_Twister_with_Duck_25_cm_8_stuks_240_gram_4ce2.png",
+   "gecontroleerd": "2026-12-22T10:09:00.975Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-vegan-beetrootstick-12-cm-80-gram": {
+   "naam": "Braaaf Hondensnack Vegan Beetrootstick 12 cm 80 gram",
+   "prijs": "2.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_beetrootstick_12_cm_80_gram_5355.png",
+   "gecontroleerd": "2026-12-22T10:10:07.835Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-vegan-beetrootstick-6-cm-80-gram": {
+   "naam": "Braaaf Hondensnack Vegan Beetrootstick 6 cm 80 gram",
+   "prijs": "2.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_beetrootstick_6_cm_80_gram_859c.png",
+   "gecontroleerd": "2026-12-22T10:09:59.683Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-vegan-mixed-hoops-spinach-pumpkin-beetroot-80-gram": {
+   "naam": "Braaaf Hondensnack Vegan Mixed Hoops Spinach & Pumpkin & Beetroot 80 gram",
+   "prijs": "2.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Vegan_mixed_hoops_spinach_pumpkin_beetroot_80gr_d935.png",
+   "gecontroleerd": "2026-12-22T10:09:54.803Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-vegan-pumpkinstick-12-cm-80-gram": {
+   "naam": "Braaaf Hondensnack Vegan Pumpkinstick 12 cm 80 gram",
+   "prijs": "2.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > beloningsnacks",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_Hondensnack_Vegan_Pumpkinstick_12_cm_80_gram_18cb.png",
+   "gecontroleerd": "2026-12-22T10:09:57.250Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-vegan-pumpkinstick-6-cm-80-gram": {
+   "naam": "Braaaf Hondensnack Vegan Pumpkinstick 6 cm 80 gram",
+   "prijs": "2.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_pumpkinstick_6cm_80gr_9693.png",
+   "gecontroleerd": "2026-12-22T10:10:14.248Z"
+  },
+  "https://huisdierenbazaar.nl/braaaf-hondensnack-vegan-spinachstick-6-cm-80-gram": {
+   "naam": "Braaaf Hondensnack Vegan Spinachstick 6 cm 80 gram",
+   "prijs": "2.95",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Braaaf_spinachstick_6cm_80gr_86ae.png",
+   "gecontroleerd": "2026-12-22T10:10:10.979Z"
+  },
+  "https://huisdierenbazaar.nl/bravoer-geperst-graanvrij-hondenvoer-goddelijk-goede-eend-15-kg": {
+   "naam": "Bravoer Geperst Graanvrij hondenvoer Goddelijk Goede Eend 15 kg",
+   "prijs": "90.99",
+   "merk": "Bravoer",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Bravoer_Goddelijk_Goede_Eend_15kg_5086.png",
+   "gecontroleerd": "2026-12-22T10:04:16.947Z"
+  },
   "https://huisdierenbazaar.nl/bravoer-geperst-hondenvoer-meesterlijk-malse-lam-15-kg": {
    "naam": "Bravoer Geperst hondenvoer Meesterlijk Malse Lam 15 kg",
    "prijs": "64.99",
@@ -428,6 +1932,38 @@
    "categorie": "hond > hondenvoer > geperst",
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/b/r/bravoer_meesterlijke_lam_15kg.jpg",
    "gecontroleerd": "2026-12-21T10:37:42.278Z"
+  },
+  "https://huisdierenbazaar.nl/bravoer-krokant-graanvrij-hondenvoer-hemels-duo-zalm-forel-12-kg": {
+   "naam": "Bravoer Krokant Graanvrij hondenvoer Hemels Duo Zalm & Forel 12 kg",
+   "prijs": "74.99",
+   "merk": "Bravoer",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Bravoer_HemelsDuo_Zalm_Forel_12kg_b51f.png",
+   "gecontroleerd": "2026-12-22T10:04:24.813Z"
+  },
+  "https://huisdierenbazaar.nl/bravoer-krokant-graanvrij-hondenvoer-hemels-duo-zalm-forel-4-kg": {
+   "naam": "Bravoer Krokant Graanvrij hondenvoer Hemels Duo Zalm & Forel 4 kg",
+   "prijs": "26.99",
+   "merk": "Bravoer",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Bravoer_HemelsDuo_Zalm_Forel_4kg_fdd1.png",
+   "gecontroleerd": "2026-12-22T10:04:22.127Z"
+  },
+  "https://huisdierenbazaar.nl/bravoer-krokant-hondevoer-puppy-bliksems-ondeugende-kip-12-kg": {
+   "naam": "Bravoer Krokant hondevoer Puppy Bliksems Ondeugende Kip 12 kg",
+   "prijs": "54.99",
+   "merk": "Bravoer",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Bravoer_Bliksems_Ondeugende_Kip_Puppy_12kg_9ed7.png",
+   "gecontroleerd": "2026-12-22T10:04:27.290Z"
+  },
+  "https://huisdierenbazaar.nl/bravoer-krokant-hondevoer-puppy-bliksems-ondeugende-kip-4-kg": {
+   "naam": "Bravoer Krokant hondevoer Puppy Bliksems Ondeugende Kip 4 kg",
+   "prijs": "23.99",
+   "merk": "Bravoer",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/B/r/Bravoer_Bliksems_Ondeugende_Kip_Puppy_4kg_fdec.png",
+   "gecontroleerd": "2026-12-22T10:04:19.666Z"
   },
   "https://huisdierenbazaar.nl/brit-care-dog-show-champion-12-kg-1": {
    "naam": "Brit Care Dog Show Champion 12 kg",
@@ -1113,6 +2649,54 @@
    "geenVoer": true,
    "gecontroleerd": "2026-12-21T10:28:32.737Z"
   },
+  "https://huisdierenbazaar.nl/devini-dog-grain-free-beef-natvoer-400-gram": {
+   "naam": "Devini Dog Grain Free Beef Natvoer 400 gram",
+   "prijs": "3.99",
+   "merk": "Devini",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/V/_VBH09012__Devini_Dog_Beef_400_gram_d2fb.jpg",
+   "gecontroleerd": "2026-12-22T10:09:28.819Z"
+  },
+  "https://huisdierenbazaar.nl/devini-dog-grain-free-chicken-natvoer-400-gram": {
+   "naam": "Devini Dog  Grain Free Chicken Natvoer 400 gram",
+   "prijs": "3.99",
+   "merk": "Devini",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/V/_VBH09010__Devini_Dog_Chicken_400_gram_5194.jpg",
+   "gecontroleerd": "2026-12-22T10:09:17.732Z"
+  },
+  "https://huisdierenbazaar.nl/devini-dog-grain-free-chicken-salmon-natvoer-400-gram": {
+   "naam": "Devini Dog Grain Free Chicken & Salmon Natvoer 400 gram",
+   "prijs": "3.99",
+   "merk": "Devini",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/V/_VBH09015__Devini_Dog_Chicken_With_Salmon_400_gram_ea57.jpg",
+   "gecontroleerd": "2026-12-22T10:09:23.101Z"
+  },
+  "https://huisdierenbazaar.nl/devini-dog-grain-free-chicken-wild-boar-natvoer-400-gram": {
+   "naam": "Devini Dog Grain Free Chicken & Wild Boar Natvoer 400 gram",
+   "prijs": "3.99",
+   "merk": "Devini",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/V/_VBH09014__Devini_Dog_Chicken___Wild_Boar_400_gram_aa83.jpg",
+   "gecontroleerd": "2026-12-22T10:09:15.031Z"
+  },
+  "https://huisdierenbazaar.nl/devini-dog-grain-free-lamb-natvoer-400-gram": {
+   "naam": "Devini Dog Grain Free Lamb Natvoer 400 gram",
+   "prijs": "3.99",
+   "merk": "Devini",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/V/_VBH09011__Devini_Dog_Lamb_400_gram_ad3f.jpg",
+   "gecontroleerd": "2026-12-22T10:09:25.553Z"
+  },
+  "https://huisdierenbazaar.nl/devini-dog-grain-free-turkey-natvoer-400-gram": {
+   "naam": "Devini Dog Grain Free Turkey Natvoer 400 gram",
+   "prijs": "3.99",
+   "merk": "Devini",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/V/_VBH09013__Devini_Dog_Turkey_400_gram_568a.jpg",
+   "gecontroleerd": "2026-12-22T10:09:20.414Z"
+  },
   "https://huisdierenbazaar.nl/devini-grain-free-beef-for-dogs-85-gram": {
    "naam": "Devini Grain Free Beef for Dogs 85 gram",
    "prijs": "1.69",
@@ -1176,6 +2760,22 @@
    "categorie": "hond > hondenvoer > graanvrij",
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/d/e/deh_203_devini_turkey_trout_9de9.jpg",
    "gecontroleerd": "2026-12-21T10:33:02.682Z"
+  },
+  "https://huisdierenbazaar.nl/dogs-favorite-hondenvoer-adult-beef-15-kg": {
+   "naam": "Dog's Favorite Hondenvoer Adult Beef 15 kg",
+   "prijs": "39.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/D/o/Dogs_Favorite_Beef_021f.jpg",
+   "gecontroleerd": "2026-12-22T10:09:34.217Z"
+  },
+  "https://huisdierenbazaar.nl/dogs-favorite-hondenvoer-adult-chicken-15-kg": {
+   "naam": "Dog's Favorite Hondenvoer Adult Chicken 15 kg",
+   "prijs": "39.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/D/o/Dogs_Favorite_Chicken_a73f.jpg",
+   "gecontroleerd": "2026-12-22T10:09:31.508Z"
   },
   "https://huisdierenbazaar.nl/dommelsche-watermolen-geperst-puppy-20-kg": {
    "naam": "Dommelsche Watermolen Geperst Puppy 20 kg",
@@ -1449,9 +3049,245 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/e/d/edgar_cooper_puppy_duck_chicken_e145.png",
    "gecontroleerd": "2026-12-21T10:37:54.031Z"
   },
+  "https://huisdierenbazaar.nl/euro-premium-natvoer-grain-free-puppy-chicken-lamb-400-gram": {
+   "naam": "Euro Premium natvoer Grain Free Puppy Chicken & Lamb 400 gram",
+   "prijs": "3.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/E/u/Euro_Premium_Puppy_Chicken_Lamb_400gram_fdd7.png",
+   "gecontroleerd": "2026-12-22T10:04:51.556Z"
+  },
+  "https://huisdierenbazaar.nl/euro-premium-puppy-lamb-rice-12-kg": {
+   "naam": "Euro Premium Puppy Lamb & Rice 12 kg",
+   "prijs": "66.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/E/u/Euro_Premium_Puppy_Lam_12kg_afea.png",
+   "gecontroleerd": "2026-12-22T10:04:35.967Z"
+  },
+  "https://huisdierenbazaar.nl/euro-premium-puppy-lamb-rice-3-kg": {
+   "naam": "Euro Premium Puppy Lamb & Rice 3 kg",
+   "prijs": "22.99",
+   "merk": "",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/E/u/Euro_Premium_Puppy_Lam_3kg_140f.png",
+   "gecontroleerd": "2026-12-22T10:04:33.256Z"
+  },
+  "https://huisdierenbazaar.nl/euro-premium-puppy-large-chicken-rice-12-kg": {
+   "naam": "Euro Premium Puppy Large Chicken & Rice 12 kg",
+   "prijs": "56.9",
+   "merk": "",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/E/u/Euro_Premium_Puppy_Large_Chicken_12kg_c56b.png",
+   "gecontroleerd": "2026-12-22T10:04:43.420Z"
+  },
+  "https://huisdierenbazaar.nl/euro-premium-puppy-large-chicken-rice-3-kg": {
+   "naam": "Euro Premium Puppy Large Chicken & Rice 3 kg",
+   "prijs": "18.99",
+   "merk": "",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/E/u/Euro_Premium_Puppy_Large_Chicken_3kg_fe0c.png",
+   "gecontroleerd": "2026-12-22T10:04:46.140Z"
+  },
+  "https://huisdierenbazaar.nl/euro-premium-puppy-medium-chicken-rice-12-kg": {
+   "naam": "Euro Premium Puppy Medium Chicken & Rice 12 kg",
+   "prijs": "56.9",
+   "merk": "",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/E/u/Euro_Premium_Puppy_Medium_Chicken_12kg_73ec.png",
+   "gecontroleerd": "2026-12-22T10:04:54.236Z"
+  },
+  "https://huisdierenbazaar.nl/euro-premium-puppy-medium-chicken-rice-3-kg": {
+   "naam": "Euro Premium Puppy Medium Chicken & Rice 3 kg",
+   "prijs": "18.99",
+   "merk": "",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/E/u/Euro_Premium_Puppy_Medium_Chicken_3kg_5d0c.png",
+   "gecontroleerd": "2026-12-22T10:04:48.853Z"
+  },
+  "https://huisdierenbazaar.nl/euro-premium-puppy-small-chicken-rice-12-kg": {
+   "naam": "Euro Premium Puppy Small Chicken & Rice 12 kg",
+   "prijs": "56.9",
+   "merk": "",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/E/u/Euro_Premium_Puppy_Small_Chicken_12kg_9665.png",
+   "gecontroleerd": "2026-12-22T10:04:38.681Z"
+  },
+  "https://huisdierenbazaar.nl/euro-premium-puppy-small-chicken-rice-3-kg": {
+   "naam": "Euro Premium Puppy Small Chicken & Rice 3 kg",
+   "prijs": "19.99",
+   "merk": "",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/E/u/Euro_Premium_Puppy_Small_Chicken_3kg_dfec.png",
+   "gecontroleerd": "2026-12-22T10:04:40.721Z"
+  },
   "https://huisdierenbazaar.nl/fiprodog-20-40-kg-3-pip": {
    "geenVoer": true,
    "gecontroleerd": "2026-12-21T10:23:53.424Z"
+  },
+  "https://huisdierenbazaar.nl/fish4dogs-finest-adult-large-kibble-salmon-with-potato-1-5-kg": {
+   "naam": "Fish4Dogs Finest Adult Large Kibble Salmon with Potato 1,5 kg",
+   "prijs": "16.79",
+   "merk": "Fish4Dogs",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/f/i/fish4pets_finest_adult_salmon_15_kg_large_kibble_1_df6a.jpg",
+   "gecontroleerd": "2026-12-22T10:01:34.412Z"
+  },
+  "https://huisdierenbazaar.nl/fish4dogs-finest-adult-large-kibble-salmon-with-potato-12-kg": {
+   "naam": "Fish4Dogs Finest Adult Large Kibble Salmon with Potato 12 kg",
+   "prijs": "89.99",
+   "merk": "Fish4Dogs",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/f/i/fish4pets_finest_adult_salmon_12_kg_large_kibble_1_6c5a.jpg",
+   "gecontroleerd": "2026-12-22T10:01:37.110Z"
+  },
+  "https://huisdierenbazaar.nl/fish4dogs-finest-adult-large-kibble-sardine-with-potato-1-5-kg": {
+   "naam": "Fish4Dogs Finest Adult Large Kibble Sardine with Potato 1,5 kg",
+   "prijs": "16.79",
+   "merk": "Fish4Dogs",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/f/i/fish4pets_finest_adult_sardine_15_kg_large_kibble_1_3f4c.jpg",
+   "gecontroleerd": "2026-12-22T10:01:39.820Z"
+  },
+  "https://huisdierenbazaar.nl/fish4dogs-finest-adult-large-kibble-sardine-with-potato-12-kg": {
+   "naam": "Fish4Dogs Finest Adult Large Kibble Sardine with Potato 12 kg",
+   "prijs": "89.1",
+   "merk": "Fish4Dogs",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/f/i/fish4pets_finest_adult_sardine_12_kg_large_kibble_1_5a93.jpg",
+   "gecontroleerd": "2026-12-22T10:01:42.517Z"
+  },
+  "https://huisdierenbazaar.nl/fish4dogs-finest-adult-large-kibble-white-fish-with-potato-1-5-kg": {
+   "naam": "Fish4Dogs Finest Adult Large Kibble White Fish with Potato 1,5 kg",
+   "prijs": "16.79",
+   "merk": "Fish4Dogs",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/f/i/fish4pets_finest_adult_white_fish_15_kg_large_kibble_1_43f8.jpg",
+   "gecontroleerd": "2026-12-22T10:01:28.997Z"
+  },
+  "https://huisdierenbazaar.nl/fish4dogs-finest-adult-large-kibble-white-fish-with-potato-12-kg": {
+   "naam": "Fish4Dogs Finest Adult Large Kibble White Fish with Potato 12 kg",
+   "prijs": "86.5",
+   "merk": "Fish4Dogs",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/f/i/fish4pets_finest_adult_white_fish_12_kg_large_kibble_1_9e83.jpg",
+   "gecontroleerd": "2026-12-22T10:01:31.706Z"
+  },
+  "https://huisdierenbazaar.nl/fish4dogs-finest-adult-salmon-mousse-100-gram": {
+   "naam": "Fish4Dogs Finest Adult Salmon Mousse 100 gram",
+   "prijs": "2.49",
+   "merk": "Fish4Dogs",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/f/i/fish4pets_finest_mousse_salmon_100_g_1_c557.jpg",
+   "gecontroleerd": "2026-12-22T10:02:01.542Z"
+  },
+  "https://huisdierenbazaar.nl/fish4dogs-finest-adult-small-kibble-sardine-with-potato-1-5-kg": {
+   "naam": "Fish4Dogs Finest Adult Small Kibble Sardine with Potato 1,5 kg",
+   "prijs": "16.79",
+   "merk": "Fish4Dogs",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/f/i/fish4pets_finest_adult_sardine_15_kg_small_kibble_1_e7a7.jpg",
+   "gecontroleerd": "2026-12-22T10:01:45.246Z"
+  },
+  "https://huisdierenbazaar.nl/fish4dogs-finest-adult-toy-breed-extra-small-kibble-salmon-with-potato-1-5-kg": {
+   "naam": "Fish4Dogs Finest Adult Toy Breed Extra Small Kibble Salmon with Potato 1,5 kg",
+   "prijs": "18.49",
+   "merk": "Fish4Dogs",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/f/i/fish4pets_finest_toy_salmon_15_kg_1_0605.jpg",
+   "gecontroleerd": "2026-12-22T10:01:47.964Z"
+  },
+  "https://huisdierenbazaar.nl/fish4dogs-finest-adult-trout-mousse-100-gram": {
+   "naam": "Fish4Dogs Finest Adult Trout Mousse 100 gram",
+   "prijs": "2.49",
+   "merk": "Fish4Dogs",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/f/i/fish4pets_finest_mousse_trout_100_g_1_e8a0.jpg",
+   "gecontroleerd": "2026-12-22T10:02:04.243Z"
+  },
+  "https://huisdierenbazaar.nl/fish4dogs-finest-adult-wetfood-herring-with-potato-185-gram": {
+   "naam": "Fish4Dogs Finest Adult Wetfood Herring with Potato 185 gram",
+   "prijs": "2.39",
+   "merk": "Fish4Dogs",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/f/i/fish4pets_wetfood_finest_herring_potato_185_g_1_scaled_29dc.jpg",
+   "gecontroleerd": "2026-12-22T10:01:58.833Z"
+  },
+  "https://huisdierenbazaar.nl/fish4dogs-finest-adult-wetfood-mackerel-with-potato-185-gram": {
+   "naam": "Fish4Dogs Finest Adult Wetfood Mackerel with Potato 185 gram",
+   "prijs": "2.39",
+   "merk": "Fish4Dogs",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/f/i/fish4pets_wetfood_finest_mackerel_potato_185_g_1_scaled_7c71.jpg",
+   "gecontroleerd": "2026-12-22T10:01:56.088Z"
+  },
+  "https://huisdierenbazaar.nl/fish4dogs-finest-puppy-large-kibble-salmon-with-potato-1-5-kg": {
+   "naam": "Fish4Dogs Finest Puppy Large Kibble Salmon with Potato 1,5 kg",
+   "prijs": "17.95",
+   "merk": "Fish4Dogs",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/f/i/fish4pets_finest_puppy_salmon_15_kg_large_kibble_1_2d41.jpg",
+   "gecontroleerd": "2026-12-22T10:01:23.846Z"
+  },
+  "https://huisdierenbazaar.nl/fish4dogs-finest-puppy-large-kibble-salmon-with-potato-6-kg": {
+   "naam": "Fish4Dogs Finest Puppy Large Kibble Salmon with Potato 6 kg",
+   "prijs": "51.95",
+   "merk": "Fish4Dogs",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/f/i/fish4pets_finest_puppy_salmon_6_kg_large_kibble_1_486d.jpg",
+   "gecontroleerd": "2026-12-22T10:01:26.548Z"
+  },
+  "https://huisdierenbazaar.nl/fish4dogs-finest-puppy-small-kibble-white-fish-with-potato-1-5-kg": {
+   "naam": "Fish4Dogs Finest Puppy Small Kibble White Fish with Potato 1,5 kg",
+   "prijs": "18.49",
+   "merk": "Fish4Dogs",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/f/i/fish4pets_finest_puppy_white_fish_15_kg_small_kibble_1_scaled_5822.jpg",
+   "gecontroleerd": "2026-12-22T10:01:18.409Z"
+  },
+  "https://huisdierenbazaar.nl/fish4dogs-finest-puppy-small-kibble-white-fish-with-potato-6-kg": {
+   "naam": "Fish4Dogs Finest Puppy Small Kibble White Fish with Potato 6 kg",
+   "prijs": "51.95",
+   "merk": "Fish4Dogs",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/f/i/fish4pets_finest_puppy_white_fish_small_kibble_6_kg_1_a77f.jpg",
+   "gecontroleerd": "2026-12-22T10:01:21.157Z"
+  },
+  "https://huisdierenbazaar.nl/fish4dogs-finest-senior-large-kibble-salmon-with-potato-1-5-kg": {
+   "naam": "Fish4Dogs Finest Senior Large Kibble Salmon with Potato 1,5 kg",
+   "prijs": "18.49",
+   "merk": "Fish4Dogs",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/f/i/fish4pets_finest_senior_salmon_15_kg_large_kibble_1_440f.jpg",
+   "gecontroleerd": "2026-12-22T10:01:50.674Z"
+  },
+  "https://huisdierenbazaar.nl/fish4dogs-finest-senior-large-kibble-salmon-with-potato-12-kg": {
+   "naam": "Fish4Dogs Finest Senior Large Kibble Salmon with Potato 12 kg",
+   "prijs": "94.75",
+   "merk": "Fish4Dogs",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/f/i/fish4pets_finest_senior_salmon_12_kg_large_kibble_1_612d.jpg",
+   "gecontroleerd": "2026-12-22T10:01:53.378Z"
+  },
+  "https://huisdierenbazaar.nl/flexadin-adult-dog-chews-70-stuks": {
+   "geenVoer": true,
+   "gecontroleerd": "2026-12-22T10:02:47.198Z"
+  },
+  "https://huisdierenbazaar.nl/garden-bites-puppy-soft-veggie-sticks-m-12-cm-14-stuks": {
+   "naam": "Garden Bites Puppy Soft Veggie Sticks M 12 cm 14 stuks",
+   "prijs": "10.99",
+   "merk": "",
+   "categorie": "hond > snacks en botten > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/G/a/Garden_Bites_Puppy_soft_veggie_sticks_M_Meerkleurig_f98d.jpg",
+   "gecontroleerd": "2026-12-22T10:10:16.947Z"
+  },
+  "https://huisdierenbazaar.nl/garden-bites-puppy-soft-veggie-sticks-s-8-cm-28-stuks": {
+   "naam": "Garden Bites Puppy Soft Veggie Sticks S 8 cm 28 stuks",
+   "prijs": "10.99",
+   "merk": "",
+   "categorie": "hond > snacks en botten > dentasticks",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/G/a/Garden_Bites_Puppy_soft_veggie_sticks_Meerkleurig_4841.jpg",
+   "gecontroleerd": "2026-12-22T10:10:19.633Z"
   },
   "https://huisdierenbazaar.nl/go-native-grain-free-dog-chicken-with-potato-broccoli-12-kg": {
    "naam": "Go Native Grain Free Dog Chicken with Potato & Broccoli 12 kg",
@@ -1693,6 +3529,14 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/8/7/8717496739766_1_fa15.jpg",
    "gecontroleerd": "2026-12-21T10:36:29.573Z"
   },
+  "https://huisdierenbazaar.nl/greenheart-hondenvoer-anti-allergy-3-kg": {
+   "naam": "Greenheart hondenvoer Anti Allergy 3 kg",
+   "prijs": "27.99",
+   "merk": "Greenheart",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/G/r/Greenheart_hondenvoer_Anti_Allergy_3_kg_5432.jpg",
+   "gecontroleerd": "2026-12-22T10:16:42.727Z"
+  },
   "https://huisdierenbazaar.nl/greenheart-hondenvoer-large-breed-12-kg": {
    "naam": "Greenheart hondenvoer Large Breed 12 kg",
    "prijs": "76.9",
@@ -1709,6 +3553,14 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/8/7/8717496739698_1_e0e0.jpg",
    "gecontroleerd": "2026-12-21T10:36:20.262Z"
   },
+  "https://huisdierenbazaar.nl/greenheart-hondenvoer-medium-energy-3-kg": {
+   "naam": "Greenheart hondenvoer Medium Energy 3 kg",
+   "prijs": "23.99",
+   "merk": "Greenheart",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/G/r/Greenheart_Dog_Medium_Energy_3_kg_440e.jpg",
+   "gecontroleerd": "2026-12-22T10:16:40.687Z"
+  },
   "https://huisdierenbazaar.nl/greenheart-hondenvoer-medium-sensitive-lamb-12-kg": {
    "naam": "Greenheart hondenvoer Medium Sensitive Lamb 12 kg",
    "prijs": "69.99",
@@ -1717,6 +3569,14 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/8/7/8717496739735_1_d266.jpg",
    "gecontroleerd": "2026-12-21T10:37:50.956Z"
   },
+  "https://huisdierenbazaar.nl/greenheart-hondenvoer-medium-sensitive-lamb-3-kg": {
+   "naam": "Greenheart hondenvoer Medium Sensitive Lamb 3 kg",
+   "prijs": "25.99",
+   "merk": "Greenheart",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/G/r/Greenheart_hondenvoer_Medium_Sensitive_Lamb_3_kg_8480.jpg",
+   "gecontroleerd": "2026-12-22T10:16:45.168Z"
+  },
   "https://huisdierenbazaar.nl/greenheart-hondenvoer-normal-use-light-12-kg": {
    "naam": "Greenheart hondenvoer Normal Use Light 12 kg",
    "prijs": "51.5",
@@ -1724,6 +3584,14 @@
    "categorie": "hond > hondenvoer > adult",
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/8/7/8717496739728_1_e786.jpg",
    "gecontroleerd": "2026-12-21T10:36:23.365Z"
+  },
+  "https://huisdierenbazaar.nl/greenheart-hondenvoer-normal-use-light-3-kg": {
+   "naam": "Greenheart hondenvoer Normal Use Light 3 kg",
+   "prijs": "20.95",
+   "merk": "Greenheart",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/G/r/Greenheart_hondenvoer_Normal_Use_Light_3_kg_85e3.jpg",
+   "gecontroleerd": "2026-12-22T10:16:47.641Z"
   },
   "https://huisdierenbazaar.nl/greenheart-hondenvoer-optimal-condition-light-12-kg": {
    "naam": "Greenheart hondenvoer Optimal condition Light 12 kg",
@@ -1741,6 +3609,14 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/8/7/8717496739704_1_398d.jpg",
    "gecontroleerd": "2026-12-21T10:39:25.729Z"
   },
+  "https://huisdierenbazaar.nl/greenheart-hondenvoer-puppy-all-breeds-3-kg": {
+   "naam": "Greenheart hondenvoer Puppy All Breeds 3 kg",
+   "prijs": "24.75",
+   "merk": "Greenheart",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/G/r/Greenheart_hondenvoer_Puppy_All_Breeds_3_kg_49c1.jpg",
+   "gecontroleerd": "2026-12-22T10:16:55.796Z"
+  },
   "https://huisdierenbazaar.nl/greenheart-hondenvoer-puppy-medium-large-12-kg": {
    "naam": "Greenheart hondenvoer Puppy Medium/Large 12 kg",
    "prijs": "67.5",
@@ -1749,6 +3625,14 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/8/7/8717496739711_1_3578.jpg",
    "gecontroleerd": "2026-12-21T10:39:28.250Z"
   },
+  "https://huisdierenbazaar.nl/greenheart-hondenvoer-puppy-mediumlarge-3-kg": {
+   "naam": "Greenheart hondenvoer Puppy Medium/Large 3 kg",
+   "prijs": "25.99",
+   "merk": "Greenheart",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/G/r/Greenheart_hondenvoer_Puppy_Medium_Large_3_kg_6ef8.jpg",
+   "gecontroleerd": "2026-12-22T10:16:53.048Z"
+  },
   "https://huisdierenbazaar.nl/greenheart-hondenvoer-senior-sensitive-fish-12-kg": {
    "naam": "Greenheart hondenvoer Senior Sensitive Fish 12 kg",
    "prijs": "66.99",
@@ -1756,6 +3640,14 @@
    "categorie": "hond > hondenvoer > adult",
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/8/7/8717496739759_1_c7d8.jpg",
    "gecontroleerd": "2026-12-21T10:36:26.458Z"
+  },
+  "https://huisdierenbazaar.nl/greenheart-hondenvoer-small-breed-low-activity-3-kg": {
+   "naam": "Greenheart hondenvoer Small Breed Low Activity 3 kg",
+   "prijs": "25.99",
+   "merk": "Greenheart",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/G/r/Greenheart_hondenvoer_Small_Breed_Low_Activity_3_kg_586f.jpg",
+   "gecontroleerd": "2026-12-22T10:16:50.376Z"
   },
   "https://huisdierenbazaar.nl/greenheart-hondenvoer-sportline-classic-12-kg": {
    "naam": "Greenheart hondenvoer Sportline Classic 12 kg",
@@ -1973,6 +3865,110 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/1/5/15169416j_ed3b.jpg",
    "gecontroleerd": "2026-12-21T10:27:59.617Z"
   },
+  "https://huisdierenbazaar.nl/inaba-churu-dog-fun-bites-chicken-wraps-chicken-cheese-recipe-8-x-12-gram": {
+   "naam": "Inaba Churu Dog Fun Bites Chicken Wraps Chicken & Cheese Recipe 8 x 12 gram",
+   "prijs": "8.95",
+   "merk": "Inaba",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/I/n/Inaba_Churu_Dog_Fun_Bites_Chicken_Wraps_Chicken___Cheese_Recipe_8_x_12_gram_c7d3.jpg",
+   "gecontroleerd": "2026-12-22T10:15:27.500Z"
+  },
+  "https://huisdierenbazaar.nl/inaba-churu-dog-fun-bites-chicken-wraps-chicken-pumpkin-recipe-8-x-12-gram": {
+   "naam": "Inaba Churu Dog Fun Bites Chicken Wraps Chicken & Pumpkin Recipe 8 x 12 gram",
+   "prijs": "8.95",
+   "merk": "Inaba",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/I/n/Inaba_Churu_Cat_Fun_Bites_Chicken_Wraps_Chicken___Pumpkin_8_x_12_gram_671b.jpg",
+   "gecontroleerd": "2026-12-22T10:15:35.414Z"
+  },
+  "https://huisdierenbazaar.nl/inaba-churu-dog-fun-bites-chicken-wraps-chicken-sweet-potato-recipe-8-x-12-gram": {
+   "naam": "Inaba Churu Dog Fun Bites Chicken Wraps Chicken & Sweet Potato Recipe 8 x 12 gram",
+   "prijs": "8.95",
+   "merk": "Inaba",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/I/n/Inaba_Churu_Dog_Fun_Bites_Chicken_Wraps_Chicken___Sweet_Potato_Recipe_8_x_12_gr_ed23.jpg",
+   "gecontroleerd": "2026-12-22T10:15:25.052Z"
+  },
+  "https://huisdierenbazaar.nl/inaba-churu-dog-salmon-recipe-with-shrimp-flavour-4-x-14-gram": {
+   "naam": "Inaba Churu Dog Salmon Recipe with Shrimp Flavour 4 x 14 gram",
+   "prijs": "3.25",
+   "merk": "Inaba",
+   "categorie": "hond > snacks en botten > beloningsnacks",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/I/n/Inaba_Churu_Dog_Salmon_Recipe_with_Shrimp_Flavour_4_x_14_gram_90ad.png",
+   "gecontroleerd": "2026-12-22T10:15:30.247Z"
+  },
+  "https://huisdierenbazaar.nl/inaba-churu-dog-tuna-recipe-4-x-14-gram": {
+   "naam": "Inaba Churu Dog Tuna Recipe 4 x 14 gram",
+   "prijs": "3.25",
+   "merk": "Inaba",
+   "categorie": "hond > snacks en botten > beloningsnacks",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/I/n/Inaba_Churu_Dog_Tuna_Recipe_4_x_14_gram_a184.png",
+   "gecontroleerd": "2026-12-22T10:15:32.700Z"
+  },
+  "https://huisdierenbazaar.nl/inaba-dog-bites-chicken-recipe-wraps-chicken-cheese-recipe-8-x-12-gram": {
+   "naam": "Inaba Dog Bites Chicken Recipe Wraps Chicken & Cheese Recipe 8 x 12 gram",
+   "prijs": "7.95",
+   "merk": "Inaba",
+   "categorie": "hond > snacks en botten > beloningsnacks",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/F/_FP70135__Inaba_Dog_Bites_Wraps_Chicken___Cheese__8_x_12_gr.__21c4.jpg",
+   "gecontroleerd": "2026-12-22T10:15:22.353Z"
+  },
+  "https://huisdierenbazaar.nl/inaba-dog-bites-chicken-recipe-wraps-chicken-recipe-8-x-12-gram": {
+   "naam": "Inaba Dog Bites Chicken Recipe Wraps Chicken Recipe 8 x 12 gram",
+   "prijs": "7.35",
+   "merk": "Inaba",
+   "categorie": "hond > snacks en botten > beloningsnacks",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/F/_FP70132__Inaba_Dog_Bites_Wraps_Chicken___8_x_12_gr.__6d07.jpg",
+   "gecontroleerd": "2026-12-22T10:15:03.976Z"
+  },
+  "https://huisdierenbazaar.nl/inaba-dog-bites-chicken-recipe-wraps-chicken-salmon-recipe-8-x-12-gram": {
+   "naam": "Inaba Dog Bites Chicken Recipe Wraps Chicken & Salmon Recipe 8 x 12 gram",
+   "prijs": "7.35",
+   "merk": "Inaba",
+   "categorie": "hond > snacks en botten > beloningsnacks",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/F/_FP70134__Inaba_Dog_Bites_Wraps_Chicken___Salmon__8_x_12_gr.__04a4.jpg",
+   "gecontroleerd": "2026-12-22T10:15:19.672Z"
+  },
+  "https://huisdierenbazaar.nl/inaba-dog-bites-chicken-recipe-wraps-chicken-tuna-recipe-8-x-12-gram": {
+   "naam": "Inaba Dog Bites Chicken Recipe Wraps Chicken & Tuna Recipe 8 x 12 gram",
+   "prijs": "7.35",
+   "merk": "Inaba",
+   "categorie": "hond > snacks en botten > beloningsnacks",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/F/_FP70133__Inaba_Dog_Bites_Wraps_Chicken___Tuna__8_x_12_gr.__1dd0.jpg",
+   "gecontroleerd": "2026-12-22T10:15:16.962Z"
+  },
+  "https://huisdierenbazaar.nl/inaba-dog-churu-chicken-cheese-recipe-4-x-14-gram": {
+   "naam": "Inaba Dog Churu Chicken & Cheese Recipe 4 x 14 gram",
+   "prijs": "3.25",
+   "merk": "Inaba",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/F/_FP70109__Inaba_Dog_Churu_Chicken___Cheese__4_x_14_gr.__a80e.jpg",
+   "gecontroleerd": "2026-12-22T10:15:06.435Z"
+  },
+  "https://huisdierenbazaar.nl/inaba-dog-churu-chicken-recipe-4-x-14-gram": {
+   "naam": "Inaba Dog Churu Chicken Recipe 4 x 14 gram",
+   "prijs": "3.25",
+   "merk": "Inaba",
+   "categorie": "hond > snacks en botten > beloningsnacks",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/F/_FP70106__Inaba_Dog_Churu_Chicken___4_x_14_gr.__858f.jpg",
+   "gecontroleerd": "2026-12-22T10:15:11.824Z"
+  },
+  "https://huisdierenbazaar.nl/inaba-dog-churu-chicken-salmon-recipe-4-x-14-gram": {
+   "naam": "Inaba Dog Churu Chicken & Salmon Recipe 4 x 14 gram",
+   "prijs": "3.25",
+   "merk": "Inaba",
+   "categorie": "hond > snacks en botten > beloningsnacks",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/F/_FP70108__Inaba_Dog_Churu_Chicken___Salmon___4_x_14_gr.__fab4.jpg",
+   "gecontroleerd": "2026-12-22T10:15:09.124Z"
+  },
+  "https://huisdierenbazaar.nl/inaba-dog-churu-chicken-tuna-recipe-4-x-14-gram": {
+   "naam": "Inaba Dog Churu Chicken & Tuna Recipe 4 x 14 gram",
+   "prijs": "3.25",
+   "merk": "Inaba",
+   "categorie": "hond > snacks en botten > beloningsnacks",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/F/_FP70107__Inaba_Dog_Churu_Chicken___Tuna___4_x_14_gr.__e42e.jpg",
+   "gecontroleerd": "2026-12-22T10:15:14.527Z"
+  },
   "https://huisdierenbazaar.nl/it-s-my-dog-schapenvet-bonbons-zalm-40-stuks": {
    "naam": "It's My Dog Schapenvet Bonbons Zalm 40 stuks",
    "prijs": "6.19",
@@ -1980,6 +3976,326 @@
    "categorie": "hond > snacks en botten > beloningsnacks",
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/5/5/55430709_imd45234_det0_d342.jpg",
    "gecontroleerd": "2026-12-21T10:39:30.771Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-dry-active-125-kg": {
+   "naam": "It's My Dog Dry Active 12,5 kg",
+   "prijs": "44.99",
+   "merk": "",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45760__it_s_My_Dog_Dry_Active_12_5_kg._36c5.jpg",
+   "gecontroleerd": "2026-12-22T10:05:23.752Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-dry-chicken-lamb-11-kg": {
+   "naam": "It's My Dog Dry Chicken & Lamb 11 kg",
+   "prijs": "46.79",
+   "merk": "",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45712__it_s_My_Dog_Dry_Chicken___Lamb__11_kg.__e5eb.jpg",
+   "gecontroleerd": "2026-12-22T10:05:17.723Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-dry-fresh-chicken-grain-free-15-kg": {
+   "naam": "It's My Dog Dry Fresh Chicken Grain Free 15 kg",
+   "prijs": "59.99",
+   "merk": "",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45722__it_s_My_Dog_Dry_Fresh_Chicken_Grain_Free__15_kg.__33f4.jpg",
+   "gecontroleerd": "2026-12-22T10:05:21.037Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-dry-fresh-salmon-grain-free-15-kg": {
+   "naam": "It's My Dog Dry Fresh Salmon Grain Free 15 kg",
+   "prijs": "69.99",
+   "merk": "",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45727__it_s_My_Dog_Dry_Fresh_Salmon_Grain_Free__15_kg.__bff8.jpg",
+   "gecontroleerd": "2026-12-22T10:05:29.727Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-dry-insect-grain-free-12-kg": {
+   "naam": "It's My Dog Dry Insect Grain Free 12 kg",
+   "prijs": "79.99",
+   "merk": "",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45737__it_s_My_Dog_Dry_Insect_Grain_Free__12_kg.__6c6f.jpg",
+   "gecontroleerd": "2026-12-22T10:05:47.081Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-dry-original-10-kg": {
+   "naam": "It's My Dog Dry Original 10 kg",
+   "prijs": "34.39",
+   "merk": "",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45702__it_s_My_Dog_Dry_Original__10_kg.__b249.jpg",
+   "gecontroleerd": "2026-12-22T10:05:27.025Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-dry-pressed-15-kg": {
+   "naam": "It's My Dog Dry Pressed 15 kg",
+   "prijs": "36.99",
+   "merk": "",
+   "categorie": "hond > hondenvoer > geperst",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45742__it_s_My_Dog_Dry_Pressed__15_kg.__9e29.jpg",
+   "gecontroleerd": "2026-12-22T10:05:40.358Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-dry-pressed-beef-15-kg": {
+   "naam": "It's My Dog Dry Pressed Beef 15 kg",
+   "prijs": "51.99",
+   "merk": "",
+   "categorie": "hond > hondenvoer > geperst",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45747__it_s_My_Dog_Dry_Pressed_Beef__15_kg.__f4e6.jpg",
+   "gecontroleerd": "2026-12-22T10:05:37.612Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-dry-puppy-10-kg": {
+   "naam": "It's My Dog Dry Puppy 10 kg",
+   "prijs": "37.99",
+   "merk": "",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45707__it_s_My_Dog_Dry_Puppy__10_kg.__2330.jpg",
+   "gecontroleerd": "2026-12-22T10:05:32.437Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-dry-puppy-grain-free-12-kg": {
+   "naam": "It's My Dog Dry Puppy Grain Free 12 kg",
+   "prijs": "67.49",
+   "merk": "",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45732__it_s_My_Dog_Dry_Puppy_Grain_Free__12_kg.__52a8.jpg",
+   "gecontroleerd": "2026-12-22T10:05:43.696Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-dry-senior-10-kg": {
+   "naam": "It's My Dog Dry Senior 10 kg",
+   "prijs": "32.99",
+   "merk": "",
+   "categorie": "hond > hondenvoer > senior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45717__it_s_My_Dog_Dry_Senior__10_kg.__116f.jpg",
+   "gecontroleerd": "2026-12-22T10:05:35.154Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondendsnack-chicken-fish-sushi-85-gram": {
+   "naam": "It's My Dog hondendsnack Chicken & Fish Sushi 85 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45080__it_s_My_Dog_Chicken___Fish_Sushi_85_gr._ddab.jpg",
+   "gecontroleerd": "2026-12-22T10:12:20.728Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-beef-kebab-80-gram": {
+   "naam": "It's My Dog hondensnack Beef Kebab 80 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45130__it_s_My_Dog_Beef_Kebab_80_gr._4d51.jpg",
+   "gecontroleerd": "2026-12-22T10:12:07.670Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-beef-rib-eye-85-gram": {
+   "naam": "It's My Dog hondensnack Beef Rib Eye 85 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45150__it_s_My_Dog_Beef_Rib_Eye_85_gr._0681.jpg",
+   "gecontroleerd": "2026-12-22T10:12:02.543Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-calcium-bone-chicken-85-gram": {
+   "naam": "It's My Dog Hondensnack Calcium Bone & Chicken 85 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45120__it_s_My_Dog_Calcium_Bone___Chicken__85_gr.__fb4c.jpg",
+   "gecontroleerd": "2026-12-22T10:12:55.493Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-carpaccio-85-gram": {
+   "naam": "It's My Dog hondensnack Carpaccio 85 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45190__it_s_My_Dog_Carpaccio_85_gr._b4bf.jpg",
+   "gecontroleerd": "2026-12-22T10:12:15.550Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-chicken-fillet-85-gram": {
+   "naam": "It's My Dog hondensnack Chicken Fillet 85 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45010__it_s_My_Dog_Chicken_Fillet_85_gr._ed1b.jpg",
+   "gecontroleerd": "2026-12-22T10:12:23.433Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-chicken-fish-diamonds-85-gram": {
+   "naam": "It's My Dog hondensnack Chicken & Fish Diamonds 85 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45035__it_s_My_Dog_Chicken___Fish_Diamonds_85_gr._5508.jpg",
+   "gecontroleerd": "2026-12-22T10:13:03.924Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-chicken-fish-sandwich-85-gram": {
+   "naam": "It's My Dog hondensnack Chicken & Fish Sandwich 85 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45030__it_s_My_Dog_Chicken___Fish_Sandwich_85_gr._d570.jpg",
+   "gecontroleerd": "2026-12-22T10:12:44.431Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-chicken-soft-cubes-85-gram": {
+   "naam": "It's My Dog hondensnack Chicken Soft Cubes 85 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45100__it_s_My_Dog_Chicken_Soft_Cubes__85_gr.__a2a0.jpg",
+   "gecontroleerd": "2026-12-22T10:12:18.016Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-chicken-soft-fillet-85-gram": {
+   "naam": "It's My Dog hondensnack Chicken Soft Fillet 85 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45020__it_s_My_Dog_Chicken_Soft_Fillet_85_gr._7ab0.jpg",
+   "gecontroleerd": "2026-12-22T10:12:05.225Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-duck-fillet-85-gram": {
+   "naam": "It's My Dog hondensnack Duck Fillet 85 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45040__it_s_My_Dog_Duck_Fillet__85_gr.__3a49.jpg",
+   "gecontroleerd": "2026-12-22T10:12:26.725Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-duck-fish-sushi-85-gram": {
+   "naam": "It's My Dog hondensnack Duck & Fish Sushi 85 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45070__it_s_My_Dog_Duck___Fish_Sushi_85_gr._d970.jpg",
+   "gecontroleerd": "2026-12-22T10:12:12.871Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-duck-fish-wrap-85-gram": {
+   "naam": "It's My Dog hondensnack Duck & Fish Wrap 85 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45090__it_s_My_Dog_Duck___Fish_Wrap_85_gr._7fde.jpg",
+   "gecontroleerd": "2026-12-22T10:12:46.875Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-duck-salami-85-gram": {
+   "naam": "It's My Dog hondensnack Duck Salami 85 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45060__it_s_My_Dog_Duck_Salami_85_gr._491a.jpg",
+   "gecontroleerd": "2026-12-22T10:12:38.742Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-duck-soft-cubes-85-gram": {
+   "naam": "It's My Dog hondensnack Duck Soft Cubes 85 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45110__it_s_My_Dog_Duck_Soft_Cubes_85_gr._1cce.jpg",
+   "gecontroleerd": "2026-12-22T10:13:01.226Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-duck-sweet-potato-85-gram": {
+   "naam": "It's My Dog hondensnack Duck & Sweet Potato 85 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45050__it_s_My_Dog_Duck___Sweet_Potato_85_gr._99f7.jpg",
+   "gecontroleerd": "2026-12-22T10:12:35.452Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-fish-duck-chips-85-gram": {
+   "naam": "It's My Dog hondensnack Fish & Duck Chips 85 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45195__it_s_My_Dog_Fish___Duck_Chips_85_gr._8ec5.jpg",
+   "gecontroleerd": "2026-12-22T10:12:10.416Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-lamb-kebab-80-gram": {
+   "naam": "It's My Dog hondensnack Lamb Kebab 80 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45140__it_s_My_Dog_Lamb_Kebab_80_gr._3728.jpg",
+   "gecontroleerd": "2026-12-22T10:12:29.477Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-lamb-twister-85-gram": {
+   "naam": "It's My Dog hondensnack Lamb Twister 85 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45160__it_s_My_Dog_Lamb_Twister_85_gr._418a.jpg",
+   "gecontroleerd": "2026-12-22T10:12:50.036Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-roll-sticks-chicken-80-gram": {
+   "naam": "It's My Dog hondensnack Roll Sticks Chicken 80 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45175__it_s_My_Dog_Roll_Sticks_Chicken_80_gr._c403.jpg",
+   "gecontroleerd": "2026-12-22T10:12:32.701Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-roll-sticks-duck-80-gram": {
+   "naam": "It's My Dog hondensnack Roll Sticks Duck 80 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45185__it_s_My_Dog_Roll_Sticks_Duck_80_gr._4124.jpg",
+   "gecontroleerd": "2026-12-22T10:12:41.993Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-salmon-bites-85-gram": {
+   "naam": "It's My Dog hondensnack Salmon Bites 85 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45170__it_s_My_Dog_Salmon_Bites_85_gr._c77c.jpg",
+   "gecontroleerd": "2026-12-22T10:12:57.946Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-hondensnack-tuna-stick-85-gram": {
+   "naam": "It's My Dog hondensnack Tuna Stick 85 gram",
+   "prijs": "3.65",
+   "merk": "",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45180__it_s_My_Dog_Tuna_Stick_85_gr._8e8b.jpg",
+   "gecontroleerd": "2026-12-22T10:12:52.774Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-steam-cooked-beef-veggies-395-gram": {
+   "naam": "It's My Dog Steam Cooked Beef & Veggies 395 gram",
+   "prijs": "2.69",
+   "merk": "",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45402__it_s_My_Dog_Steam_Cooked_Beef___Veggies_395_gram_091a.jpg",
+   "gecontroleerd": "2026-12-22T10:10:48.910Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-steam-cooked-chicken-veggies-395-gram": {
+   "naam": "It's My Dog Steam Cooked Chicken & Veggies 395 gram",
+   "prijs": "2.69",
+   "merk": "",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45400__it_s_My_Dog_Steam_Cooked_Chicken___Veggies_395_gram_51a1.jpg",
+   "gecontroleerd": "2026-12-22T10:10:57.619Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-steam-cooked-pork-veggies-395-gram": {
+   "naam": "It's My Dog Steam Cooked Pork & Veggies 395 gram",
+   "prijs": "2.69",
+   "merk": "",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45401__it_s_My_Dog_Steam_Cooked_Pork___Veggies_395_gram_d6a9.jpg",
+   "gecontroleerd": "2026-12-22T10:10:36.233Z"
+  },
+  "https://huisdierenbazaar.nl/its-my-dog-steam-cooked-turkey-veggies-395-gram": {
+   "naam": "It's My Dog Steam Cooked Turkey & Veggies 395 gram",
+   "prijs": "2.69",
+   "merk": "",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/I/_IMD45404__it_s_My_Dog_Steam_Cooked_Turkey___Veggies_395_gram_93e3.jpg",
+   "gecontroleerd": "2026-12-22T10:10:38.946Z"
+  },
+  "https://huisdierenbazaar.nl/jarco-hondenvoer-adult-large-breed-kip-15-kg": {
+   "naam": "Jarco hondenvoer Adult Large Breed Kip 15 kg",
+   "prijs": "59.95",
+   "merk": "Jarco",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/J/a/Jarco_Voerzak_website_LARGE_ADULT_KIP_cdaa.jpg",
+   "gecontroleerd": "2026-12-22T10:02:06.962Z"
+  },
+  "https://huisdierenbazaar.nl/jarco-hondenvoer-high-energy-kip-12-5-kg": {
+   "naam": "Jarco hondenvoer High Energy Kip 12,5 kg",
+   "prijs": "59.95",
+   "merk": "Jarco",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/J/a/Jarco_Voerzak_website_HIGH_ENERGY_c348.jpg",
+   "gecontroleerd": "2026-12-22T10:02:09.392Z"
   },
   "https://huisdierenbazaar.nl/kivo-hondenvoer-seniorlight-lam-rijst-glutenvrij-14-kg": {
    "naam": "Kivo Hondenvoer Senior/Light Lam & Rijst Glutenvrij 14 kg",
@@ -2029,6 +4345,102 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/v/e/verse_zalm_graanvrij_14_kilo_4653.png",
    "gecontroleerd": "2026-12-21T10:35:21.296Z"
   },
+  "https://huisdierenbazaar.nl/kjens-geperst-hondenvoer-kalkoen-15-kg": {
+   "naam": "Kjen's geperst hondenvoer Kalkoen 15 kg",
+   "prijs": "58.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > geperst",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/K/j/Kjens_Kalkoen_en_rijst_15kg_2.0_efc4.png",
+   "gecontroleerd": "2026-12-22T10:05:52.251Z"
+  },
+  "https://huisdierenbazaar.nl/kjens-geperst-hondenvoer-kalkoen-35-kg": {
+   "naam": "Kjen's geperst hondenvoer Kalkoen 3,5 kg",
+   "prijs": "21.45",
+   "merk": "",
+   "categorie": "hond > hondenvoer > geperst",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/K/J/KJEN_S_Kalkoen_3_5kg_wit_1080x1080_2_58cb.webp",
+   "gecontroleerd": "2026-12-22T10:06:11.269Z"
+  },
+  "https://huisdierenbazaar.nl/kjens-geperst-hondenvoer-kip-rijst-15-kg": {
+   "naam": "Kjen's geperst hondenvoer Kip & Rijst 15 kg",
+   "prijs": "51.99",
+   "merk": "",
+   "categorie": "hond > hondenvoer > geperst",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/K/j/Kjens_Kip_en_Rijst_15kg_2.0_b764.png",
+   "gecontroleerd": "2026-12-22T10:05:11.695Z"
+  },
+  "https://huisdierenbazaar.nl/kjens-geperst-hondenvoer-kip-rijst-35-kg": {
+   "naam": "Kjen's geperst hondenvoer Kip & Rijst 3,5 kg",
+   "prijs": "18.99",
+   "merk": "",
+   "categorie": "hond > hondenvoer > geperst",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/K/J/KJEN_S______Kip_en_Rijst___3_5kg_85c1.png",
+   "gecontroleerd": "2026-12-22T10:06:00.410Z"
+  },
+  "https://huisdierenbazaar.nl/kjens-geperst-hondenvoer-lam-rijst-15-kg": {
+   "naam": "Kjen's geperst hondenvoer Lam & Rijst 15 kg",
+   "prijs": "58.99",
+   "merk": "",
+   "categorie": "hond > hondenvoer > geperst",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/K/j/Kjens_lam_en_rijst_15kg_2.0_295d.png",
+   "gecontroleerd": "2026-12-22T10:05:09.653Z"
+  },
+  "https://huisdierenbazaar.nl/kjens-geperst-hondenvoer-lam-rijst-35-kg": {
+   "naam": "Kjen's geperst hondenvoer Lam & Rijst 3,5 kg",
+   "prijs": "21.95",
+   "merk": "",
+   "categorie": "hond > hondenvoer > geperst",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/K/J/KJEN_S______Lam_en_Rijst___3_5kg_f555.png",
+   "gecontroleerd": "2026-12-22T10:06:03.121Z"
+  },
+  "https://huisdierenbazaar.nl/kjens-geperst-hondenvoer-puppykleine-rassen-zalm-15-kg": {
+   "naam": "Kjen's geperst hondenvoer Puppy/Kleine rassen Zalm 15 kg",
+   "prijs": "63.99",
+   "merk": "",
+   "categorie": "hond > hondenvoer > geperst",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/K/j/Kjens_puppy_15_kg_2.0_b706.png",
+   "gecontroleerd": "2026-12-22T10:05:57.724Z"
+  },
+  "https://huisdierenbazaar.nl/kjens-geperst-hondenvoer-puppykleine-rassen-zalm-35-kg": {
+   "naam": "Kjen's geperst hondenvoer Puppy/Kleine rassen Zalm 3,5 kg",
+   "prijs": "28.99",
+   "merk": "",
+   "categorie": "hond > hondenvoer > geperst",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/K/J/KJEN_S______Puppy_en_Rijst___3_5kg_fc63.png",
+   "gecontroleerd": "2026-12-22T10:06:08.574Z"
+  },
+  "https://huisdierenbazaar.nl/kjens-geperst-hondenvoer-rund-15-kg": {
+   "naam": "Kjen's geperst hondenvoer Rund 15 kg",
+   "prijs": "60.99",
+   "merk": "",
+   "categorie": "hond > hondenvoer > geperst",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/K/j/Kjens_Rund_en_Rijst_15_kg_b8f8.png",
+   "gecontroleerd": "2026-12-22T10:05:49.526Z"
+  },
+  "https://huisdierenbazaar.nl/kjens-geperst-hondenvoer-rund-35-kg": {
+   "naam": "Kjen's geperst hondenvoer Rund 3,5 kg",
+   "prijs": "22.99",
+   "merk": "",
+   "categorie": "hond > hondenvoer > geperst",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/K/j/Kjens_Rund_en_Rijst_bucket_2.0_6153.png",
+   "gecontroleerd": "2026-12-22T10:05:55.006Z"
+  },
+  "https://huisdierenbazaar.nl/kjens-geperst-hondenvoer-zalm-rijst-15-kg": {
+   "naam": "Kjen's geperst hondenvoer Zalm & Rijst 15 kg",
+   "prijs": "63.99",
+   "merk": "",
+   "categorie": "hond > hondenvoer > geperst",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/K/j/Kjens_Zalm_en_rijst_15_kg_2.0_3a97.png",
+   "gecontroleerd": "2026-12-22T10:05:06.931Z"
+  },
+  "https://huisdierenbazaar.nl/kjens-geperst-hondenvoer-zalm-rijst-35-kg": {
+   "naam": "Kjen's geperst hondenvoer Zalm & Rijst 3,5 kg",
+   "prijs": "23.99",
+   "merk": "",
+   "categorie": "hond > hondenvoer > geperst",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/K/J/KJEN_S______Zalm_en_Rijst___3_5kg_da19.png",
+   "gecontroleerd": "2026-12-22T10:06:05.871Z"
+  },
   "https://huisdierenbazaar.nl/leader-adult-dog-large-breed-chicken-12-kg": {
    "naam": "Leader Adult Dog Large Breed Chicken 12 kg",
    "prijs": "68.65",
@@ -2077,6 +4489,22 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/l/e/leader_sensitive_zalm_5acb.jpg",
    "gecontroleerd": "2026-12-21T10:37:37.187Z"
   },
+  "https://huisdierenbazaar.nl/leader-adult-dog-sensitive-small-breed-lamb-6-kg": {
+   "naam": "Leader Adult Dog Sensitive Small Breed Lamb 6 kg",
+   "prijs": "42.95",
+   "merk": "Leader",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/L/e/Leader_Adult_Sensitive_Small_Breed_Lamb_6kg_697e.jpg",
+   "gecontroleerd": "2026-12-22T10:16:32.556Z"
+  },
+  "https://huisdierenbazaar.nl/leader-adult-dog-sensitive-small-breed-salmon-6-kg": {
+   "naam": "Leader Adult Dog Sensitive Small Breed Salmon 6 kg",
+   "prijs": "42.95",
+   "merk": "Leader",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/L/e/Leader_Adult_Sensitive_Small_Breed_Salmon_6kg_b9e7.jpg",
+   "gecontroleerd": "2026-12-22T10:16:35.267Z"
+  },
   "https://huisdierenbazaar.nl/leader-adult-dog-slimline-large-breed-turkey-12-kg": {
    "naam": "Leader Adult Dog Slimline Large Breed Turkey 12 kg",
    "prijs": "68.65",
@@ -2093,6 +4521,46 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/l/e/leader_slimline_0750.gif",
    "gecontroleerd": "2026-12-21T10:37:31.045Z"
   },
+  "https://huisdierenbazaar.nl/leader-adult-dog-slimline-small-breed-turkey-6-kg": {
+   "naam": "Leader Adult Dog Slimline Small Breed Turkey 6 kg",
+   "prijs": "47.68",
+   "merk": "Leader",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/L/e/Leader_Slimline_Adult_Small_Breed_6kg_e03e.jpg",
+   "gecontroleerd": "2026-12-22T10:16:16.826Z"
+  },
+  "https://huisdierenbazaar.nl/leader-adult-dog-small-breed-chicken-6-kg": {
+   "naam": "Leader Adult Dog Small Breed Chicken 6 kg",
+   "prijs": "47.68",
+   "merk": "Leader",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/L/e/Leader_Adult_Small_Breed_Chicken_6kg_fd64.jpg",
+   "gecontroleerd": "2026-12-22T10:16:29.838Z"
+  },
+  "https://huisdierenbazaar.nl/leader-adult-dog-supreme-large-breed-chicken-12-kg": {
+   "naam": "Leader Adult Dog Supreme Large Breed Chicken 12 kg",
+   "prijs": "68.65",
+   "merk": "Leader",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/L/e/Leader_Supreme_Adult_Large_Breed_12kg_aca5.jpg",
+   "gecontroleerd": "2026-12-22T10:16:19.534Z"
+  },
+  "https://huisdierenbazaar.nl/leader-adult-dog-supreme-medium-breed-chicken-12-kg": {
+   "naam": "Leader Adult Dog Supreme Medium Breed Chicken 12 kg",
+   "prijs": "61.95",
+   "merk": "Leader",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/L/e/Leader_Supreme_Adult_Medium_Breed_12kg_cfb3.jpg",
+   "gecontroleerd": "2026-12-22T10:16:21.984Z"
+  },
+  "https://huisdierenbazaar.nl/leader-adult-dog-supreme-small-breed-chicken-6-kg": {
+   "naam": "Leader Adult Dog Supreme Small Breed Chicken 6 kg",
+   "prijs": "42.95",
+   "merk": "Leader",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/L/e/Leader_Supreme_Adult_Small_Breed_6kg_a9ed.jpg",
+   "gecontroleerd": "2026-12-22T10:16:37.973Z"
+  },
   "https://huisdierenbazaar.nl/leader-puppy-dog-large-breed-chicken-12-kg": {
    "naam": "Leader Puppy Dog Large Breed Chicken 12 kg",
    "prijs": "68.65",
@@ -2108,6 +4576,38 @@
    "categorie": "hond > hondenvoer > puppy junior",
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/l/e/leader_puppy_medium_chicken_0fd9.jpg",
    "gecontroleerd": "2026-12-21T10:39:23.220Z"
+  },
+  "https://huisdierenbazaar.nl/leader-puppy-dog-small-breed-chicken-6-kg": {
+   "naam": "Leader Puppy Dog Small Breed Chicken 6 kg",
+   "prijs": "42.95",
+   "merk": "Leader",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/L/e/Leader_Puppy_Small_Breed_Chicken_6kg_b8d8.jpg",
+   "gecontroleerd": "2026-12-22T10:16:24.694Z"
+  },
+  "https://huisdierenbazaar.nl/leader-senior-dog-large-breed-chicken-12-kg": {
+   "naam": "Leader Senior Dog Large Breed Chicken 12 kg",
+   "prijs": "68.65",
+   "merk": "Leader",
+   "categorie": "hond > hondenvoer > senior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/L/e/Leader_Senior_Large_Breed_12kg_b5cf.jpg",
+   "gecontroleerd": "2026-12-22T10:16:11.667Z"
+  },
+  "https://huisdierenbazaar.nl/leader-senior-dog-medium-breed-chicken-12-kg": {
+   "naam": "Leader Senior Dog Medium Breed Chicken 12 kg",
+   "prijs": "68.65",
+   "merk": "Leader",
+   "categorie": "hond > hondenvoer > senior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/L/e/Leader_Senior_Medium_Breed_Chicken_12kg_e050.jpg",
+   "gecontroleerd": "2026-12-22T10:16:14.374Z"
+  },
+  "https://huisdierenbazaar.nl/leader-senior-dog-small-breed-chicken-6-kg": {
+   "naam": "Leader Senior Dog Small Breed Chicken 6 kg",
+   "prijs": "47.68",
+   "merk": "Leader",
+   "categorie": "hond > hondenvoer > senior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/L/e/Leader_Senior_Small_Breed_6kg_a862.jpg",
+   "gecontroleerd": "2026-12-22T10:16:27.136Z"
   },
   "https://huisdierenbazaar.nl/matties-premium-hondenvoer-adult-chicken-12-kg": {
    "naam": "Matties Premium hondenvoer Adult Chicken 12 kg",
@@ -2293,6 +4793,22 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NH345__Natural_Health_Dog_Lamb___Rice_Adult_Large__12.5_kg.__34ac.jpg",
    "gecontroleerd": "2026-12-21T10:25:49.449Z"
   },
+  "https://huisdierenbazaar.nl/natural-health-hondenvoer-adult-lam-small-bites-10-kg": {
+   "naam": "Natural Health hondenvoer Adult Lam Small Bites 10 kg",
+   "prijs": "59.99",
+   "merk": "Natural Health",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/N/a/Natural_Health_hondenvoer_Adult_Lam_Small_Bites_10_kg_d0da.jpg",
+   "gecontroleerd": "2026-12-22T10:17:19.468Z"
+  },
+  "https://huisdierenbazaar.nl/natural-health-hondenvoer-adult-large-bite-vis-125-kg": {
+   "naam": "Natural Health hondenvoer Adult Large Bite Vis 12,5 kg",
+   "prijs": "74.99",
+   "merk": "Natural Health",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NH545__Natural_Health_Dog_Fish___Rice_Large_Bite__12.5_kg.__7c51.jpg",
+   "gecontroleerd": "2026-12-22T10:05:14.437Z"
+  },
   "https://huisdierenbazaar.nl/natural-health-hondenvoer-adult-vis-12-5-kg": {
    "naam": "Natural Health hondenvoer Adult Vis 12,5 kg",
    "prijs": "74.99",
@@ -2300,6 +4816,14 @@
    "categorie": "hond > hondenvoer > adult",
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NH525__Natural_Health_Dog_Fish___Rice__12.5_kg.__0be7.jpg",
    "gecontroleerd": "2026-12-21T10:25:55.786Z"
+  },
+  "https://huisdierenbazaar.nl/natural-health-hondenvoer-basic-5-adult-2-kg": {
+   "naam": "Natural Health hondenvoer Basic 5 Adult 2 kg",
+   "prijs": "19.99",
+   "merk": "Natural Health",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NH704220__Natural_Health_Dog_Basic_5__2_kg.__03d3.jpg",
+   "gecontroleerd": "2026-12-22T10:15:38.710Z"
   },
   "https://huisdierenbazaar.nl/natural-health-hondenvoer-basic-five-adult-12-5-kg": {
    "naam": "Natural Health hondenvoer Basic Five Adult 12,5 kg",
@@ -2325,6 +4849,22 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NH355__Natural_Health_Dog_Carnivore_Adult__15_kg.__0c78.jpg",
    "gecontroleerd": "2026-12-21T10:25:38.009Z"
   },
+  "https://huisdierenbazaar.nl/natural-health-hondenvoer-carnivore-adult-2-kg": {
+   "naam": "Natural Health hondenvoer Carnivore Adult 2 kg",
+   "prijs": "20.99",
+   "merk": "Natural Health",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NH3520__Natural_Health_Dog_Carnivore_Adult__2_kg.__50eb.jpg",
+   "gecontroleerd": "2026-12-22T10:15:44.674Z"
+  },
+  "https://huisdierenbazaar.nl/natural-health-hondenvoer-carnivore-adult-small-bite-10-kg": {
+   "naam": "Natural Health hondenvoer Carnivore Adult Small Bite 10 kg",
+   "prijs": "59.99",
+   "merk": "Natural Health",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/N/a/Natural_Health_hondenvoer_Carnivore_Adult_Small_Bite_10_kg_e2a8.jpg",
+   "gecontroleerd": "2026-12-22T10:17:16.151Z"
+  },
   "https://huisdierenbazaar.nl/natural-health-hondenvoer-carnivore-adult-small-bite-3-kg": {
    "naam": "Natural Health hondenvoer Carnivore Adult Small Bite 3 kg",
    "prijs": "24.49",
@@ -2341,6 +4881,54 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NH715__Natural_Health_Dog_Carnivore_Puppy__15_kg.__2a61.jpg",
    "gecontroleerd": "2026-12-21T10:35:05.855Z"
   },
+  "https://huisdierenbazaar.nl/natural-health-hondenvoer-grainfree-freeze-dried-beef-150-gram": {
+   "naam": "Natural Health hondenvoer Grainfree Freeze Dried Beef 150 gram",
+   "prijs": "18.99",
+   "merk": "Natural Health",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NH210__Natural_Health_Dog_Freeze_Dried_Beef__150_gr.__6e77.jpg",
+   "gecontroleerd": "2026-12-22T10:14:29.375Z"
+  },
+  "https://huisdierenbazaar.nl/natural-health-hondenvoer-grainfree-freeze-dried-beef-400-gram": {
+   "naam": "Natural Health hondenvoer Grainfree Freeze Dried Beef 400 gram",
+   "prijs": "28.99",
+   "merk": "Natural Health",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NH240__Natural_Health_Dog_Freeze_Dried_Beef__400_gr.__4658.jpg",
+   "gecontroleerd": "2026-12-22T10:06:13.963Z"
+  },
+  "https://huisdierenbazaar.nl/natural-health-hondenvoer-grainfree-freeze-dried-chicken-150-gram": {
+   "naam": "Natural Health hondenvoer Grainfree Freeze Dried Chicken 150 gram",
+   "prijs": "11.99",
+   "merk": "Natural Health",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NH200__Natural_Health_Dog_Freeze_Dried_Chicken__150_gr.__a16b.jpg",
+   "gecontroleerd": "2026-12-22T10:14:23.625Z"
+  },
+  "https://huisdierenbazaar.nl/natural-health-hondenvoer-grainfree-freeze-dried-chicken-400-gram": {
+   "naam": "Natural Health hondenvoer Grainfree Freeze Dried Chicken 400 gram",
+   "prijs": "27.99",
+   "merk": "Natural Health",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NH230__Natural_Health_Dog_Freeze_Dried_Chicken__400_gr.__4c2a.jpg",
+   "gecontroleerd": "2026-12-22T10:06:16.681Z"
+  },
+  "https://huisdierenbazaar.nl/natural-health-hondenvoer-grainfree-freeze-dried-turkey-150-gram": {
+   "naam": "Natural Health hondenvoer Grainfree Freeze Dried Turkey 150 gram",
+   "prijs": "15.99",
+   "merk": "Natural Health",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NH220__Natural_Health_Dog_Freeze_Dried_Turkey__150_gr.__ad0e.jpg",
+   "gecontroleerd": "2026-12-22T10:14:26.098Z"
+  },
+  "https://huisdierenbazaar.nl/natural-health-hondenvoer-grainfree-freeze-dried-turkey-400-gram": {
+   "naam": "Natural Health hondenvoer Grainfree Freeze Dried Turkey 400 gram",
+   "prijs": "27.99",
+   "merk": "Natural Health",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NH250__Natural_Health_Dog_Freeze_Dried_Turkey__400_gr.__333f.jpg",
+   "gecontroleerd": "2026-12-22T10:06:19.969Z"
+  },
   "https://huisdierenbazaar.nl/natural-health-hondenvoer-lam-reduced-calorie-12-5-kg": {
    "naam": "Natural Health hondenvoer Lam Reduced Calorie 12,5 kg",
    "prijs": "69.99",
@@ -2348,6 +4936,22 @@
    "categorie": "hond > hondenvoer > adult",
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NH335__Natural_Health_Dog_Lamb___Rice_Reduced__12.5_kg.__9eb5.jpg",
    "gecontroleerd": "2026-12-21T10:25:52.618Z"
+  },
+  "https://huisdierenbazaar.nl/natural-health-hondenvoer-lamb-&-rice-senior-1-75-kg": {
+   "naam": "Natural Health hondenvoer Lamb & Rice Senior 1,75 kg",
+   "prijs": "20.99",
+   "merk": "Natural Health",
+   "categorie": "hond > hondenvoer > senior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NH3360__Natural_Health_Dog_Lamb___Rice_Senior__1.75_kg.__d191.jpg",
+   "gecontroleerd": "2026-12-22T10:15:47.403Z"
+  },
+  "https://huisdierenbazaar.nl/natural-health-hondenvoer-lamb-rice-adult-175-kg": {
+   "naam": "Natural Health hondenvoer Lamb & Rice Adult 1,75 kg",
+   "prijs": "20.99",
+   "merk": "Natural Health",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NH3220__Natural_Health_Dog_Lamb___Rice_Adult__1.75_kg.__95b4.jpg",
+   "gecontroleerd": "2026-12-22T10:15:41.398Z"
   },
   "https://huisdierenbazaar.nl/natural-health-hondenvoer-puppy-lam-12-5-kg": {
    "naam": "Natural Health hondenvoer Puppy Lam 12,5 kg",
@@ -2380,6 +4984,70 @@
    "categorie": "hond > hondenvoer > senior",
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NH337__Natural_Health_Dog_Lamb___Rice_Senior__12.5_kg.__530a.jpg",
    "gecontroleerd": "2026-12-21T10:28:02.764Z"
+  },
+  "https://huisdierenbazaar.nl/natural-health-hondenvoer-senior-lam-small-bites-10-kg": {
+   "naam": "Natural Health hondenvoer Senior Lam Small Bites 10 kg",
+   "prijs": "59.99",
+   "merk": "Natural Health",
+   "categorie": "hond > hondenvoer > senior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/N/a/Natural_Health_hondenvoer_Adult_Lam_Small_Bites_10_kg_2308.jpg",
+   "gecontroleerd": "2026-12-22T10:16:59.090Z"
+  },
+  "https://huisdierenbazaar.nl/naturea-dog-elements-adult-iberian-pork-12-kg": {
+   "naam": "Naturea Dog Elements Adult Iberian Pork 12 kg",
+   "prijs": "52.99",
+   "merk": "Naturea",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NT37360__Naturea_Dog_Elements_Adult_Iberian_Pork__12_kg.__606b.png",
+   "gecontroleerd": "2026-12-22T10:14:54.095Z"
+  },
+  "https://huisdierenbazaar.nl/naturea-dog-elements-fit-senior-chicken-12-kg": {
+   "naam": "Naturea Dog Elements Fit & Senior Chicken 12 kg",
+   "prijs": "54.99",
+   "merk": "Naturea",
+   "categorie": "hond > hondenvoer > senior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NT37232__Naturea_Dog_Elements_Fit___Senior_Chicken__12_kg.__e742.jpg",
+   "gecontroleerd": "2026-12-22T10:15:00.513Z"
+  },
+  "https://huisdierenbazaar.nl/naturea-dog-elements-puppy-chicken-12-kg": {
+   "naam": "Naturea Dog Elements Puppy Chicken 12 kg",
+   "prijs": "49.99",
+   "merk": "Naturea",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NT37226__Naturea_Dog_Elements_Puppy_Chicken__12_kg.___1__d3a0.jpg",
+   "gecontroleerd": "2026-12-22T10:14:57.374Z"
+  },
+  "https://huisdierenbazaar.nl/naturea-dog-wet-food-chicken-beef-300-gram": {
+   "naam": "Naturea Dog Wet Food Chicken Beef 300 gram",
+   "prijs": "3.65",
+   "merk": "Naturea",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NT37347__Naturea_Dog_Wet_Food_Beef_300_gram_3c91.jpg",
+   "gecontroleerd": "2026-12-22T10:13:13.148Z"
+  },
+  "https://huisdierenbazaar.nl/naturea-dog-wet-food-chicken-duck-300-gram": {
+   "naam": "Naturea Dog Wet Food Chicken Duck 300 gram",
+   "prijs": "3.65",
+   "merk": "Naturea",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NT37346__Naturea_Dog_Wet_Food_Chicken_Duck_300_gram_59fc.jpg",
+   "gecontroleerd": "2026-12-22T10:13:06.600Z"
+  },
+  "https://huisdierenbazaar.nl/naturea-dog-wet-food-chicken-with-salmon-300-gram": {
+   "naam": "Naturea Dog Wet Food Chicken with Salmon 300 gram",
+   "prijs": "3.65",
+   "merk": "Naturea",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NT37348__Naturea_Dog_Wet_Food_Chicken_Salmon_300_gram_3731.jpg",
+   "gecontroleerd": "2026-12-22T10:13:09.915Z"
+  },
+  "https://huisdierenbazaar.nl/naturea-dog-wet-food-chicken-with-turkey-300-gram": {
+   "naam": "Naturea Dog Wet Food Chicken with Turkey 300 gram",
+   "prijs": "3.65",
+   "merk": "Naturea",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/N/_NT37349__Naturea_Dog_Wet_Food_Chicken_Turkey_300_gram_56bb.jpg",
+   "gecontroleerd": "2026-12-22T10:13:15.852Z"
   },
   "https://huisdierenbazaar.nl/naturea-grainfree-dog-ethos-atlantica-salmon-10-kg": {
    "naam": "Naturea Grainfree Dog Ethos Atlantica Salmon 10 kg",
@@ -2501,6 +5169,14 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/P/r/Prins_ProCare_Mini_Puppy_en_Junior_Perfect_Start_3_kg_25d3.jpg",
    "gecontroleerd": "2026-12-21T10:23:29.097Z"
   },
+  "https://huisdierenbazaar.nl/prins-procare-mini-puppy-junior-12-kg": {
+   "naam": "Prins ProCare Mini Puppy/Junior 12 kg",
+   "prijs": "56.95",
+   "merk": "Prins",
+   "categorie": "hond > hondenvoer > geperst",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/P/r/Prins_Pro_Care_Mini_Puppy_Junior_12kg_aaa4.jpg",
+   "gecontroleerd": "2026-12-22T10:02:49.664Z"
+  },
   "https://huisdierenbazaar.nl/prins-procare-protection-puppy-7-5-kg": {
    "naam": "Prins ProCare Protection Puppy 7,5 kg",
    "prijs": "45.95",
@@ -2525,6 +5201,14 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/p/r/profine_single_salmon_8a59.png",
    "gecontroleerd": "2026-12-21T10:33:52.259Z"
   },
+  "https://huisdierenbazaar.nl/profine-puppy-chicken-potatoes-12-kg": {
+   "naam": "Profine Puppy Chicken & Potatoes 12 kg",
+   "prijs": "52.95",
+   "merk": "Profine",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/4/1/411201_Profine_Puppy_Chicken_12_kg_scaled_39d5.jpg",
+   "gecontroleerd": "2026-12-22T10:02:43.940Z"
+  },
   "https://huisdierenbazaar.nl/profine-puppy-chicken-potatoes-3-kg": {
    "naam": "Profine Puppy Chicken & Potatoes 3 kg",
    "prijs": "19.95",
@@ -2532,6 +5216,14 @@
    "categorie": "hond > hondenvoer > puppy junior",
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/p/r/profine_puppy_chicken_1_c807.jpg",
    "gecontroleerd": "2026-12-21T10:25:58.922Z"
+  },
+  "https://huisdierenbazaar.nl/profine-puppy-lamb-potatoes-12-kg": {
+   "naam": "Profine Puppy Lamb & Potatoes 12 kg",
+   "prijs": "65.95",
+   "merk": "Profine",
+   "categorie": "hond > hondenvoer > puppy junior",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/4/1/411202_Profine_Puppy_Lamb_12_kg_scaled_f5a3.jpg",
+   "gecontroleerd": "2026-12-22T10:02:56.520Z"
   },
   "https://huisdierenbazaar.nl/renske-super-premium-puppy-verse-kip-en-lam-12-kg": {
    "naam": "Renske Super Premium Puppy Verse kip en lam 12 kg",
@@ -2556,6 +5248,78 @@
    "categorie": "hond > hondenvoer > natvoer",
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/_/R/_REN604__Renske_Vers_Puppy_10_x_395_gr_6d40.jpg",
    "gecontroleerd": "2026-12-21T11:55:41.899Z"
+  },
+  "https://huisdierenbazaar.nl/renske-vers-puppy-kip-met-lam-tetra-185-gram": {
+   "naam": "Renske Vers Puppy Kip met Lam Tetra 185 gram",
+   "prijs": "2.19",
+   "merk": "Renske",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/R/e/Renske_Vers_Puppy_Kip_met_Lam_Tetra_185_gram_3910.png",
+   "gecontroleerd": "2026-12-22T10:18:37.147Z"
+  },
+  "https://huisdierenbazaar.nl/renske-vers-vlees-maaltijd-blik-hond-kalkoen-graanvrij-95-gram": {
+   "naam": "Renske Vers Vlees Maaltijd Blik Hond Kalkoen Graanvrij 95 gram",
+   "prijs": "1.75",
+   "merk": "Renske",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/R/e/Renske_Vers_Vlees_Maaltijd_Blik_Hond_Kalkoen_Graanvrij_95_gram_bac1.png",
+   "gecontroleerd": "2026-12-22T10:18:39.608Z"
+  },
+  "https://huisdierenbazaar.nl/renske-vers-vlees-maaltijd-blik-hond-kalkoen-met-eend-95-gram": {
+   "naam": "Renske Vers Vlees Maaltijd Blik Hond Kalkoen met Eend 95 gram",
+   "prijs": "1.75",
+   "merk": "Renske",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/R/e/Renske_Vers_Vlees_Maaltijd_Blik_Hond_Kalkoen_met_Eend_95_gram_904b.png",
+   "gecontroleerd": "2026-12-22T10:18:26.225Z"
+  },
+  "https://huisdierenbazaar.nl/renske-vers-vlees-maaltijd-blik-hond-kip-graanvrij-95-gram": {
+   "naam": "Renske Vers Vlees Maaltijd Blik Hond Kip Graanvrij 95 gram",
+   "prijs": "1.75",
+   "merk": "Renske",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/R/e/Renske_Vers_Vlees_Maaltijd_Blik_Hond_Kip_Graanvrij_95_gram_9de7.png",
+   "gecontroleerd": "2026-12-22T10:18:23.507Z"
+  },
+  "https://huisdierenbazaar.nl/renske-vers-vlees-maaltijd-blik-hond-kip-met-rund-95-gram": {
+   "naam": "Renske Vers Vlees Maaltijd Blik Hond Kip met Rund 95 gram",
+   "prijs": "1.65",
+   "merk": "Renske",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/R/e/Renske_Vers_Vlees_Maaltijd_Blik_Hond_Kip_met_Rund_95_gram_d0c8.png",
+   "gecontroleerd": "2026-12-22T10:18:28.936Z"
+  },
+  "https://huisdierenbazaar.nl/renske-vers-vlees-maaltijd-blik-hond-lam-graanvrij-95-gram": {
+   "naam": "Renske Vers Vlees Maaltijd Blik Hond Lam Graanvrij 95 gram",
+   "prijs": "1.75",
+   "merk": "Renske",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/R/e/Renske_Vers_Vlees_Maaltijd_Blik_Hond_Lam_Graanvrij_95_gram_beb2.png",
+   "gecontroleerd": "2026-12-22T10:18:31.716Z"
+  },
+  "https://huisdierenbazaar.nl/renske-vers-vlees-maaltijd-blik-hond-oceaanvis-95-gram": {
+   "naam": "Renske Vers Vlees Maaltijd Blik Hond Oceaanvis 95 gram",
+   "prijs": "1.65",
+   "merk": "Renske",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/R/e/Renske_Vers_Vlees_Maaltijd_Blik_Hond_Oceaanvis_95_gram_5368.png",
+   "gecontroleerd": "2026-12-22T10:18:21.064Z"
+  },
+  "https://huisdierenbazaar.nl/renske-vers-vlees-maaltijd-blik-hond-zalm-graanvrij-95-gram": {
+   "naam": "Renske Vers Vlees Maaltijd Blik Hond Zalm Graanvrij 95 gram",
+   "prijs": "1.75",
+   "merk": "Renske",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/R/e/Renske_Vers_Vlees_Maaltijd_Blik_Hond_Zalm_Graanvrij_95_gram_8f09.png",
+   "gecontroleerd": "2026-12-22T10:18:42.356Z"
+  },
+  "https://huisdierenbazaar.nl/renske-vers-vlees-maaltijd-blik-puppy-kip-met-lam-95-gram": {
+   "naam": "Renske Vers Vlees Maaltijd Blik Puppy Kip met Lam 95 gram",
+   "prijs": "1.75",
+   "merk": "Renske",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/R/e/Renske_Vers_Vlees_Maaltijd_Blik_Puppy_Kip_met_Lam_95_gram_c31e.png",
+   "gecontroleerd": "2026-12-22T10:18:34.469Z"
   },
   "https://huisdierenbazaar.nl/riverwood-hondensnack-butchers-beef-gullet-flat-150-gram": {
    "naam": "Riverwood hondensnack Butchers Beef Gullet Flat 150 gram",
@@ -2933,6 +5697,142 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/p/u/puppy_2kg_61bb.png",
    "gecontroleerd": "2026-12-21T10:27:26.854Z"
   },
+  "https://huisdierenbazaar.nl/schesir-hond-blik-gelei-kip-aloe-150-gram": {
+   "naam": "Schesir Hond Blik Gelei Kip & Aloe 150 gram",
+   "prijs": "2.75",
+   "merk": "Schesir",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/c/Schesir_Hond_Blik_Gelei_Kip___Aloe_150_gram_a4d6.png",
+   "gecontroleerd": "2026-12-22T10:17:48.796Z"
+  },
+  "https://huisdierenbazaar.nl/schesir-hond-blik-gelei-kip-ananas-150-gram": {
+   "naam": "Schesir Hond Blik Gelei Kip & Ananas 150 gram",
+   "prijs": "2.75",
+   "merk": "Schesir",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/c/Schesir_Hond_Blik_Gelei_Kip___Ananas_150_gram_a0d1.png",
+   "gecontroleerd": "2026-12-22T10:17:51.268Z"
+  },
+  "https://huisdierenbazaar.nl/schesir-hond-blik-gelei-kip-appel-150-gram": {
+   "naam": "Schesir Hond Blik Gelei Kip & Appel 150 gram",
+   "prijs": "2.75",
+   "merk": "Schesir",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/c/Schesir_Hond_Blik_Gelei_Kip___Appel_150_gram_1093.png",
+   "gecontroleerd": "2026-12-22T10:17:31.272Z"
+  },
+  "https://huisdierenbazaar.nl/schesir-hond-blik-gelei-kip-ham-150-gram": {
+   "naam": "Schesir Hond Blik Gelei Kip & Ham 150 gram",
+   "prijs": "2.75",
+   "merk": "Schesir",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/c/Schesir_Hond_Blik_Gelei_Kip___Ham_150_gram_a936.png",
+   "gecontroleerd": "2026-12-22T10:17:40.027Z"
+  },
+  "https://huisdierenbazaar.nl/schesir-hond-blik-gelei-kip-papaya-150-gram": {
+   "naam": "Schesir Hond Blik Gelei Kip & Papaya 150 gram",
+   "prijs": "2.75",
+   "merk": "Schesir",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/c/Schesir_Hond_Blik_Gelei_Kip___Papaya_150_gram_1fe8.png",
+   "gecontroleerd": "2026-12-22T10:17:33.988Z"
+  },
+  "https://huisdierenbazaar.nl/schesir-hond-blik-gelei-kip-rund-150-gram": {
+   "naam": "Schesir Hond Blik Gelei Kip & Rund 150 gram",
+   "prijs": "2.75",
+   "merk": "Schesir",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/c/Schesir_Hond_Blik_Gelei_Kip___Rund_150_gram_f0e7.png",
+   "gecontroleerd": "2026-12-22T10:17:36.727Z"
+  },
+  "https://huisdierenbazaar.nl/schesir-hond-blik-gelei-kipfilet-150-gram": {
+   "naam": "Schesir Hond Blik Gelei Kipfilet 150 gram",
+   "prijs": "2.75",
+   "merk": "Schesir",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/c/Schesir_Hond_Blik_Gelei_Kipfilet_150_gram_014e.png",
+   "gecontroleerd": "2026-12-22T10:17:28.515Z"
+  },
+  "https://huisdierenbazaar.nl/schesir-hondenvoer-maintenance-medium-kip-3-kg": {
+   "naam": "Schesir Hondenvoer Maintenance Medium Kip 3 kg",
+   "prijs": "19.99",
+   "merk": "Schesir",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/c/Schesir_Hondenvoer_Maintenance_Medium_Kip_3_kg_04bd.png",
+   "gecontroleerd": "2026-12-22T10:17:04.991Z"
+  },
+  "https://huisdierenbazaar.nl/schesir-hondenvoer-maintenance-medium-vis-3-kg": {
+   "naam": "Schesir Hondenvoer Maintenance Medium Vis 3 kg",
+   "prijs": "19.99",
+   "merk": "Schesir",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/c/Schesir_Hondenvoer_Maintenance_Medium_Vis_3_kg_60df.png",
+   "gecontroleerd": "2026-12-22T10:17:13.443Z"
+  },
+  "https://huisdierenbazaar.nl/schesir-hondenvoer-maintenance-small-ham-2-kg": {
+   "naam": "Schesir Hondenvoer Maintenance Small Ham 2 kg",
+   "prijs": "16.99",
+   "merk": "Schesir",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/c/Schesir_Hondenvoer_Maintenance_Small_Ham_2_kg_5b84.png",
+   "gecontroleerd": "2026-12-22T10:17:01.545Z"
+  },
+  "https://huisdierenbazaar.nl/schesir-hondenvoer-maintenance-small-lam-2-kg": {
+   "naam": "Schesir Hondenvoer Maintenance Small Lam 2 kg",
+   "prijs": "16.99",
+   "merk": "Schesir",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/c/Schesir_Hondenvoer_Maintenance_Small_Lam_2_kg_87dc.png",
+   "gecontroleerd": "2026-12-22T10:17:22.761Z"
+  },
+  "https://huisdierenbazaar.nl/schesir-hondenvoer-maintenance-small-vis-2-kg": {
+   "naam": "Schesir Hondenvoer Maintenance Small Vis 2 kg",
+   "prijs": "16.99",
+   "merk": "Schesir",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/c/Schesir_Hondenvoer_Maintenance_Small_Vis_2_kg_fd52.png",
+   "gecontroleerd": "2026-12-22T10:17:08.287Z"
+  },
+  "https://huisdierenbazaar.nl/schesir-hondenvoer-maintenance-toy-kip-2-kg": {
+   "naam": "Schesir Hondenvoer Maintenance Toy Kip 2 kg",
+   "prijs": "16.99",
+   "merk": "Schesir",
+   "categorie": "hond > hondenvoer > adult",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/c/Schesir_Hondenvoer_Maintenance_Toy_Kip_2_kg_c202.png",
+   "gecontroleerd": "2026-12-22T10:17:10.989Z"
+  },
+  "https://huisdierenbazaar.nl/schesir-taste-the-world-hond-blik-kip-masala-150-gram": {
+   "naam": "Schesir Taste The World Hond Blik Kip Masala 150 gram",
+   "prijs": "2.99",
+   "merk": "Schesir",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/c/Schesir_Taste_The_World_Hond_Blik_Kip_Masala_150_gram_091b.png",
+   "gecontroleerd": "2026-12-22T10:17:42.781Z"
+  },
+  "https://huisdierenbazaar.nl/schesir-taste-the-world-hond-blik-kip-paella-150-gram": {
+   "naam": "Schesir Taste The World Hond Blik Kip Paella 150 gram",
+   "prijs": "2.99",
+   "merk": "Schesir",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/c/Schesir_Taste_The_World_Hond_Blik_Kip_Paella_150_gram_6a39.png",
+   "gecontroleerd": "2026-12-22T10:17:46.117Z"
+  },
+  "https://huisdierenbazaar.nl/schesir-taste-the-world-hond-blik-lam-couscous-150-gram": {
+   "naam": "Schesir Taste The World Hond Blik Lam Couscous 150 gram",
+   "prijs": "2.99",
+   "merk": "Schesir",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/c/Schesir_Taste_The_World_Hond_Blik_Lam_Couscous_150_gram_d0f2.png",
+   "gecontroleerd": "2026-12-22T10:17:25.209Z"
+  },
+  "https://huisdierenbazaar.nl/schesir-taste-the-world-hond-blik-variety-pack-6-x-150-gram": {
+   "naam": "Schesir Taste The World Hond Blik Variety Pack 6 x 150 gram",
+   "prijs": "17.49",
+   "merk": "Schesir",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/c/Schesir_Taste_The_World_Hond_Blik_Variety_Pack_6_x_150_gram_43b4.png",
+   "gecontroleerd": "2026-12-22T10:17:53.954Z"
+  },
   "https://huisdierenbazaar.nl/smolke-hond-vers-gestoomd-kip-395-gram": {
    "naam": "Smolke Hond Vers Gestoomd Kip 395 gram",
    "prijs": "2.89",
@@ -2989,6 +5889,14 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/s/t/stuzzy_beef_a6f0.jpg",
    "gecontroleerd": "2026-12-21T10:27:39.319Z"
   },
+  "https://huisdierenbazaar.nl/stuzzy-dog-monoprotein-adult-beef-800-gram": {
+   "naam": "Stuzzy Dog Monoprotein Adult Beef 800 gram",
+   "prijs": "6.35",
+   "merk": "Stuzzy",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/t/Stuzzy_Hond_Monoprotein_rund_800gr_fa1b.png",
+   "gecontroleerd": "2026-12-22T10:11:54.144Z"
+  },
   "https://huisdierenbazaar.nl/stuzzy-dog-monoprotein-adult-chicken-400-gram": {
    "naam": "Stuzzy Dog Monoprotein Adult Chicken 400 gram",
    "prijs": "3.95",
@@ -2996,6 +5904,38 @@
    "categorie": "hond > hondenvoer > graanvrij",
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/0/2/0272602_782c.jpg",
    "gecontroleerd": "2026-12-21T10:26:57.362Z"
+  },
+  "https://huisdierenbazaar.nl/stuzzy-dog-monoprotein-adult-chicken-800-gram": {
+   "naam": "Stuzzy Dog Monoprotein Adult Chicken 800 gram",
+   "prijs": "6.35",
+   "merk": "Stuzzy",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/t/Stuzzy_Hond_Monoprotein_kip_800gr_41f6.png",
+   "gecontroleerd": "2026-12-22T10:11:48.728Z"
+  },
+  "https://huisdierenbazaar.nl/stuzzy-dog-monoprotein-adult-lamb-400-gram": {
+   "naam": "Stuzzy Dog Monoprotein Adult Lamb 400 gram",
+   "prijs": "3.95",
+   "merk": "Stuzzy",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/t/Stuzzy_Dog_Monoprotein_Adult_Lamb_400_gram_f5be.png",
+   "gecontroleerd": "2026-12-22T10:18:07.479Z"
+  },
+  "https://huisdierenbazaar.nl/stuzzy-dog-monoprotein-adult-pork-400-gram": {
+   "naam": "Stuzzy Dog Monoprotein Adult Pork 400 gram",
+   "prijs": "3.95",
+   "merk": "Stuzzy",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/t/Stuzzy_Dog_Monoprotein_Adult_Pork_400_gram_ef9a.png",
+   "gecontroleerd": "2026-12-22T10:17:59.386Z"
+  },
+  "https://huisdierenbazaar.nl/stuzzy-dog-monoprotein-adult-pork-800-gram": {
+   "naam": "Stuzzy Dog Monoprotein Adult Pork 800 gram",
+   "prijs": "6.35",
+   "merk": "Stuzzy",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/t/Stuzzy_Dog_Monoprotein_Adult_Pork_800_gram_8568.png",
+   "gecontroleerd": "2026-12-22T10:18:04.780Z"
   },
   "https://huisdierenbazaar.nl/stuzzy-dog-monoprotein-adult-venison-hertenvlees-400-gram": {
    "naam": "Stuzzy Dog Monoprotein Adult Venison (Hertenvlees) 400 gram",
@@ -3013,6 +5953,134 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/0/2/0272614_6124.jpg",
    "gecontroleerd": "2026-12-21T10:27:03.019Z"
   },
+  "https://huisdierenbazaar.nl/stuzzy-dog-monoprotein-pouch-rund-150-gram": {
+   "naam": "Stuzzy Dog Monoprotein Pouch Rund 150 gram",
+   "prijs": "1.99",
+   "merk": "Stuzzy",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/t/Stuzzy_Hond_Monoprotein_gv_rund_bosbes_150gr_0779.png",
+   "gecontroleerd": "2026-12-22T10:11:34.315Z"
+  },
+  "https://huisdierenbazaar.nl/stuzzy-dog-monoprotein-turkey-400-gram": {
+   "naam": "Stuzzy Dog Monoprotein Turkey 400 gram",
+   "prijs": "3.95",
+   "merk": "Stuzzy",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/t/Stuzzy_Dog_Monoprotein_Turkey_400_gram_302a.png",
+   "gecontroleerd": "2026-12-22T10:18:10.184Z"
+  },
+  "https://huisdierenbazaar.nl/stuzzy-dog-monoprotein-veal-400-gram": {
+   "naam": "Stuzzy Dog Monoprotein Veal 400 gram",
+   "prijs": "3.95",
+   "merk": "Stuzzy",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/t/Stuzzy_Dog_Monoprotein_Kalf_400_gram_5f09.png",
+   "gecontroleerd": "2026-12-22T10:18:02.097Z"
+  },
+  "https://huisdierenbazaar.nl/stuzzy-dog-pate-chicken-150-gram": {
+   "naam": "Stuzzy Dog Paté Chicken 150 gram",
+   "prijs": "1.19",
+   "merk": "Stuzzy",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/t/Stuzzy_Dog_Pat___Kip_150_gram_a5cb.png",
+   "gecontroleerd": "2026-12-22T10:18:12.890Z"
+  },
+  "https://huisdierenbazaar.nl/stuzzy-dog-pate-eend-150-gram": {
+   "naam": "Stuzzy Dog Paté Eend 150 gram",
+   "prijs": "1.19",
+   "merk": "Stuzzy",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/t/Stuzzy_Hond_Pat___eend_150gr_343a.png",
+   "gecontroleerd": "2026-12-22T10:11:51.430Z"
+  },
+  "https://huisdierenbazaar.nl/stuzzy-dog-pate-ham-150-gram": {
+   "naam": "Stuzzy Dog Paté Ham 150 gram",
+   "prijs": "1.19",
+   "merk": "Stuzzy",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/t/Stuzzy_Hond_Pat___ham_150gr_4c68.png",
+   "gecontroleerd": "2026-12-22T10:11:39.480Z"
+  },
+  "https://huisdierenbazaar.nl/stuzzy-dog-pate-kalf-150-gram": {
+   "naam": "Stuzzy Dog Paté Kalf 150 gram",
+   "prijs": "1.19",
+   "merk": "Stuzzy",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/t/Stuzzy_Hond_Pat___kalf_150gr_2efb.png",
+   "gecontroleerd": "2026-12-22T10:11:31.598Z"
+  },
+  "https://huisdierenbazaar.nl/stuzzy-dog-pate-lambrice-150-gram": {
+   "naam": "Stuzzy Dog Paté Lamb/Rice 150 gram",
+   "prijs": "1.19",
+   "merk": "Stuzzy",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/t/Stuzzy_Dog_Pat___Lamb_Rice_150_gram_72d6.png",
+   "gecontroleerd": "2026-12-22T10:17:56.653Z"
+  },
+  "https://huisdierenbazaar.nl/stuzzy-dog-pate-pens-150-gram": {
+   "naam": "Stuzzy Dog Paté Pens 150 gram",
+   "prijs": "1.19",
+   "merk": "Stuzzy",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/t/Stuzzy_Hond_Pat___Pens_150gr_5bb5.png",
+   "gecontroleerd": "2026-12-22T10:11:28.874Z"
+  },
+  "https://huisdierenbazaar.nl/stuzzy-dog-pate-rabbit-150-gram": {
+   "naam": "Stuzzy Dog Paté Rabbit 150 gram",
+   "prijs": "1.19",
+   "merk": "Stuzzy",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/t/Stuzzy_Dog_Pat___Rabbit_150_gram_3575.png",
+   "gecontroleerd": "2026-12-22T10:18:18.327Z"
+  },
+  "https://huisdierenbazaar.nl/stuzzy-dog-pate-rund-150-gram": {
+   "naam": "Stuzzy Dog Paté Rund 150 gram",
+   "prijs": "1.19",
+   "merk": "Stuzzy",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/t/Stuzzy_Hond_Pat___rund_150gr_d0a0.png",
+   "gecontroleerd": "2026-12-22T10:11:59.328Z"
+  },
+  "https://huisdierenbazaar.nl/stuzzy-dog-pate-zalm-150-gram": {
+   "naam": "Stuzzy Dog Paté Zalm 150 gram",
+   "prijs": "1.19",
+   "merk": "Stuzzy",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/t/Stuzzy_Hond_Pat___zalm_150gr_5e76.png",
+   "gecontroleerd": "2026-12-22T10:11:37.026Z"
+  },
+  "https://huisdierenbazaar.nl/stuzzy-dog-pouch-sfilaccetti-kalf-100-gram": {
+   "naam": "Stuzzy Dog Pouch Sfilaccetti Kalf 100 gram",
+   "prijs": "1.09",
+   "merk": "Stuzzy",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/t/Stuzzy_Hond_Shreds_kalf_pasta_100gr_2be5.png",
+   "gecontroleerd": "2026-12-22T10:11:42.748Z"
+  },
+  "https://huisdierenbazaar.nl/stuzzy-dog-pouch-sfilaccetti-kip-ham-100-gram": {
+   "naam": "Stuzzy Dog Pouch Sfilaccetti Kip & Ham 100 gram",
+   "prijs": "1.09",
+   "merk": "Stuzzy",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/t/Stuzzy_Hond_Shreds_kip_ham_100gr_e4fb.png",
+   "gecontroleerd": "2026-12-22T10:11:45.503Z"
+  },
+  "https://huisdierenbazaar.nl/stuzzy-dog-puppy-monoprotein-veal-400-gram": {
+   "naam": "Stuzzy Dog Puppy Monoprotein Veal 400 gram",
+   "prijs": "3.95",
+   "merk": "Stuzzy",
+   "categorie": "hond > hondenvoer > graanvrij",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/t/Stuzzy_Puppy_Monoprotein_Kalf_400_gram_6485.png",
+   "gecontroleerd": "2026-12-22T10:18:15.586Z"
+  },
+  "https://huisdierenbazaar.nl/stuzzy-puppy-pate-kip-150-gram": {
+   "naam": "Stuzzy Puppy Paté Kip 150 gram",
+   "prijs": "1.19",
+   "merk": "Stuzzy",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/S/t/Stuzzy_Puppy_Pat___kip_150gr_d55c.png",
+   "gecontroleerd": "2026-12-22T10:11:56.878Z"
+  },
   "https://huisdierenbazaar.nl/taste-of-the-wild-high-prairie-puppy-12-2-kg": {
    "naam": "Taste of the Wild High Prairie Puppy 12,2 kg",
    "prijs": "69.5",
@@ -3021,6 +6089,110 @@
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/t/a/tasteofthewild_high_prairie_puppy_2_962e.jpg",
    "gecontroleerd": "2026-12-21T10:37:44.786Z"
   },
+  "https://huisdierenbazaar.nl/voskes-hondensnack-eendenborstfilet-400-gram": {
+   "naam": "Voskes hondensnack Eendenborstfilet 400 gram",
+   "prijs": "10.99",
+   "merk": "Voskes",
+   "categorie": "hond > snacks en botten > beloningsnacks",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/V/o/Voskes_Eendenborstfilet_400gram_4dba.png",
+   "gecontroleerd": "2026-12-22T10:03:56.780Z"
+  },
+  "https://huisdierenbazaar.nl/voskes-hondensnack-kip-calciumbotjes-400-gram": {
+   "naam": "Voskes hondensnack Kip Calciumbotjes 400 gram",
+   "prijs": "12.99",
+   "merk": "Voskes",
+   "categorie": "hond > snacks en botten > beloningsnacks",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/V/o/Voskes_Kip_Calciumbotjes_400gram_38b9.png",
+   "gecontroleerd": "2026-12-22T10:04:08.251Z"
+  },
+  "https://huisdierenbazaar.nl/voskes-hondensnack-kip-rijst-halters-400-gram": {
+   "naam": "Voskes hondensnack Kip & Rijst Halters 400 gram",
+   "prijs": "12.99",
+   "merk": "Voskes",
+   "categorie": "hond > snacks en botten > beloningsnacks",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/V/o/Voskes_Kip_Rijst_Halters_400gram_4b2e.png",
+   "gecontroleerd": "2026-12-22T10:03:50.980Z"
+  },
+  "https://huisdierenbazaar.nl/voskes-hondensnack-kipfilet-eend-400-gram": {
+   "naam": "Voskes hondensnack Kipfilet Eend 400 gram",
+   "prijs": "12.99",
+   "merk": "Voskes",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/8/7/8711242954427_2372.webp",
+   "gecontroleerd": "2026-12-22T10:04:14.241Z"
+  },
+  "https://huisdierenbazaar.nl/voskes-hondensnack-kipfilet-lam-400-gram": {
+   "naam": "Voskes hondensnack Kipfilet Lam 400 gram",
+   "prijs": "13.49",
+   "merk": "Voskes",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/8/7/8711242954359_bf17.webp",
+   "gecontroleerd": "2026-12-22T10:04:04.985Z"
+  },
+  "https://huisdierenbazaar.nl/voskes-hondensnack-kipfilet-strips-400-gram": {
+   "naam": "Voskes hondensnack Kipfilet strips 400 gram",
+   "prijs": "13.49",
+   "merk": "Voskes",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/V/o/Voskes_kipfilet_strips_400_gram_d831.png",
+   "gecontroleerd": "2026-12-22T10:04:02.247Z"
+  },
+  "https://huisdierenbazaar.nl/voskes-hondensnack-kipfilet-vis-400-gram": {
+   "naam": "Voskes hondensnack Kipfilet Vis 400 gram",
+   "prijs": "13.49",
+   "merk": "Voskes",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/8/7/8711242954496_0e44.webp",
+   "gecontroleerd": "2026-12-22T10:04:11.495Z"
+  },
+  "https://huisdierenbazaar.nl/voskes-hondensnack-kippenborst-400-gram": {
+   "naam": "Voskes hondensnack Kippenborst 400 gram",
+   "prijs": "13.99",
+   "merk": "Voskes",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/8/7/8711242931992_4309.webp",
+   "gecontroleerd": "2026-12-22T10:03:54.327Z"
+  },
+  "https://huisdierenbazaar.nl/voskes-hondensnack-runderhuidsticks-eend-400-gram": {
+   "naam": "Voskes hondensnack Runderhuidsticks Eend 400 gram",
+   "prijs": "14.49",
+   "merk": "Voskes",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/V/o/Voskes_runderhuidstick_eend_400gram_4d98.png",
+   "gecontroleerd": "2026-12-22T10:05:04.188Z"
+  },
+  "https://huisdierenbazaar.nl/voskes-hondensnack-runderhuidsticks-kip-400-gram": {
+   "naam": "Voskes hondensnack Runderhuidsticks Kip 400 gram",
+   "prijs": "14.49",
+   "merk": "Voskes",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/V/o/Voskes_runderhuidstick_kip_400gram_0111.png",
+   "gecontroleerd": "2026-12-22T10:04:57.454Z"
+  },
+  "https://huisdierenbazaar.nl/voskes-hondensnack-runderhuidsticks-rund-kip-400-gram": {
+   "naam": "Voskes hondensnack Runderhuidsticks Rund & Kip 400 gram",
+   "prijs": "14.49",
+   "merk": "Voskes",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/V/o/Voskes_runderhuidstick_kip_rund_400gram_128d.png",
+   "gecontroleerd": "2026-12-22T10:05:00.708Z"
+  },
+  "https://huisdierenbazaar.nl/voskes-hondensnack-taco-met-eend-400-gram": {
+   "naam": "Voskes hondensnack Taco met Eend 400 gram",
+   "prijs": "13.99",
+   "merk": "Voskes",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/V/o/Voskes_Taco_Eend_400gram_8485.png",
+   "gecontroleerd": "2026-12-22T10:03:59.533Z"
+  },
+  "https://huisdierenbazaar.nl/voskes-hondensnack-taco-met-kip-400-gram": {
+   "naam": "Voskes hondensnack Taco met Kip 400 gram",
+   "prijs": "13.99",
+   "merk": "Voskes",
+   "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/V/o/Voskes_Taco_Kip_400gram_db28.png",
+   "gecontroleerd": "2026-12-22T10:03:48.226Z"
+  },
   "https://huisdierenbazaar.nl/wanpy-hondensnack-soft-beef-jerky-slices-100-gram": {
    "naam": "Wanpy hondensnack Soft Beef Jerky Slices 100 gram",
    "prijs": "4.24",
@@ -3028,6 +6200,22 @@
    "categorie": "hond > snacks en botten > kauwsnacks gedroogd",
    "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/w/a/wanpy_hond_beef_jerky_slices_82a3.jpg",
    "gecontroleerd": "2026-12-21T10:31:05.025Z"
+  },
+  "https://huisdierenbazaar.nl/yamipets-sjefs-cuisine-houdbare-hondenworst-kip-&-rund-350-gram": {
+   "naam": "YamiPets Sjef’s Cuisine houdbare hondenworst kip & rund 350 gram",
+   "prijs": "2.5",
+   "merk": "",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/8/7/8719848021116_1_d31e.png",
+   "gecontroleerd": "2026-12-22T10:02:59.873Z"
+  },
+  "https://huisdierenbazaar.nl/yamipets-sjefs-cuisine-houdbare-hondenworst-kip-350-gram": {
+   "naam": "YamiPets Sjef’s Cuisine houdbare hondenworst kip 350 gram",
+   "prijs": "2.5",
+   "merk": "",
+   "categorie": "hond > hondenvoer > natvoer",
+   "afbeelding": "https://magento.huisdierenbazaar.nl/media/catalog/product/8/7/8719848021130_1_7a76.png",
+   "gecontroleerd": "2026-12-22T10:03:03.151Z"
   }
  }
 }
