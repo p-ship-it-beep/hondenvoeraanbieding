@@ -107,6 +107,7 @@
     .laden-icon{font-size:48px;margin-bottom:16px;display:block;animation:pulse 1.5s ease-in-out infinite}
     @keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
   </style>
+  <script defer src="/js/meten.js"></script>
 </head>
 <body>
 
@@ -277,7 +278,7 @@
                 ${beste.korting>0?`<span class="beste-korting">-${beste.korting}%</span>`:''}
               </div>
               ${kp?`<p class="beste-kiloprijs">${kp}</p>`:''}
-              <a class="deal-btn" href="${beste.url}" target="_blank" rel="noopener sponsored">
+              <a class="deal-btn" href="${beste.url}" data-winkel="${escAttr(beste.winkelnaam)}" target="_blank" rel="noopener sponsored">
                 Bekijk bij ${beste.winkelnaam}
               </a>
             </div>
@@ -293,7 +294,7 @@
           // Toon de naam bij de winkel als die afwijkt, zodat je ziet dat het hetzelfde product is
           const eigenNaam = w.naam && w.naam !== ref.naam ? w.naam : '';
           return `
-          <a class="verg-rij${isBeste?' beste':''}" href="${w.url}" target="_blank" rel="noopener sponsored">
+          <a class="verg-rij${isBeste?' beste':''}" href="${w.url}" data-winkel="${escAttr(w.winkelnaam)}" target="_blank" rel="noopener sponsored">
             <span class="verg-positie">${i===0?'🏆':i+1}</span>
             <div class="verg-winkel-info">
               ${isBeste?'<span class="verg-beste-badge">BESTE PRIJS</span>':''}
@@ -310,7 +311,7 @@
           </a>`;
         }).join('')}
         ${AMAZON_TAG ? `
-          <a class="verg-rij amazon-rij" href="${escAttr(amazonZoekLink(ref.naam))}" target="_blank" rel="noopener sponsored nofollow">
+          <a class="verg-rij amazon-rij" href="${escAttr(amazonZoekLink(ref.naam))}" data-winkel="Amazon" target="_blank" rel="noopener sponsored nofollow">
             <span class="verg-positie">🔎</span>
             <div class="verg-winkel-info">
               <p class="verg-winkel-naam">Ook bij Amazon.nl</p>
@@ -337,7 +338,7 @@
         <span class="laden-icon">🔍</span>
         <p>Dit product is helaas niet meer beschikbaar of de aanbieding is verlopen.</p>
         <p style="margin-top:16px"><a href="/${merkSlug}/" style="color:var(--groen-mid);font-weight:600">← Bekijk alle ${merkNaam} producten</a></p>
-        ${AMAZON_TAG && productSlug ? `<p style="margin-top:8px"><a href="${escAttr(amazonZoekLink(productSlug.replace(/-/g,' ')))}" target="_blank" rel="noopener sponsored nofollow" style="color:var(--groen-mid);font-weight:600">Zoek dit product op Amazon.nl →</a></p>` : ''}
+        ${AMAZON_TAG && productSlug ? `<p style="margin-top:8px"><a href="${escAttr(amazonZoekLink(productSlug.replace(/-/g,' ')))}" data-winkel="Amazon" target="_blank" rel="noopener sponsored nofollow" style="color:var(--groen-mid);font-weight:600">Zoek dit product op Amazon.nl →</a></p>` : ''}
       </div>`;
   }
 

@@ -76,7 +76,7 @@ function merkKaart(m, i) {
 }
 
 function dealKaart(d) {
-  return `    <a class="top-deal" href="${esc(d.url)}" target="_blank" rel="noopener sponsored">
+  return `    <a class="top-deal" href="${esc(d.url)}" data-winkel="${esc(d.winkelnaam)}" data-merk="${esc(d.merk)}" target="_blank" rel="noopener sponsored">
       <span class="top-deal-badge">-${d.korting}%</span>
       <span class="top-deal-foto">${d.afbeelding ? `<img src="${esc(d.afbeelding)}" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ""}</span>
       <span class="top-deal-merk">${esc(d.merkNaam)}</span>

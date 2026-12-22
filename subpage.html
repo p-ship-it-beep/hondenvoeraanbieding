@@ -162,6 +162,7 @@
     @media(max-width:600px){.deals-grid{grid-template-columns:1fr 1fr;gap:12px}.card-naam{font-size:14px}.prijs-nieuw{font-size:20px}}
     @media(max-width:380px){.deals-grid{grid-template-columns:1fr}}
   </style>
+  <script defer src="/js/meten.js"></script>
 </head>
 <body>
 
@@ -265,7 +266,7 @@
     <p>🐶 Geen aanbiedingen gevonden voor deze combinatie.<br>
     <a href="/" style="color:var(--groen-mid);font-weight:600">← Terug naar alle merken</a></p>
   </div>
-  <a class="amazon-balk" id="amazon-balk" hidden target="_blank" rel="noopener sponsored nofollow">
+  <a class="amazon-balk" id="amazon-balk" data-winkel="Amazon" hidden target="_blank" rel="noopener sponsored nofollow">
     <span class="amazon-balk-tekst"><strong id="amazon-balk-titel">Ook kijken op Amazon.nl?</strong><span>De prijs en levertijd zie je bij Amazon.</span></span>
     <span class="amazon-balk-knop">Zoek op Amazon →</span>
   </a>
