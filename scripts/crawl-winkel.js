@@ -78,10 +78,12 @@ const WINKELS = {
       const isVoer = pad.length ? pad.some(h => /^\/hond\/(hondenvoer|snacks-en-botten)/.test(h)) : isHondenvoer(naam, slug.replace(/-/g, " "));
       // Merk: langste merk-slug waarmee de product-slug begint, bijv. "natural-health-..." → "Natural Health"
       const hit = (this.merkSlugs || []).filter(m => slug === m || slug.startsWith(m + "-")).sort((a, b) => b.length - a.length)[0];
+      // EAN uit de specificatietabel ("EAN Code"), voor de productkoppeling met andere winkels
+      const ean = (html.match(/EAN Code<\/dt>\s*<dd[^>]*>\s*(\d{8,14})\s*</i) || [])[1] || "";
       return {
         naam, isVoer, prijs: meta(html, "product:price:amount"), afbeelding: meta(html, "og:image"),
         merk: hit ? naam.split(/\s+/).slice(0, hit.split("-").length).join(" ") : "",
-        categorie: pad.map(h => h.split("/").pop().replace(/-/g, " ")).join(" > "),
+        categorie: pad.map(h => h.split("/").pop().replace(/-/g, " ")).join(" > "), ean,
       };
     },
   },
@@ -146,7 +148,7 @@ async function main() {
       const p = w.lees(await haal(url), url);
       const nu = new Date().toISOString();
       if (p.naam && p.prijs && p.isVoer && !isKattenproduct(p.naam)) {
-        producten[url] = { naam: p.naam, prijs: p.prijs, merk: p.merk, categorie: p.categorie, afbeelding: p.afbeelding, gecontroleerd: nu };
+        producten[url] = { naam: p.naam, prijs: p.prijs, merk: p.merk, categorie: p.categorie, afbeelding: p.afbeelding, ...(p.ean ? { ean: p.ean } : {}), gecontroleerd: nu };
       } else {
         producten[url] = { geenVoer: true, gecontroleerd: nu }; // onthouden, zodat we hem niet steeds opnieuw ophalen
       }

@@ -214,9 +214,14 @@
       if (res.status === 404) { renderNietGevonden(); return; }
       const data = await res.json();
       if (data.naam) merkNaam = data.naam;
-      // d.product koppelt hetzelfde product bij verschillende winkels; oude links op naam blijven werken
-      let deals = (data.deals || []).filter(d => d.product === productSlug);
-      if (deals.length === 0) deals = (data.deals || []).filter(d => slugify(d.naam) === productSlug);
+      // d.product koppelt hetzelfde product bij verschillende winkels (lib/producten.js)
+      const alle = data.deals || [];
+      let deals = alle.filter(d => d.product === productSlug);
+      if (deals.length === 0) {
+        // Oude link op de naam bij één winkel: toon het hele product waar die aanbieding nu bij hoort
+        const oud = alle.find(d => slugify(d.naam) === productSlug);
+        if (oud) deals = alle.filter(d => d.product === oud.product);
+      }
 
       if (deals.length === 0) {
         renderNietGevonden();
@@ -225,7 +230,10 @@
 
       const basis = deals.find(d => d.afbeelding) || deals[0];
       const ref = { ...basis, naam: basis.productNaam || basis.naam };
-      const winkels = [...deals].sort((a,b) => parseFloat(a.prijs) - parseFloat(b.prijs));
+      // Staat het product twee keer in de feed van één winkel, dan alleen de goedkoopste
+      const perWinkel = new Map();
+      for (const d of deals) { const w = perWinkel.get(d.winkel); if (!w || parseFloat(d.prijs) < parseFloat(w.prijs)) perWinkel.set(d.winkel, d); }
+      const winkels = [...perWinkel.values()].sort((a,b) => parseFloat(a.prijs) - parseFloat(b.prijs));
       renderProduct(ref, winkels);
     } catch(e) {
       document.getElementById('product-content').innerHTML = `
