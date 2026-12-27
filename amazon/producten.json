@@ -1,0 +1,14 @@
+{
+  "uitleg": "Amazon.nl-producten met een directe partnerlink. Per product: asin (de code na /dp/ in de Amazon-link) en naam (merk, product en verpakking, zoals bij Amazon). Optioneel: product = de product-slug op HondenvoerDeal.nl, als de automatische koppeling hem niet vindt. Bij elke build koppelt lib/amazon.js deze producten aan dezelfde producten van de andere winkels; staat een product alleen bij Amazon, dan komt het zonder prijs op de merkpagina. Prijzen komen er pas bij via de Amazon Creators API.",
+  "producten": [
+    { "asin": "B096XTH3PH", "naam": "Bonzo Senior hondenvoer met kip en groenten 2 x 15 kg" },
+    { "asin": "B096XSJ38Z", "naam": "Bonzo Adult Menubrokken Kip - Honden droogvoer - (15kg)" },
+    { "asin": "B0HCBH7KPR", "naam": "Bonzo Hondenvoer Droog Adult Menubrokken Kip 3 kg" },
+    { "asin": "B096XTWWB7", "naam": "Bonzo Maxi Rund - Honden droogvoer - (15kg)" },
+    { "asin": "B0HLXT95SK", "naam": "Bonzo Hondenvoer Nat Reepjes in Saus Kip, Kalkoen & Eend 12x85 gr" },
+    { "asin": "B0HLDNYV5F", "naam": "Bonzo Hondenvoer Droog Mini Menu Rund & Lam 1,5 kg" },
+    { "asin": "B0DM9TV8XB", "naam": "Bonzo In Gelei Rund/Kip/Lam - Honden natvoer - (48 x 85g)" },
+    { "asin": "B0HCBZTFBW", "naam": "Bonzo Hondenvoer Droog Mini Menu Rund 1,5 kg" },
+    { "asin": "B0HCBNPR29", "naam": "Bonzo Hondenvoer Droog Junior 1,5 kg" }
+  ]
+}

@@ -12,6 +12,7 @@ const fs = require("fs");
 const path = require("path");
 const { haalAlleDeals, MERK_NAMEN, POPULARITEIT } = require("../lib/feeds");
 const { koppelProducten } = require("../lib/producten");
+const { koppelAmazon } = require("../lib/amazon");
 
 const ROOT = path.join(__dirname, "..");
 const DATA = path.join(ROOT, "data");
@@ -34,6 +35,8 @@ const slim = d => ({
   afbeelding: d.afbeelding, url: d.url, gratis_verzending: d.gratis_verzending,
   product: d.product, productNaam: d.productNaam,
   ...(d.ean ? { ean: d.ean } : {}), // om de productkoppeling te kunnen controleren
+  ...(d.amazon ? { amazon: d.amazon } : {}),            // directe Amazon-link (lib/amazon.js)
+  ...(d.alleenAmazon ? { alleenAmazon: true } : {}),    // product alleen bij Amazon, zonder prijs
 });
 
 function vervangBlok(html, naam, inhoud) {
@@ -137,6 +140,11 @@ async function main() {
   }
   console.log(`Productkoppeling: ${deals.length} aanbiedingen → ${productenTotaal} producten, ${inMeerdereWinkels} bij meerdere winkels`);
 
+  // Amazon-producten uit amazon/producten.json: directe link bij bestaande producten, en producten die alleen
+  // bij Amazon staan zonder prijs op de merkpagina (alleen in data/merk, niet in de tellingen of topdeals)
+  const { extra: alleenAmazon, rapport: amazonRapport } = koppelAmazon(perMerk, AMAZON_TAG);
+  if (AMAZON_TAG) console.log(`Amazon-producten: ${amazonRapport.gekoppeld.length} gekoppeld, ${amazonRapport.alleenAmazon.length} alleen bij Amazon, ${amazonRapport.overgeslagen.length} overgeslagen`);
+
   fs.rmSync(DATA, { recursive: true, force: true });
   fs.mkdirSync(path.join(DATA, "merk"), { recursive: true });
   const bijgewerkt = new Date().toISOString();
@@ -154,8 +162,10 @@ async function main() {
   })).sort((a, b) => rang(a.slug) - rang(b.slug) || b.aantal - a.aantal);
 
   for (const [slug, lijst] of perMerk) {
+    // Amazon-productfoto's mogen alleen uit de Amazon-API komen: bij producten die alleen bij Amazon staan het merklogo
+    const alle = [...lijst, ...(alleenAmazon.get(slug) || []).map(d => ({ ...d, afbeelding: logoPad(slug) || "" }))];
     fs.writeFileSync(path.join(DATA, "merk", `${slug}.json`),
-      JSON.stringify({ merk: slug, naam: MERK_NAMEN[slug] || lijst[0].merkNaam || slug, bijgewerkt, deals: lijst.map(slim) }));
+      JSON.stringify({ merk: slug, naam: MERK_NAMEN[slug] || lijst[0].merkNaam || slug, bijgewerkt, deals: alle.map(slim) }));
   }
   fs.writeFileSync(path.join(DATA, "merken.json"), JSON.stringify({ bijgewerkt, merken }));
 
@@ -168,7 +178,7 @@ async function main() {
   fs.writeFileSync(path.join(DATA, "top-deals.json"), JSON.stringify({ bijgewerkt, deals: topDeals }));
 
   const onbekend = Object.entries(stats.onbekend).sort((a, b) => b[1] - a[1]).slice(0, 100);
-  fs.writeFileSync(path.join(DATA, "build-rapport.json"), JSON.stringify({ bijgewerkt, feeds: debugInfo, onbekendeMerken: onbekend }, null, 1));
+  fs.writeFileSync(path.join(DATA, "build-rapport.json"), JSON.stringify({ bijgewerkt, feeds: debugInfo, onbekendeMerken: onbekend, amazon: amazonRapport }, null, 1));
 
   // ── Voorpagina en merkmenu vullen ──
   const winkels = [...new Set(deals.map(d => d.winkelnaam))];

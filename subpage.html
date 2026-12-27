@@ -116,6 +116,12 @@
     /* AMAZON: zoeklink zonder prijs, onder de producten */
     .amazon-balk{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px;padding:18px 22px;border:2px dashed var(--rand);border-radius:14px;color:var(--tekst);text-decoration:none;transition:border-color .2s}
     .amazon-balk[hidden]{display:none}
+    .amazon-kaart{text-decoration:none;color:inherit;border:2px dashed var(--rand);box-shadow:none}
+    .amazon-kaart .card-img.amazon-kaart-logo{padding:48px 60px;opacity:.85}
+    .amazon-kaart-merk{font-size:26px;font-weight:900;color:var(--groen-mid)}
+    .amazon-kaart-prijs{font-size:15px;font-weight:700;color:var(--grijs);margin:4px 0 14px}
+    .deal-btn.deal-btn-licht{background:var(--wit);color:var(--groen);border:2px solid var(--groen)}
+    .amazon-kaart:hover .deal-btn-licht{background:var(--groen-pale)}
     .amazon-balk:hover{border-color:var(--groen-mid)}
     .amazon-balk-tekst strong{display:block;font-size:15px}
     .amazon-balk-tekst span{font-size:13px;color:var(--grijs)}
@@ -372,10 +378,13 @@
           slug, naam: d.productNaam || d.naam, merk: d.merk, merkNaam: d.merkNaam,
           textuur: d.textuur, fase: d.fase, graanvrij: d.graanvrij, biologisch: d.biologisch,
           afbeelding: d.afbeelding,
-          bestePrijs: parseFloat(d.prijs), besteDeal: d, winkels: []
+          // Producten die alleen bij Amazon staan hebben geen prijs (lib/amazon.js)
+          alleenAmazon: !!d.alleenAmazon, amazon: d.alleenAmazon ? d.url : (d.amazon || ''),
+          bestePrijs: d.alleenAmazon ? Infinity : parseFloat(d.prijs), besteDeal: d, winkels: []
         });
       }
       const g = groepen.get(slug);
+      if (d.amazon && !g.amazon) g.amazon = d.amazon;
       const p = parseFloat(d.prijs);
       if (p < g.bestePrijs) { g.bestePrijs = p; g.besteDeal = d; g.afbeelding = d.afbeelding || g.afbeelding; }
       g.winkels.push({ winkel: d.winkel, winkelnaam: d.winkelnaam, prijs: p, url: d.url, korting: d.korting });
@@ -478,6 +487,30 @@
   }
 
   // ── RENDER ──
+  // Product dat alleen bij Amazon staat: geen prijs (die mag alleen uit de Amazon-API komen), directe link
+  function amazonKaart(p, i, ph, soortEmoji, faseLabel) {
+    const esc = s => String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+    return `
+      <a class="deal-card amazon-kaart" style="animation-delay:${i*0.04}s" href="${esc(p.amazon)}" data-winkel="Amazon"
+         target="_blank" rel="noopener sponsored nofollow">
+        <span class="winkel-badge">Amazon.nl</span>
+        <div class="card-foto">${p.afbeelding
+          ? `<img class="card-img amazon-kaart-logo" loading="lazy" src="${esc(p.afbeelding)}" alt="${esc(p.merkNaam||'')}"/>`
+          : `<span class="amazon-kaart-merk">${esc(p.merkNaam||p.merk)}</span>`}</div>
+        <div class="soort-tag">
+          ${soortEmoji[p.textuur]||'🥣'} ${p.textuur?p.textuur.charAt(0).toUpperCase()+p.textuur.slice(1):''}
+          ${p.fase&&p.fase!=='adult'?' · '+faseLabel[p.fase]:''}
+        </div>
+        <div class="card-body">
+          <p class="card-merk">${esc(p.merkNaam||p.merk)}</p>
+          <p class="card-naam">${esc(p.naam)}</p>
+          <p class="amazon-kaart-prijs">De prijs zie je bij Amazon.nl</p>
+          <span class="deal-btn deal-btn-licht">Bekijk op Amazon</span>
+        </div>
+        <div class="card-footer"><span class="geldig-tot">Alleen bij Amazon.nl</span></div>
+      </a>`;
+  }
+
   function renderProducten() {
     const grid      = document.getElementById('grid');
     const aantalEl  = document.getElementById('aantal');
@@ -492,6 +525,9 @@
     });
 
     zichtbaar.sort((a,b) => {
+      // Producten zonder prijs (alleen bij Amazon) altijd achteraan
+      if (a.alleenAmazon !== b.alleenAmazon) return a.alleenAmazon ? 1 : -1;
+      if (a.alleenAmazon) return a.naam.localeCompare(b.naam, 'nl');
       if (sortering==='prijs-laag') return a.bestePrijs - b.bestePrijs;
       if (sortering==='kiloprijs')  return kpWaarde(a.bestePrijs,a.naam) - kpWaarde(b.bestePrijs,b.naam);
       return b.bestePrijs - a.bestePrijs;
@@ -508,6 +544,7 @@
     const faseLabel  = { puppy:'🐶 Puppy', adult:'🐕 Adult', senior:'🦴 Senior' };
 
     grid.innerHTML = tonen.map((p,i) => {
+      if (p.alleenAmazon) return amazonKaart(p, i, ph, soortEmoji, faseLabel);
       const d    = p.besteDeal;
       const logo = MERKLOGOS[p.merk] || { bg:'var(--groen)', color:'#fff', text:(p.merkNaam||'').toUpperCase() };
       const foto = p.afbeelding || `${ph}${encodeURIComponent(p.merkNaam||p.naam)}`;
@@ -547,7 +584,7 @@
           </button>
         </div>
         <div class="card-footer">
-          <span class="geldig-tot">${n===1?`Alleen bij ${d.winkelnaam}`:n+' winkels vergeleken'}</span>
+          <span class="geldig-tot">${n===1?`Alleen bij ${d.winkelnaam}`:n+' winkels vergeleken'}${p.amazon?' · ook bij Amazon':''}</span>
           ${d.gratis_verzending?'<span class="gratis-verzending">✓ Gratis verzending</span>':''}
         </div>
       </div>`;

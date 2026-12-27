@@ -215,7 +215,8 @@
       const data = await res.json();
       if (data.naam) merkNaam = data.naam;
       // d.product koppelt hetzelfde product bij verschillende winkels (lib/producten.js)
-      const alle = data.deals || [];
+      // Producten die alleen bij Amazon staan hebben geen prijs en geen productpagina
+      const alle = (data.deals || []).filter(d => !d.alleenAmazon);
       let deals = alle.filter(d => d.product === productSlug);
       if (deals.length === 0) {
         // Oude link op de naam bij één winkel: toon het hele product waar die aanbieding nu bij hoort
@@ -229,7 +230,7 @@
       }
 
       const basis = deals.find(d => d.afbeelding) || deals[0];
-      const ref = { ...basis, naam: basis.productNaam || basis.naam };
+      const ref = { ...basis, naam: basis.productNaam || basis.naam, amazon: (deals.find(d => d.amazon) || {}).amazon || '' };
       // Staat het product twee keer in de feed van één winkel, dan alleen de goedkoopste
       const perWinkel = new Map();
       for (const d of deals) { const w = perWinkel.get(d.winkel); if (!w || parseFloat(d.prijs) < parseFloat(w.prijs)) perWinkel.set(d.winkel, d); }
@@ -318,7 +319,15 @@
             <span class="verg-btn">Bekijk →</span>
           </a>`;
         }).join('')}
-        ${AMAZON_TAG ? `
+        ${AMAZON_TAG && ref.amazon ? `
+          <a class="verg-rij amazon-rij" href="${escAttr(ref.amazon)}" data-winkel="Amazon" target="_blank" rel="noopener sponsored nofollow">
+            <span class="verg-positie">🛒</span>
+            <div class="verg-winkel-info">
+              <p class="verg-winkel-naam">Amazon.nl</p>
+              <p class="verg-winkel-sub">Dit product is ook bij Amazon te koop. De prijs en levertijd zie je daar.</p>
+            </div>
+            <span class="verg-btn verg-btn-licht">Bekijk op Amazon →</span>
+          </a>` : AMAZON_TAG ? `
           <a class="verg-rij amazon-rij" href="${escAttr(amazonZoekLink(ref.naam))}" data-winkel="Amazon" target="_blank" rel="noopener sponsored nofollow">
             <span class="verg-positie">🔎</span>
             <div class="verg-winkel-info">
