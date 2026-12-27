@@ -61,10 +61,9 @@ jobs:
             echo "Geen wijzigingen"
             exit 0
           fi
-          # Geplande runs: geen eigen deploy, de Netlify-build van 05:00 neemt het mee.
-          # Handmatige runs: direct deployen.
-          if [ "${{ github.event_name }}" = "schedule" ]; then SKIP=" [skip netlify]"; else SKIP=""; fi
-          git commit -m "${{ matrix.winkel }}: producten bijgewerkt${SKIP}"
+          # Nooit een eigen deploy: elke Netlify-publicatie kost 15 credits (gratis plan: 300 per maand).
+          # De dagelijkse build van 05:00 UTC neemt de nieuwe producten mee.
+          git commit -m "${{ matrix.winkel }}: producten bijgewerkt [skip netlify]"
           # Beide winkels draaien tegelijk; bij een gelijktijdige push opnieuw proberen
           for poging in 1 2 3; do
             git pull --rebase origin main && git push origin HEAD:main && exit 0

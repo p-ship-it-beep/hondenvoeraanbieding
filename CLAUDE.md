@@ -6,6 +6,7 @@ This repo is connected to GitHub (`p-ship-it-beep/hondenvoeraanbieding`, branch 
 
 - After making changes, always commit and push to `main` automatically — do not ask for confirmation before pushing. The user has explicitly authorized this.
 - Write clear, concise commit messages describing the change.
+- Netlify credits: every production deploy costs 15 credits; the free plan has 300 a month (20 deploys), and the daily build already uses most of that. In December 2026 the credits ran out and nothing was published for five days. Bundle changes into as few pushes as possible, and put `[skip netlify]` in the commit message for pushes that do not need to go live right away (docs, tests, crawler data). Never trigger extra builds just to check something.
 
 ## Architecture
 
