@@ -150,6 +150,14 @@ for (const naam of [
 ]) meld(!isHondenvoer(naam, ""), `feed: niet als hondenvoer: ${naam}`);
 meld(isHondenvoer("Rocco Junior 6 x 400 g Hondenvoer", ""), "feed: gewoon voer blijft staan");
 
+// ── Feedlinks: TradeTracker-links via de (weggehaalde) pagina /dieren/ van Brekz ──
+const { tradeTrackerLink } = require("../lib/feeds");
+meld(tradeTrackerLink("https://www.brekz.nl/dieren/?tt=9620_1161548_511916_&r=https%3A%2F%2Fwww.brekz.nl%2Fbonzo-hondenvoer%2Fbonzo-maxi-hondenvoer.html")
+  === "https://tc.tradetracker.net/?c=9620&m=1161548&a=511916&r=&u=https%3A%2F%2Fwww.brekz.nl%2Fbonzo-hondenvoer%2Fbonzo-maxi-hondenvoer.html",
+  "feed: Brekz-link wordt een TradeTracker-kliklink");
+meld(tradeTrackerLink("https://www.awin1.com/pclick.php?p=1&a=2&m=3") === "https://www.awin1.com/pclick.php?p=1&a=2&m=3",
+  "feed: andere links blijven ongewijzigd");
+
 // ── Antwoordsleutel (test/koppeling-goud.json) ──
 // Ruim 3.000 echte aanbiedingen, per merk en verpakking beoordeeld door twee onafhankelijke beoordelaars.
 // Eis: geen enkele verkeerde koppeling, en minstens 97% van de echte dubbelingen gevonden.
