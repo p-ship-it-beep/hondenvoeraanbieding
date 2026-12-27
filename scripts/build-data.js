@@ -138,6 +138,18 @@ async function main() {
     const r = koppelProducten(lijst);
     productenTotaal += r.groepen; inMeerdereWinkels += r.samengevoegd;
   }
+  // Aanbiedingen zonder bekende maat die op een product van een andere winkel lijken (lib/producten.js,
+  // onzekereMaat): weglaten, anders staat hetzelfde product er twee keer in zonder gewicht
+  const onzeker = deals.filter(d => d.onzekereMaat);
+  if (onzeker.length) {
+    for (let i = deals.length - 1; i >= 0; i--) if (deals[i].onzekereMaat) deals.splice(i, 1);
+    for (const [slug, lijst] of perMerk) {
+      const rest = lijst.filter(d => !d.onzekereMaat);
+      if (rest.length) perMerk.set(slug, rest); else perMerk.delete(slug);
+    }
+    productenTotaal -= onzeker.length;
+    console.log(`Weggelaten zonder bekende maat: ${onzeker.length} (${[...new Set(onzeker.map(d => d.winkelnaam))].join(", ")})`);
+  }
   console.log(`Productkoppeling: ${deals.length} aanbiedingen → ${productenTotaal} producten, ${inMeerdereWinkels} bij meerdere winkels`);
 
   // Amazon-producten uit amazon/producten.json: directe link bij bestaande producten, en producten die alleen

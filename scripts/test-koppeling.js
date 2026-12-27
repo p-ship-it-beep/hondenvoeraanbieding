@@ -127,6 +127,24 @@ const GEVALLEN = [
   ] },
 ];
 
+// DierenwinkelXL (alleenEan): één aanbieding voor meerdere maten, naam zonder gewicht
+GEVALLEN.push(
+  { merk: "royal-canin", merkNaam: "Royal Canin", titel: "alleenEan: zelfde EAN koppelt", deals: [
+    { ...d("dierenwinkelxl", "Royal Canin - Medium Puppy 32", 31.99, "3182550708180", "A"), alleenEan: true },
+    d("zooplus", "4 kg Medium Puppy Royal Canin Hondenvoer", 29.49, "3182550708180", "A"),
+    d("brekz", "Royal Canin Medium Puppy hondenvoer 15 kg", 79.99, "3182550708197", "B"),
+  ] },
+  { merk: "royal-canin", merkNaam: "Royal Canin", titel: "alleenEan: zonder EAN niet koppelen, maat onbekend", deals: [
+    { ...d("dierenwinkelxl", "Royal Canin - Maxi Ageing 8+", 26.99, "maxi ageing 8+ 15kg", "A"), alleenEan: true, onzeker: true },
+    d("brekz", "Royal Canin Maxi Ageing 8+ hondenvoer 3 kg", 24.85, "3182550803106", "B"),
+    d("brekz", "Royal Canin Maxi Ageing 8+ hondenvoer 15 kg", 69.99, "3182550803113", "C"),
+  ] },
+  { merk: "carnilove", merkNaam: "Carnilove", titel: "alleenEan: product dat alleen daar staat blijft", deals: [
+    { ...d("dierenwinkelxl", "Carnilove - Pouch Kwartel met gele wortel", 3.95, "8595602529032", "A"), alleenEan: true, onzeker: false },
+    d("zooplus", "12kg Carnilove Salmon & Turkey Large Breed Puppy", 69.99, "8595602508846", "B"),
+  ] },
+);
+
 for (const geval of GEVALLEN) {
   const deals = geval.deals.map(x => ({ ...x, prijs: String(x.prijs), merk: geval.merk, merkNaam: geval.merkNaam }));
   koppelProducten(deals);
@@ -137,6 +155,10 @@ for (const geval of GEVALLEN) {
       ok = false;
       console.log(`     ${moetSamen ? "moet samen" : "moet apart"}: "${deals[i].naam}" / "${deals[j].naam}"`);
     }
+  }
+  for (const d of deals) if (d.onzeker !== undefined && !!d.onzekereMaat !== d.onzeker) {
+    ok = false;
+    console.log(`     ${d.onzeker ? "moet weg (maat onbekend)" : "moet blijven"}: "${d.naam}"`);
   }
   meld(ok, `koppeling: ${geval.titel}`);
 }
