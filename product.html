@@ -6,7 +6,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Prijsvergelijking | HondenvoerDeal.nl</title>
   <meta name="description" content="Vergelijk de prijs van dit hondenvoer bij alle grote dierenwinkels." />
-  <link rel="canonical" href="https://hondenvoerdeal.nl/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="HondenvoerDeal.nl" />
   <meta property="og:image" content="https://hondenvoerdeal.nl/og-image.png" />
@@ -199,6 +198,18 @@
     return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
   }
 
+  // De HTML heeft geen vaste canonical: dit script zet hem, zodat Google nooit eerst de voorpagina leest
+  function zetCanonical(pad) {
+    let l = document.querySelector('link[rel="canonical"]');
+    if (!l) { l = document.createElement('link'); l.rel = 'canonical'; document.head.appendChild(l); }
+    l.href = 'https://hondenvoerdeal.nl' + pad;
+  }
+  // Pagina's zonder inhoud (onbekend merk, product of soort) niet in Google
+  function geenIndex() {
+    if (document.querySelector('meta[name="robots"]')) return;
+    const m = document.createElement('meta'); m.name = 'robots'; m.content = 'noindex'; document.head.appendChild(m);
+  }
+
   // URL: /:merk/product/:slug
   const urlParts = window.location.pathname.replace(/^\/|\/$/g,'').split('/').filter(Boolean);
   const merkSlug    = urlParts[0] || '';
@@ -211,7 +222,8 @@
   async function laadProduct() {
     try {
       const res  = await fetch(`/data/merk/${merkSlug}.json`);
-      if (res.status === 404) { renderNietGevonden(); return; }
+      // Onbekend merk: Netlify geeft dan geen 404 maar een HTML-pagina (regels in netlify.toml), dus geen JSON
+      if (!res.ok || !(res.headers.get('content-type') || '').includes('json')) { renderNietGevonden(); return; }
       const data = await res.json();
       if (data.naam) merkNaam = data.naam;
       // d.product koppelt hetzelfde product bij verschillende winkels (lib/producten.js)
@@ -258,8 +270,8 @@
 
     // Title + canonical
     document.title = `${ref.naam} – Vergelijk prijzen | HondenvoerDeal.nl`;
-    const canon = document.querySelector('link[rel="canonical"]');
-    if (canon) canon.href = 'https://hondenvoerdeal.nl' + window.location.pathname;
+    // Een oude link op de naam bij één winkel wijst naar de echte productpagina
+    zetCanonical(`/${merkSlug}/product/${ref.product || productSlug}/`);
 
     // Meta pills
     const pills = [];
@@ -344,6 +356,7 @@
   }
 
   function renderNietGevonden() {
+    geenIndex();
     document.getElementById('breadcrumb-inner').innerHTML = `
       <a href="/">Alle merken</a>
       <span class="breadcrumb-sep">›</span>

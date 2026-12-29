@@ -5,6 +5,7 @@
 //   data/merk/<slug>.json     alle producten van één merk (subpagina's, productpagina's)
 //   data/top-deals.json       hoogste kortingen
 //   data/build-rapport.json   per feed: status, regels, deals; plus onbekende merken
+//   sitemap.xml               alle merk-, soort- en productpagina's voor Google
 // En vult de voorpagina (index.html) en het merkmenu (subpage.html) met de merken die nu producten hebben,
 // en zet de Amazon-partnertag (AMAZON_TAG) in de footer van index.html, subpage.html en product.html.
 
@@ -116,6 +117,38 @@ function blogTegel({ bestand, label }) {
     </a>`;
 }
 
+// sitemap.xml voor Google (robots.txt verwijst ernaar). Zonder dit bestand stuurde Netlify de merkpagina terug,
+// en die is HTML. Erin staan de vaste pagina's, elke merkpagina, de soort- en fasepagina's met minstens
+// MIN_PRODUCTEN producten en elke productpagina. Productkaarten openen met onclick, niet met een gewone link,
+// dus Google vindt de productpagina's alleen via deze sitemap.
+const SITE = "https://hondenvoerdeal.nl";
+const SOORT_FASE = /^(droogvoer|natvoer|snacks)(\/(puppy|adult|senior))?$/; // dezelfde als SOORTEN en FASEN in subpage.html
+const MIN_PRODUCTEN = 3;
+
+function schrijfSitemap(merken, perMerk, dag) {
+  const urls = [{ pad: "/", lastmod: dag }, { pad: "/blog.html" }, { pad: "/over-ons.html" }];
+  for (const f of fs.readdirSync(path.join(ROOT, "blog")).filter(f => f.endsWith(".html")).sort()) urls.push({ pad: `/blog/${f}` });
+  for (const m of merken) {
+    urls.push({ pad: `/${m.slug}/`, lastmod: dag });
+    const lijst = perMerk.get(m.slug).filter(d => d.product);
+    const perSoort = new Map(); // "droogvoer" en "droogvoer/puppy" → productslugs
+    for (const d of lijst) for (const k of [d.textuur, `${d.textuur}/${d.fase}`]) {
+      if (!SOORT_FASE.test(k)) continue;
+      if (!perSoort.has(k)) perSoort.set(k, new Set());
+      perSoort.get(k).add(d.product);
+    }
+    for (const [k, producten] of [...perSoort].sort()) if (producten.size >= MIN_PRODUCTEN) urls.push({ pad: `/${m.slug}/${k}/`, lastmod: dag });
+    for (const p of [...new Set(lijst.map(d => d.product))].sort()) urls.push({ pad: `/${m.slug}/product/${p}/`, lastmod: dag });
+  }
+  // Google leest hooguit 50.000 adressen per sitemap; daarboven is een sitemap-index nodig
+  if (urls.length > 50000) console.warn(`Sitemap: ${urls.length} adressen, meer dan 50.000. Splits de sitemap.`);
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
+    urls.map(u => `<url><loc>${esc(SITE + encodeURI(u.pad))}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ""}</url>`).join("\n") +
+    "\n</urlset>\n";
+  fs.writeFileSync(path.join(ROOT, "sitemap.xml"), xml);
+  console.log(`Sitemap: ${urls.length} adressen`);
+}
+
 async function main() {
   const t0 = Date.now();
   const { deals, debugInfo, stats } = await haalAlleDeals({ timeoutMs: 180000 });
@@ -191,6 +224,8 @@ async function main() {
 
   const onbekend = Object.entries(stats.onbekend).sort((a, b) => b[1] - a[1]).slice(0, 100);
   fs.writeFileSync(path.join(DATA, "build-rapport.json"), JSON.stringify({ bijgewerkt, feeds: debugInfo, onbekendeMerken: onbekend, amazon: amazonRapport }, null, 1));
+
+  schrijfSitemap(merken, perMerk, bijgewerkt.slice(0, 10));
 
   // ── Voorpagina en merkmenu vullen ──
   const winkels = [...new Set(deals.map(d => d.winkelnaam))];

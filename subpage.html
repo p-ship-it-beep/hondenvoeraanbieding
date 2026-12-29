@@ -6,7 +6,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Hondenvoer aanbiedingen | HondenvoerDeal.nl</title>
   <meta name="description" content="Vergelijk de beste hondenvoer aanbiedingen per merk en soort. Altijd de scherpste prijs op droogvoer, natvoer en snacks." />
-  <link rel="canonical" href="https://hondenvoerdeal.nl/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="HondenvoerDeal.nl" />
   <meta property="og:image" content="https://hondenvoerdeal.nl/og-image.png" />
@@ -395,6 +394,18 @@
   // Aantal verschillende winkels met een prijs (Amazon zonder prijs telt niet mee)
   const aantalWinkels = p => new Set(p.winkels.map(w => w.winkel)).size;
 
+  // De HTML heeft geen vaste canonical: dit script zet hem, zodat Google nooit eerst de voorpagina leest
+  function zetCanonical(pad) {
+    let l = document.querySelector('link[rel="canonical"]');
+    if (!l) { l = document.createElement('link'); l.rel = 'canonical'; document.head.appendChild(l); }
+    l.href = 'https://hondenvoerdeal.nl' + pad;
+  }
+  // Pagina's zonder inhoud (onbekend merk, product of soort) niet in Google
+  function geenIndex() {
+    if (document.querySelector('meta[name="robots"]')) return;
+    const m = document.createElement('meta'); m.name = 'robots'; m.content = 'noindex'; document.head.appendChild(m);
+  }
+
   // ── URL PARSING ──
   const path  = window.location.pathname.replace(/^\/|\/$/g,'');
   const parts = path.split('/').filter(Boolean);
@@ -417,8 +428,8 @@
     if (faseNaam)  titleParts.push(faseNaam.replace(/^\S+\s/,''));
     document.title = `${titleParts.filter(Boolean).join(' ')} producten vergelijken | HondenvoerDeal.nl`;
 
-    const canon = document.querySelector('link[rel="canonical"]');
-    if (canon) canon.href = 'https://hondenvoerdeal.nl' + window.location.pathname;
+    zetCanonical(parts.length ? '/' + parts.join('/') + '/' : '/');
+    if ((soortSlug && !SOORTEN[soortSlug]) || (faseSlug && !FASEN[faseSlug]) || level > 3) geenIndex();
 
     const bc = document.getElementById('breadcrumb-inner');
     let html = '<a href="/">Alle merken</a>';
@@ -476,7 +487,8 @@
     try {
       if (!merkSlug) { window.location.href = '/'; return; }
       const res  = await fetch(`/data/merk/${merkSlug}.json`);
-      if (res.status === 404) { alleProducten = []; renderProducten(); return; }
+      // Onbekend merk: Netlify geeft dan geen 404 maar deze pagina zelf (regels in netlify.toml), dus geen JSON
+      if (!res.ok || !(res.headers.get('content-type') || '').includes('json')) { geenIndex(); alleProducten = []; renderProducten(); return; }
       const data = await res.json();
       let deals  = data.deals || [];
       if (soortSlug) deals = deals.filter(d => d.textuur === soortSlug);
