@@ -199,7 +199,7 @@
       <div class="nav-select-wrap">
         <label class="nav-select-label">Merk</label>
         <select class="nav-select" id="sel-merk">
-          <option value="">— Kies een merk —</option>
+          <option value="">Kies een merk…</option>
 <!--OPTIES:START-->
 <!--OPTIES:END-->
         </select>
@@ -208,7 +208,7 @@
       <div class="nav-select-wrap" id="wrap-soort" style="display:none">
         <label class="nav-select-label">Soort</label>
         <select class="nav-select" id="sel-soort">
-          <option value="">— Kies een soort —</option>
+          <option value="">Kies een soort…</option>
           <option value="droogvoer">🥣 Droogvoer</option>
           <option value="natvoer">🥫 Natvoer</option>
           <option value="snacks">🦴 Snacks</option>
@@ -218,7 +218,7 @@
       <div class="nav-select-wrap" id="wrap-fase" style="display:none">
         <label class="nav-select-label">Levensfase</label>
         <select class="nav-select" id="sel-fase">
-          <option value="">— Kies een levensfase —</option>
+          <option value="">Kies een levensfase…</option>
           <option value="puppy">🐶 Puppy</option>
           <option value="adult">🐕 Adult</option>
           <option value="senior">🦴 Senior</option>
@@ -257,7 +257,7 @@
 </div>
 
 <div class="sort-bar">
-  <p class="deals-count"><strong id="aantal">–</strong> producten</p>
+  <p class="deals-count"><strong id="aantal">…</strong> producten</p>
   <select class="sort-select" id="sortering">
     <option value="winkels" selected>Meeste winkels</option>
     <option value="prijs-hoog">Prijs: hoog → laag</option>
@@ -287,14 +287,14 @@
 </div>
 
 <footer>
-  <p><strong style="color:#fff">HondenvoerDeal.nl</strong> — Dagelijks de beste hondenvoer aanbiedingen</p>
+  <p><strong style="color:#fff">HondenvoerDeal.nl</strong> · Dagelijks de beste hondenvoer aanbiedingen</p>
   <p>Wij vergelijken Zooplus · Brekz · Medpets · Petsplace · Bol.com · Bitiba en meer</p>
   <nav style="margin-top:14px;display:flex;justify-content:center;gap:20px;flex-wrap:wrap">
     <a href="/" style="color:rgba(255,255,255,.75);text-decoration:none;font-size:13px">🏠 Home</a>
     <a href="/blog.html" style="color:rgba(255,255,255,.75);text-decoration:none;font-size:13px">📝 Blog</a>
     <a href="/over-ons.html" style="color:rgba(255,255,255,.75);text-decoration:none;font-size:13px">ℹ️ Over ons</a>
   </nav>
-  <p style="margin-top:10px;font-size:11px">Deze site bevat affiliate links. Bij aankoop ontvangen wij een kleine commissie — zonder extra kosten voor jou.</p>
+  <p style="margin-top:10px;font-size:11px">Deze site bevat affiliate links. Bij aankoop ontvangen wij een kleine commissie, zonder extra kosten voor jou.</p>
 <!--AMAZON:START-->
 <!--AMAZON:END-->
 </footer>
@@ -610,7 +610,7 @@
     if (zichtbaar.length > MAX) {
       const hint = document.createElement('p');
       hint.style.cssText = 'grid-column:1/-1;text-align:center;color:var(--grijs);font-size:13px;padding:12px 0';
-      hint.textContent = `Top ${MAX} van ${zichtbaar.length} producten getoond — filter op soort of levensfase voor een gerichtere selectie.`;
+      hint.textContent = `Top ${MAX} van ${zichtbaar.length} producten getoond. Filter op soort of levensfase voor een gerichtere selectie.`;
       grid.appendChild(hint);
     }
   }
