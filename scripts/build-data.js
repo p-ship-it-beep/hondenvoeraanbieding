@@ -19,6 +19,9 @@ const ROOT = path.join(__dirname, "..");
 const DATA = path.join(ROOT, "data");
 
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+// Tekens die in de bloghtml al als entiteit staan (zoals &#x27; voor een apostrof) eerst terugzetten, anders worden ze dubbel omgezet
+const ontEsc = s => String(s ?? "").replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(+d))
+  .replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
 const euro = n => "€" + Number(n).toFixed(2).replace(".", ",");
 
 function logoPad(slug) {
@@ -100,8 +103,8 @@ const UITGELICHT = [
 
 function blogTegel({ bestand, label }) {
   const html = fs.readFileSync(path.join(ROOT, "blog", bestand), "utf8");
-  const metaInhoud = naam => (html.match(new RegExp(`<meta[^>]*(?:name|property)="${naam}"[^>]*content="([^"]*)"`, "i")) || [])[1] || "";
-  const titel = ((html.match(/<title>([^<]*)<\/title>/i) || [])[1] || "").replace(/\s*\|\s*HondenvoerDeal\.nl\s*$/i, "").trim();
+  const metaInhoud = naam => ontEsc((html.match(new RegExp(`<meta[^>]*(?:name|property)="${naam}"[^>]*content="([^"]*)"`, "i")) || [])[1] || "");
+  const titel = ontEsc((html.match(/<title>([^<]*)<\/title>/i) || [])[1] || "").replace(/\s*\|\s*HondenvoerDeal\.nl\s*$/i, "").trim();
   const intro = metaInhoud("description");
   // Unsplash-foto kleiner opvragen voor de tegel
   const foto = metaInhoud("og:image").replace(/([?&])w=\d+/, "$1w=640").replace(/([?&])h=\d+/, "$1h=360");
