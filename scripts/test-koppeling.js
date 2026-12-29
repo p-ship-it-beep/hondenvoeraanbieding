@@ -201,6 +201,7 @@ meld(isHondenvoer("Rocco Junior 6 x 400 g Hondenvoer", ""), "feed: gewoon voer b
   meld(detectMerk("Eukanuba Breed Specific Boxer Hondenvoer - 12 kg").slug === "eukanuba", "merk: 'Specific' midden in de naam is geen merk");
   meld(detectMerk("BF®Petfood Meat Bars - Lam").slug === "bf-petfood", "merk: ®-teken in de merknaam");
   meld(detectMerk("Riverwood hondensnack Butchers Beef Lips 150 gram").slug === "riverwood", "merk: Riverwood Butchers is Riverwood, niet Butcher's");
+  meld(detectMerk("Riverwood Butcher's Best - Hert & Everzwijn - 200 gr").slug === "riverwood", "merk: Riverwood Butcher's Best (even lange merknamen)");
 }
 
 // ── Feedlinks: TradeTracker-links via de (weggehaalde) pagina /dieren/ van Brekz ──
