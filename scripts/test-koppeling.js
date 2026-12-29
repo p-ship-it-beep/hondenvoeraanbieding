@@ -175,6 +175,34 @@ for (const naam of [
 ]) meld(!isHondenvoer(naam, ""), `feed: niet als hondenvoer: ${naam}`);
 meld(isHondenvoer("Rocco Junior 6 x 400 g Hondenvoer", ""), "feed: gewoon voer blijft staan");
 
+// ── Feed zonder categorie (Medpets, Awin): dier uit de winkellink en de omschrijving ──
+{
+  const { parseCSV } = require("../lib/feeds");
+  const kop = "aw_deep_link,product_name,merchant_image_url,description,merchant_category,search_price,delivery_cost,merchant_deep_link,product_price_old,ean";
+  const rij = (naam, omschrijving, slug, prijs, oud = prijs) =>
+    `https://www.awin1.com/pclick.php?p=1,"${naam}",https://img/x.jpg,"${omschrijving}",,${prijs},4.95,https://www.medpets.nl/${slug}?sku=MP1,${oud},123`;
+  const csv = [kop,
+    rij("Royal Canin Indoor 27 - 2 kg", "Voor katten die binnen leven.", "royal-canin-indoor-27-kattenvoer", "31.95"),
+    rij("Royal Canin FHN Sensory Taste In Gravy - 12 x 85 g", "Natvoer met een rijke smaak.", "royal-canin-fhn-sensory-taste-sauce", "16.95"),
+    rij("Acana Pacifica Dog Regionals - 6 kg", "Droogvoer met vis uit de Stille Oceaan.", "acana-pacifica-dog-regionals", "64.95"),
+    rij("Trixie Slow Feeding voerbak - RVS - 0,6 l", "Voerbak voor honden die te snel eten.", "trixie-slow-feeding-voerbak-hond", "14.95"),
+    rij("Specific Adult All Breeds CXW - 6 x 300 g", "Natvoer voor volwassen honden.", "specific-adult-cxw", "21.95"),
+    rij("Royal Canin Satiety Hond - 6 kg", "Dieetvoeding voor honden met overgewicht.", "royal-canin-satiety-hond", "49.15", "54.95"),
+  ].join("\n");
+  const deals = parseCSV(csv, { winkel: "medpets", naam: "Medpets", dierUitTekst: true, minKorting: 0 }, null, { onbekend: {} });
+  const naam = n => deals.find(d => d.naam.startsWith(n));
+  meld(!naam("Royal Canin Indoor 27"), "feed zonder categorie: kattenvoer volgens de winkellink valt af");
+  meld(!naam("Royal Canin FHN"), "feed zonder categorie: 'Royal Canin' alleen is geen bewijs voor hondenvoer");
+  meld(naam("Acana Pacifica")?.merk === "acana", "feed zonder categorie: hondenvoer zonder voedingswoord in de naam");
+  meld(!naam("Trixie Slow"), "feed zonder categorie: voerbak is geen voer");
+  meld(naam("Specific Adult")?.merk === "specific", "feed zonder categorie: Specific als merk vooraan de naam");
+  meld(naam("Royal Canin Satiety")?.korting === 11, "feed: oude prijs uit product_price_old (Awin)");
+  const { detectMerk } = require("../lib/feeds");
+  meld(detectMerk("Eukanuba Breed Specific Boxer Hondenvoer - 12 kg").slug === "eukanuba", "merk: 'Specific' midden in de naam is geen merk");
+  meld(detectMerk("BF®Petfood Meat Bars - Lam").slug === "bf-petfood", "merk: ®-teken in de merknaam");
+  meld(detectMerk("Riverwood hondensnack Butchers Beef Lips 150 gram").slug === "riverwood", "merk: Riverwood Butchers is Riverwood, niet Butcher's");
+}
+
 // ── Feedlinks: TradeTracker-links via de (weggehaalde) pagina /dieren/ van Brekz ──
 const { tradeTrackerLink } = require("../lib/feeds");
 meld(tradeTrackerLink("https://www.brekz.nl/dieren/?tt=9620_1161548_511916_&r=https%3A%2F%2Fwww.brekz.nl%2Fbonzo-hondenvoer%2Fbonzo-maxi-hondenvoer.html")
