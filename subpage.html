@@ -260,6 +260,7 @@
 <div class="sort-bar">
   <p class="deals-count"><strong id="aantal">–</strong> producten</p>
   <select class="sort-select" id="sortering">
+    <option value="winkels" selected>Meeste winkels</option>
     <option value="prijs-hoog">Prijs: hoog → laag</option>
     <option value="prijs-laag">Prijs: laag → hoog</option>
     <option value="kiloprijs">Kiloprijs: laag → hoog</option>
@@ -391,6 +392,8 @@
     }
     return [...groepen.values()];
   }
+  // Aantal verschillende winkels met een prijs (Amazon zonder prijs telt niet mee)
+  const aantalWinkels = p => new Set(p.winkels.map(w => w.winkel)).size;
 
   // ── URL PARSING ──
   const path  = window.location.pathname.replace(/^\/|\/$/g,'');
@@ -528,6 +531,8 @@
       // Producten zonder prijs (alleen bij Amazon) altijd achteraan
       if (a.alleenAmazon !== b.alleenAmazon) return a.alleenAmazon ? 1 : -1;
       if (a.alleenAmazon) return a.naam.localeCompare(b.naam, 'nl');
+      // Meeste winkels: producten met de meeste prijzen om te vergelijken bovenaan, daarbinnen prijs hoog → laag
+      if (sortering==='winkels') return aantalWinkels(b) - aantalWinkels(a) || b.bestePrijs - a.bestePrijs;
       if (sortering==='prijs-laag') return a.bestePrijs - b.bestePrijs;
       if (sortering==='kiloprijs')  return kpWaarde(a.bestePrijs,a.naam) - kpWaarde(b.bestePrijs,b.naam);
       return b.bestePrijs - a.bestePrijs;
