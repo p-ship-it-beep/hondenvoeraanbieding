@@ -2,3 +2,5 @@
 node_modules/
 data/
 sitemap.xml
+scripts/blog/kaarten.json
+__pycache__/

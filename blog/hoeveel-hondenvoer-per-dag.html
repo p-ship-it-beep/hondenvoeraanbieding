@@ -1,16 +1,18 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="nl">
 <head>
   <meta charset="UTF-8" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Hoeveel hondenvoer per dag? De juiste portie voor jouw hond | HondenvoerDeal.nl</title>
-  <meta name="description" content="Hoeveel hondenvoer geef je per dag? We leggen uit hoe je de juiste portiegrootte berekent op basis van gewicht, leeftijd en activiteitsniveau."/>
+  <title>Hoeveel hondenvoer per dag? Zo bereken je de juiste portie | HondenvoerDeal.nl</title>
+  <meta name="description" content="Bereken zelf hoeveel voer je hond per dag nodig heeft, met de energienormen van FEDIAF. Met een tabel per gewicht en de maat-o-meter van het LICG."/>
   <link rel="canonical" href="https://hondenvoerdeal.nl/blog/hoeveel-hondenvoer-per-dag.html"/>
   <meta property="og:type" content="article"/>
-  <meta property="og:title" content="Hoeveel hondenvoer per dag? De juiste portie voor jouw hond"/>
-  <meta property="og:image" content="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=1200&h=630&fit=crop&q=80"/>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Hoeveel hondenvoer per dag? De juiste portie voor jouw hond","datePublished":"2025-06-01","publisher":{"@type":"Organization","name":"HondenvoerDeal.nl","url":"https://hondenvoerdeal.nl"}}</script>
+  <meta property="og:title" content="Hoeveel hondenvoer per dag? Zo bereken je de juiste portie"/>
+  <meta property="og:description" content="Bereken zelf hoeveel voer je hond per dag nodig heeft, met de energienormen van FEDIAF. Met een tabel per gewicht en de maat-o-meter van het LICG."/>
+  <meta property="og:url" content="https://hondenvoerdeal.nl/blog/hoeveel-hondenvoer-per-dag.html"/>
+  <meta property="og:image" content="https://images.unsplash.com/photo-1561037404-61cd46aa615b?w=1200&h=630&fit=crop&q=80"/>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Hoeveel hondenvoer per dag? Zo bereken je de juiste portie", "description": "Bereken zelf hoeveel voer je hond per dag nodig heeft, met de energienormen van FEDIAF. Met een tabel per gewicht en de maat-o-meter van het LICG.", "image": "https://images.unsplash.com/photo-1561037404-61cd46aa615b?w=1200&h=630&fit=crop&auto=format&q=80", "datePublished": "2026-06-16", "dateModified": "2026-12-29", "author": {"@type": "Organization", "name": "HondenvoerDeal.nl", "url": "https://hondenvoerdeal.nl"}, "publisher": {"@type": "Organization", "name": "HondenvoerDeal.nl", "url": "https://hondenvoerdeal.nl"}, "mainEntityOfPage": "https://hondenvoerdeal.nl/blog/hoeveel-hondenvoer-per-dag.html", "inLanguage": "nl-NL"}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
   <style>
@@ -30,22 +32,31 @@
     .artikel-hero{border-radius:20px;overflow:hidden;margin-bottom:36px;height:340px}
     .artikel-hero img{width:100%;height:100%;object-fit:cover}
     .artikel-tag{display:inline-block;background:var(--groen-pale);color:var(--groen-mid);font-size:11px;font-weight:700;padding:4px 12px;border-radius:12px;letter-spacing:.5px;text-transform:uppercase;margin-bottom:14px}
-    .artikel-wrap h1{font-size:clamp(24px,4vw,36px);font-weight:900;color:var(--tekst);line-height:1.2;margin-bottom:16px;letter-spacing:-0.5px}
+    .artikel-wrap h1{font-size:clamp(24px,4vw,36px);font-weight:900;color:var(--tekst);line-height:1.2;margin-bottom:12px;letter-spacing:-0.5px}
+    .artikel-datum{font-size:13px;color:var(--grijs);margin-bottom:22px}
     .artikel-intro{font-size:18px;color:var(--grijs);line-height:1.7;margin-bottom:32px;padding-bottom:24px;border-bottom:2px solid var(--rand)}
     .artikel-wrap h2{font-size:22px;font-weight:800;color:var(--tekst);margin:32px 0 12px}
     .artikel-wrap p{font-size:16px;line-height:1.8;color:#3a4a38;margin-bottom:16px}
-    .artikel-wrap ul{padding-left:20px;margin-bottom:16px}
+    .artikel-wrap ul,.artikel-wrap ol{padding-left:20px;margin-bottom:16px}
     .artikel-wrap li{font-size:16px;line-height:1.8;color:#3a4a38;margin-bottom:6px}
-    .portie-tabel{width:100%;border-collapse:collapse;margin:20px 0;background:var(--wit);border-radius:14px;overflow:hidden;box-shadow:0 2px 12px rgba(45,90,39,.08)}
-    .portie-tabel th{background:var(--groen);color:#fff;padding:11px 16px;text-align:left;font-size:14px;font-weight:700}
-    .portie-tabel td{padding:11px 16px;border-bottom:1px solid var(--rand);font-size:14px;color:#3a4a38}
-    .portie-tabel tr:last-child td{border-bottom:none}
+    .artikel-wrap a{color:var(--groen-mid)}
+    .tabel-wrap{overflow-x:auto;margin:20px 0 24px}
+    .artikel-wrap table{width:100%;border-collapse:collapse;font-size:15px;background:var(--wit);border-radius:12px;overflow:hidden;box-shadow:0 2px 12px rgba(45,90,39,.08)}
+    .artikel-wrap th,.artikel-wrap td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--rand);vertical-align:top;line-height:1.5}
+    .artikel-wrap th{background:var(--groen-pale);color:var(--groen);font-weight:700}
+    .artikel-wrap tr:last-child td{border-bottom:none}
+    .klein{font-size:13px !important;color:var(--grijs) !important}
     .tip-box{background:var(--groen-pale);border-left:4px solid var(--groen-mid);border-radius:0 12px 12px 0;padding:16px 20px;margin:24px 0}
     .tip-box strong{color:var(--groen);display:block;margin-bottom:4px}
     .tip-box p{margin-bottom:0;font-size:15px}
     .cta-box{background:var(--groen);border-radius:16px;padding:28px;text-align:center;margin:32px 0}
     .cta-box p{color:rgba(255,255,255,.9);margin-bottom:16px}
-    .cta-btn{display:inline-block;background:#fff;color:var(--groen);font-weight:800;padding:12px 28px;border-radius:12px;text-decoration:none;font-size:15px}
+    .cta-btn{display:inline-block;background:#fff;color:var(--groen) !important;font-weight:800;padding:12px 28px;border-radius:12px;text-decoration:none;font-size:15px}
+    .bronnen{margin-top:40px;padding-top:20px;border-top:2px solid var(--rand)}
+    .bronnen h2{font-size:18px;margin-top:0}
+    .bronnen li{font-size:14px;line-height:1.6;margin-bottom:6px}
+    .cijfers th,.cijfers td{white-space:nowrap}
+    @media(max-width:480px){.logo-paw{font-size:20px}.logo-hondenvoer,.logo-deal{font-size:16px}.logo-nl{display:none}header nav{white-space:nowrap}header nav a{padding:6px 8px;margin-left:0;font-size:13px}.artikel-wrap th,.artikel-wrap td{padding:8px;font-size:14px}}
     footer{background:var(--groen);color:rgba(255,255,255,.7);text-align:center;padding:28px 20px;font-size:13px;line-height:1.8}
     footer nav{display:flex;justify-content:center;gap:20px;margin-top:10px;flex-wrap:wrap}
     footer nav a{color:rgba(255,255,255,.75);text-decoration:none}
@@ -60,67 +71,78 @@
   </div>
 </header>
 
-<div class="artikel-wrap">
+<article class="artikel-wrap">
   <span class="artikel-tag">Voeding</span>
-  <h1>Hoeveel hondenvoer per dag? De juiste portie voor jouw hond</h1>
+  <h1>Hoeveel hondenvoer per dag? Zo bereken je de juiste portie</h1>
+  <p class="artikel-datum">Bijgewerkt op 29 december 2026. Alle feiten nagekeken bij de bronnen onderaan.</p>
 
   <div class="artikel-hero">
-    <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=800&h=340&fit=crop&auto=format&q=80" alt="Hondenvoer in bak" loading="eager"/>
+    <img src="https://images.unsplash.com/photo-1561037404-61cd46aa615b?w=800&h=340&fit=crop&auto=format&q=80" alt="Jack Russell kijkt in de camera" width="800" height="340" loading="eager"/>
   </div>
 
-  <p class="artikel-intro">Te veel of te weinig voer — beide zijn schadelijk voor je hond. Overgewicht is inmiddels bij meer dan 40% van de Nederlandse honden een probleem. Maar hoeveel is nou precies de juiste hoeveelheid? We leggen het stap voor stap uit.</p>
+  <p class="artikel-intro">Volgens het LICG heeft ongeveer 46% van de honden overgewicht. De juiste portie begint met weten hoeveel energie je hond nodig heeft. Dat reken je in drie stappen uit.</p>
 
-  <h2>De basisregel: volg de verpakking, maar pas aan</h2>
-  <p>Elke zak of blik hondenvoer bevat voedingsrichtlijnen op basis van het lichaamsgewicht van je hond. Dit is een <strong>startpunt</strong>, geen absolute regel. Factoren als activiteitsniveau, leeftijd, sterilisatie en metabolisme beïnvloeden de ideale portie.</p>
+  <h2>Stap 1: hoeveel energie heeft je hond nodig?</h2>
+  <p>FEDIAF, de Europese koepel van diervoederfabrikanten, rekent met het gewicht van je hond tot de macht 0,75. Dat heet het metabool gewicht. Een grote hond heeft daardoor per kilo minder energie nodig dan een kleine hond. Per kilo metabool gewicht geeft FEDIAF deze richtwaarden voor volwassen honden:</p>
+  <div class="tabel-wrap"><table>
+    <tr><th>Activiteit</th><th>kcal per kg<sup>0,75</sup> per dag</th></tr>
+    <tr><td>Weinig actief, minder dan 1 uur per dag</td><td>95</td></tr>
+    <tr><td>Matig actief, 1 tot 3 uur per dag rustig bewegen</td><td>110</td></tr>
+    <tr><td>Matig actief, 1 tot 3 uur per dag intensief bewegen</td><td>125</td></tr>
+    <tr><td>Zeer actief, 3 tot 6 uur per dag werken</td><td>150 tot 175</td></tr>
+  </table></div>
+  <p>Ook de leeftijd telt. FEDIAF noemt als gemiddelde 130 kcal voor honden van 1 tot 2 jaar, 110 kcal voor honden van 3 tot 7 jaar en 95 kcal voor honden ouder dan 7 jaar. Dat zijn startwaarden. Ras, karakter, vacht, omgeving en gezondheid maken ook verschil.</p>
 
-  <h2>Indicatieve dagportion droogvoer per lichaamsgewicht</h2>
-  <table class="portie-tabel">
-    <thead><tr><th>Gewicht hond</th><th>Weinig actief</th><th>Normaal actief</th><th>Erg actief</th></tr></thead>
-    <tbody>
-      <tr><td>5 kg</td><td>60–70 g</td><td>70–85 g</td><td>85–105 g</td></tr>
-      <tr><td>10 kg</td><td>100–120 g</td><td>120–145 g</td><td>145–175 g</td></tr>
-      <tr><td>15 kg</td><td>140–165 g</td><td>165–200 g</td><td>200–240 g</td></tr>
-      <tr><td>25 kg</td><td>210–245 g</td><td>245–295 g</td><td>295–355 g</td></tr>
-      <tr><td>35 kg</td><td>270–315 g</td><td>315–380 g</td><td>380–460 g</td></tr>
-      <tr><td>50 kg</td><td>355–415 g</td><td>415–500 g</td><td>500–600 g</td></tr>
-    </tbody>
-  </table>
-  <p style="font-size:13px;color:var(--grijs)">* Dit zijn globale richtlijnen voor droogvoer met ~370 kcal/100g. Raadpleeg altijd de verpakking van uw specifieke voer.</p>
+  <h2>Stap 2: reken het uit</h2>
+  <p><strong>energie per dag = richtwaarde × (gewicht in kg)<sup>0,75</sup></strong></p>
+  <p>Een voorbeeld: een hond van 20 kilo die 1 tot 3 uur per dag rustig beweegt. 20 tot de macht 0,75 is 9,46. Dat keer 110 is ongeveer 1.040 kcal per dag. Op je rekenmachine of telefoon reken je de macht uit met de knop x<sup>y</sup>.</p>
 
-  <h2>Correctiefactoren</h2>
-  <ul>
-    <li><strong>Gesteriliseerd/gecastreerd:</strong> Verlaag de portie met 10–20% — de stofwisseling vertraagt na sterilisatie</li>
-    <li><strong>Senior:</strong> Verlaag met 10–15% (minder actief, trager metabolisme)</li>
-    <li><strong>Puppy:</strong> Verhoog met 30–50% op volwassen body weight berekening</li>
-    <li><strong>Drachtig/zogend:</strong> Verhoog significant — raadpleeg dierenarts</li>
-  </ul>
+  <h2>Stap 3: zet energie om naar grammen</h2>
+  <p>Op de verpakking staat hoeveel kcal er in 100 gram voer zit. Deel de energie per dag door dat getal en vermenigvuldig met 100. Bij een droogvoer met 370 kcal per 100 gram is dat 1.040 ÷ 370 × 100 = 281 gram per dag.</p>
+  <p>Zo ziet dat eruit voor een droogvoer met 370 kcal per 100 gram:</p>
+  <div class="tabel-wrap"><table class="cijfers">
+    <tr><th>Gewicht</th><th>Weinig actief (95)</th><th>Matig actief (110)</th><th>Intensief (125)</th></tr>
+    <tr><td>5 kg</td><td>86 g</td><td>99 g</td><td>113 g</td></tr>
+    <tr><td>10 kg</td><td>144 g</td><td>167 g</td><td>190 g</td></tr>
+    <tr><td>20 kg</td><td>243 g</td><td>281 g</td><td>320 g</td></tr>
+    <tr><td>30 kg</td><td>329 g</td><td>381 g</td><td>433 g</td></tr>
+    <tr><td>40 kg</td><td>408 g</td><td>473 g</td><td>537 g</td></tr>
+  </table></div>
+  <p class="klein">Berekend met de formule hierboven. Bevat jouw voer meer of minder kcal per 100 gram, reken dan zelf de grammen uit.</p>
+
+  <h2>Snacks tellen mee</h2>
+  <p>Het LICG wijst erop dat snacks extra calorieën zijn. Geef je snacks of kauwartikelen, haal dan iets van de gewone portie af.</p>
+
+  <h2>Puppy's: nooit onbeperkt voeren</h2>
+  <p>Voor puppy's gelden andere regels. FEDIAF schrijft dat je een puppy nooit onbeperkt voer moet geven. Te veel voer laat een pup te snel groeien. Dat kan afwijkingen aan het skelet geven, vooral bij grote en reuzenrassen. Volg de voedingswijzer van het puppyvoer en weeg je pup regelmatig. Meer lees je in <a href="/blog/hondenvoer-puppy.html">hondenvoer voor puppy's</a>.</p>
+
+  <h2>Controleer met de maat-o-meter</h2>
+  <p>De berekening is een begin. Je hond zelf laat zien of het klopt. Volgens de maat-o-meter van het LICG heeft een hond een ideaal gewicht als je de ribben, de ruggengraat en de heupbotten makkelijk voelt, je van bovenaf een taille ziet en de buik licht is opgetrokken. Bij 10 tot 15% boven het ideale gewicht spreekt het LICG van overgewicht, daarboven van obesitas. Het LICG raadt aan om het gewicht en de lichaamsconditie regelmatig te controleren, bijvoorbeeld elke maand.</p>
 
   <div class="tip-box">
-    <strong>💡 De ribbentest</strong>
-    <p>U kunt de ribben voelen maar niet zien? Uw hond heeft een taille als u van boven kijkt? Dan heeft hij een ideaal gewicht. Kunt u de ribben niet voelen: te zwaar. Ribben duidelijk zichtbaar: te licht.</p>
+    <strong>💡 Weeg het voer af</strong>
+    <p>Een maatbeker is minder precies dan een keukenweegschaal. Weeg de dagportie een paar keer af. Dan zie je hoeveel een schepje echt is.</p>
   </div>
-
-  <h2>Hoe vaak per dag voeren?</h2>
-  <ul>
-    <li><strong>Pups (2–4 mnd):</strong> 4 kleine maaltijden per dag</li>
-    <li><strong>Pups (4–6 mnd):</strong> 3 maaltijden per dag</li>
-    <li><strong>Vanaf 6 mnd / volwassen:</strong> 2 maaltijden per dag (ochtend en avond)</li>
-    <li><strong>Grote rassen:</strong> Altijd minimaal 2 maaltijden — maagkanteling-preventie</li>
-  </ul>
-
-  <h2>Let ook op de caloriedichtheid per merk</h2>
-  <p>Premium voer (Acana, Farmina, Orijen) heeft een hogere caloriedichtheid dan budget-voer. Je hond heeft dus <em>minder</em> van een premium merk nodig. Bereken altijd op basis van kcal/100g, niet alleen op grammen.</p>
 
   <div class="cta-box">
-    <p>Vind de beste deals op premium hondenvoer — per kilo altijd inzichtelijk</p>
-    <a class="cta-btn" href="/">Bekijk aanbiedingen met kiloprijs →</a>
+    <p>Weet je hoeveel je hond eet? Vergelijk dan de prijs per kilo</p>
+    <a class="cta-btn" href="/">Bekijk alle merken →</a>
   </div>
-</div>
+
+  <section class="bronnen">
+    <h2>Bronnen</h2>
+    <ul>
+    <li><a href="https://europeanpetfood.org/wp-content/uploads/2024/09/FEDIAF-Nutritional-Guidelines_2024.pdf" rel="noopener" target="_blank">FEDIAF Nutritional Guidelines for Complete and Complementary Pet Food for Cats and Dogs (juli 2024)</a></li>
+    <li><a href="https://www.licg.nl/media/5836/hond-maat-o-meter1_03.pdf" rel="noopener" target="_blank">LICG, Maat-o-meter hond</a></li>
+    <li><a href="https://professionals.licg.nl/lgp-dlbijsluiter?key=1652" rel="noopener" target="_blank">LICG, bijsluiter Overgewicht bij hond en kat</a></li>
+    </ul>
+  </section>
+</article>
 
 <footer>
   <p><strong style="color:#fff">HondenvoerDeal.nl</strong> — Dagelijks de beste hondenvoer aanbiedingen</p>
   <nav><a href="/">🏠 Home</a><a href="/blog.html">📝 Blog</a><a href="/over-ons.html">ℹ️ Over ons</a></nav>
-  <p style="margin-top:10px;font-size:11px">Affiliate links — bij aankoop ontvangen wij een commissie, zonder extra kosten voor jou.</p>
+  <p style="margin-top:10px;font-size:11px">Affiliate links: bij aankoop ontvangen wij een commissie, zonder extra kosten voor jou.</p>
 </footer>
 <!-- Begin TradeTracker SuperTag Code -->
 <script type="text/javascript">
