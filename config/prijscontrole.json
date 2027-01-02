@@ -22,6 +22,8 @@
   },
   "actualiteit": {
     "_maxLeeftijdUur": "Prijzen die langer geleden zijn opgehaald krijgen een markering en tellen niet mee voor 'Beste prijs'. De browser rekent dit opnieuw uit, zodat het ook klopt als er een tijd geen nieuwe build is geweest.",
-    "maxLeeftijdUur": 48
+    "maxLeeftijdUur": 48,
+    "_wegNaDagen": "Prijzen die zo lang niet zijn bijgewerkt (crawler of een mislukte feed) tonen we helemaal niet meer.",
+    "wegNaDagen": 7
   }
 }

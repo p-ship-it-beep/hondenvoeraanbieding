@@ -55,7 +55,9 @@ const WINKELS = {
   huisdierenbazaar: {
     basis: "https://huisdierenbazaar.nl",
     pauzeMs: 2000,          // robots.txt: Crawl-delay 1
-    maxPaginas: 400,
+    // Alle ongeveer 1.200 producten elke nacht, zodat elke prijs bij de build van 05:00 UTC jonger is dan
+    // 48 uur (oudere prijzen tellen niet mee voor "Beste prijs"). Een pagina kost ongeveer 3 seconden.
+    maxPaginas: 1250,
     async sitemaps() {
       const index = locs(await haal(`${this.basis}/sitemap.xml`));
       let urls = [], merkSlugs = [];

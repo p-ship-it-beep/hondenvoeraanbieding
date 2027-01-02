@@ -179,7 +179,8 @@
         <span class="logo-hondenvoer">Hondenvoer</span><span class="logo-dot">.</span><span class="logo-deal">Deal</span><span class="logo-nl">.nl</span>
       </span>
     </a>
-    <span class="header-badge">Dagelijks bijgewerkt</span>
+<!--UPDATE:START-->
+<!--UPDATE:END-->
   </div>
 </header>
 
@@ -287,7 +288,7 @@
 </div>
 
 <footer>
-  <p><strong style="color:#fff">HondenvoerDeal.nl</strong> · Dagelijks de beste hondenvoer aanbiedingen</p>
+  <p><strong style="color:#fff">HondenvoerDeal.nl</strong> · Prijzen van hondenvoer vergelijken</p>
   <p>Wij vergelijken Zooplus · Brekz · Medpets · Petsplace · Bol.com · Bitiba en meer</p>
   <nav style="margin-top:14px;display:flex;justify-content:center;gap:20px;flex-wrap:wrap">
     <a href="/" style="color:rgba(255,255,255,.75);text-decoration:none;font-size:13px">🏠 Home</a>
@@ -299,6 +300,7 @@
 <!--AMAZON:END-->
 </footer>
 
+<script src="/js/vergelijk.js"></script>
 <script>
   // ── CONSTANTEN ──
   const MERKEN = {
@@ -368,7 +370,7 @@
     if (!kg||kg<=0) return Infinity;
     return parseFloat(prijs)/kg;
   }
-  function groeperNaarProducten(deals) {
+  function groeperNaarProducten(deals, tijden) {
     const groepen = new Map();
     for (const d of deals) {
       // d.product koppelt hetzelfde product bij verschillende winkels (zie lib/producten.js)
@@ -385,9 +387,20 @@
       }
       const g = groepen.get(slug);
       if (d.amazon && !g.amazon) g.amazon = d.amazon;
-      const p = parseFloat(d.prijs);
-      if (p < g.bestePrijs) { g.bestePrijs = p; g.besteDeal = d; g.afbeelding = d.afbeelding || g.afbeelding; }
-      g.winkels.push({ winkel: d.winkel, winkelnaam: d.winkelnaam, prijs: p, url: d.url, korting: d.korting });
+      if (d.alleenAmazon) continue;
+      g.deals = g.deals || [];
+      g.deals.push(d);
+      g.winkels.push({ winkel: d.winkel, winkelnaam: d.winkelnaam, prijs: parseFloat(d.prijs), url: d.url, korting: d.korting });
+    }
+    // Beste prijs met dezelfde regels als de productpagina (js/vergelijk.js): prijzen ouder dan 48 uur of
+    // verdachte prijzen tellen niet mee. Telt niets mee, dan de laagste prijs met de datum erbij.
+    for (const g of groepen.values()) {
+      if (!g.deals) continue;
+      const { rijen, beste } = Vergelijk.rangschik(g.deals, tijden);
+      const r = beste || rijen[0];
+      g.bestePrijs = r.prijs; g.besteDeal = r.deal; g.actueel = !!beste; g.prijsTijd = r.tijd;
+      g.afbeelding = r.deal.afbeelding || g.afbeelding;
+      delete g.deals;
     }
     return [...groepen.values()];
   }
@@ -493,7 +506,7 @@
       let deals  = data.deals || [];
       if (soortSlug) deals = deals.filter(d => d.textuur === soortSlug);
       if (faseSlug)  deals = deals.filter(d => d.fase    === faseSlug);
-      alleProducten = groeperNaarProducten(deals);
+      alleProducten = groeperNaarProducten(deals, { winkelTijden: data.winkels, bijgewerkt: data.bijgewerkt });
       renderProducten();
     } catch {
       grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:60px 20px;color:var(--grijs)">
@@ -601,7 +614,7 @@
           </button>
         </div>
         <div class="card-footer">
-          <span class="geldig-tot">${n===1?`Alleen bij ${d.winkelnaam}`:n+' winkels vergeleken'}${p.amazon?' · ook bij Amazon':''}</span>
+          <span class="geldig-tot">${n===1?`Alleen bij ${d.winkelnaam}`:n+' winkels vergeleken'}${p.amazon?' · ook bij Amazon':''}${p.actueel?'':` · prijs van ${Vergelijk.datumTijd(p.prijsTijd)}`}</span>
           ${d.gratis_verzending?'<span class="gratis-verzending">✓ Gratis verzending</span>':''}
         </div>
       </div>`;

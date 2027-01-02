@@ -1,10 +1,12 @@
 name: Winkels crawlen
 
-# Winkels zonder affiliate feed: elke nacht om 03:00 UTC, vóór de Netlify-build van 05:00 UTC.
+# Winkels zonder affiliate feed: elke avond vanaf 19:17 UTC, ruim vóór de Netlify-build van 05:00 UTC.
+# GitHub start geplande runs vaak uren later (de run van 03:00 UTC begon rond 10:00 UTC, dus na de build,
+# waardoor de prijzen een dag ouder waren). Een ongewone minuut en een vroege start vangen dat op.
 # Handmatig starten kan via Actions → Winkels crawlen → Run workflow.
 on:
   schedule:
-    - cron: "0 3 * * *"
+    - cron: "17 19 * * *"
   workflow_dispatch:
     inputs:
       winkel:
@@ -49,7 +51,7 @@ jobs:
         run: node scripts/crawl-winkel.js ${{ matrix.winkel }}
         env:
           MAX_PAGINAS: ${{ github.event.inputs.max_paginas }}
-          MAX_MINUTEN: "55"
+          MAX_MINUTEN: "60"
 
       - name: Wijzigingen opslaan
         if: steps.kies.outputs.doen == 'ja'

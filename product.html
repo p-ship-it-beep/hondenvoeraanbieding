@@ -85,6 +85,9 @@
     .verg-korting-pill{background:var(--korting);color:#fff;font-size:11px;font-weight:700;padding:2px 8px;border-radius:8px;display:inline-block;margin-top:2px}
     .verg-btn{background:var(--groen);color:#fff;border:none;border-radius:8px;padding:10px 18px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;cursor:pointer;text-decoration:none;white-space:nowrap;flex-shrink:0;display:flex;align-items:center;justify-content:center;transition:background .15s}
     .verg-btn:hover{background:var(--groen-mid)}
+    .verg-tijd{font-size:11px;color:var(--grijs);margin-top:3px}
+    .verg-let-op{font-size:11px;font-weight:700;color:#b45309;margin-top:3px}
+    .beste-tijd{font-size:12px;color:var(--grijs);margin:-8px 0 14px}
     .verg-beste-badge{background:var(--groen);color:#fff;font-size:10px;font-weight:700;padding:2px 8px;border-radius:8px;display:inline-block;margin-bottom:3px;letter-spacing:.5px}
     @media(max-width:520px){.verg-rij{flex-wrap:wrap;gap:10px}.verg-btn{width:100%;justify-content:center}}
     /* Amazon: alleen een zoeklink, zonder prijs (prijzen mogen alleen uit de Amazon-API komen) */
@@ -118,7 +121,8 @@
         <span class="logo-hondenvoer">Hondenvoer</span><span class="logo-dot">.</span><span class="logo-deal">Deal</span><span class="logo-nl">.nl</span>
       </span>
     </a>
-    <span class="header-badge">Dagelijks bijgewerkt</span>
+<!--UPDATE:START-->
+<!--UPDATE:END-->
   </div>
 </header>
 
@@ -136,7 +140,7 @@
 </div>
 
 <footer>
-  <p><strong style="color:#fff">HondenvoerDeal.nl</strong> · Dagelijks de beste hondenvoer aanbiedingen</p>
+  <p><strong style="color:#fff">HondenvoerDeal.nl</strong> · Prijzen van hondenvoer vergelijken</p>
   <p>Wij vergelijken Zooplus · Brekz · Medpets · Petsplace · Bol.com · Bitiba en meer</p>
   <nav style="margin-top:14px;display:flex;justify-content:center;gap:20px;flex-wrap:wrap">
     <a href="/" style="color:rgba(255,255,255,.75);text-decoration:none;font-size:13px">🏠 Home</a>
@@ -148,6 +152,7 @@
 <!--AMAZON:END-->
 </footer>
 
+<script src="/js/vergelijk.js"></script>
 <script>
   const MERKEN = {
     'royal-canin':'Royal Canin','hills':"Hill's Science",'purina':'Purina Pro Plan',
@@ -246,16 +251,21 @@
       // Staat het product twee keer in de feed van één winkel, dan alleen de goedkoopste
       const perWinkel = new Map();
       for (const d of deals) { const w = perWinkel.get(d.winkel); if (!w || parseFloat(d.prijs) < parseFloat(w.prijs)) perWinkel.set(d.winkel, d); }
-      const winkels = [...perWinkel.values()].sort((a,b) => parseFloat(a.prijs) - parseFloat(b.prijs));
-      renderProduct(ref, winkels);
+      // Volgorde en "Beste prijs" volgen vaste regels (js/vergelijk.js); de tijd per winkel komt uit de build
+      const uitslag = Vergelijk.rangschik([...perWinkel.values()], { winkelTijden: data.winkels, bijgewerkt: data.bijgewerkt });
+      renderProduct(ref, uitslag);
     } catch(e) {
       document.getElementById('product-content').innerHTML = `
         <div class="laden"><p>❌ Kon product niet laden. Probeer het later opnieuw.</p></div>`;
     }
   }
 
-  function renderProduct(ref, winkels) {
-    const beste  = winkels[0];
+  function renderProduct(ref, uitslag) {
+    const rijen  = uitslag.rijen;
+    const winkels = rijen.map(r => r.deal);
+    // Telt niets mee (alle prijzen ouder dan 48 uur of verdacht), dan geen "Beste prijs"
+    const besteRij = uitslag.beste;
+    const beste  = (besteRij || rijen[0]).deal;
     const ph     = 'https://placehold.co/400x400/e8f5e3/2d5a27?text=';
     const foto   = ref.afbeelding || `${ph}${encodeURIComponent(ref.naam.substring(0,30))}`;
     const kp     = kpLabel(beste.prijs, ref.naam);
@@ -292,13 +302,14 @@
             <h1 class="product-naam">${ref.naam}</h1>
             ${pills.length ? `<div class="product-meta">${pills.map(p=>`<span class="meta-pill">${p}</span>`).join('')}</div>` : ''}
             <div class="beste-prijs-box">
-              <p class="beste-prijs-label">Beste prijs nu</p>
+              <p class="beste-prijs-label">${besteRij ? 'Beste prijs nu' : 'Laagste getoonde prijs'}</p>
               <div class="beste-prijs-rij">
                 <span class="beste-prijs">€${Number(beste.prijs).toFixed(2).replace('.',',')}</span>
                 ${beste.prijsOud?`<span class="beste-prijs-oud">€${Number(beste.prijsOud).toFixed(2).replace('.',',')}</span>`:''}
                 ${beste.korting>0?`<span class="beste-korting">-${beste.korting}%</span>`:''}
               </div>
               ${kp?`<p class="beste-kiloprijs">${kp}</p>`:''}
+              <p class="beste-tijd">Prijs bijgewerkt op ${Vergelijk.datumTijd((besteRij || rijen[0]).tijd)}${besteRij ? '' : '. Geen prijs is actueel genoeg voor een beste prijs.'}</p>
               <a class="deal-btn" href="${beste.url}" data-winkel="${escAttr(beste.winkelnaam)}" target="_blank" rel="noopener sponsored">
                 Bekijk bij ${beste.winkelnaam}
               </a>
@@ -309,19 +320,23 @@
 
       <div class="vergelijk-wrap">
         <h2 class="vergelijk-kop">Prijsvergelijking (${winkels.length} ${winkels.length===1?'winkel':'winkels'})</h2>
-        ${winkels.map((w,i) => {
+        ${rijen.map((r,i) => {
+          const w = r.deal;
           const vkp = kpLabel(w.prijs, w.naam || ref.naam);
-          const isBeste = i === 0;
+          const isBeste = r === besteRij;
           // Toon de naam bij de winkel als die afwijkt, zodat je ziet dat het hetzelfde product is
           const eigenNaam = w.naam && w.naam !== ref.naam ? w.naam : '';
           return `
           <a class="verg-rij${isBeste?' beste':''}" href="${w.url}" data-winkel="${escAttr(w.winkelnaam)}" target="_blank" rel="noopener sponsored">
-            <span class="verg-positie">${i===0?'🏆':i+1}</span>
+            <span class="verg-positie">${isBeste?'🏆':i+1}</span>
             <div class="verg-winkel-info">
               ${isBeste?'<span class="verg-beste-badge">BESTE PRIJS</span>':''}
               <p class="verg-winkel-naam">${w.winkelnaam}</p>
               ${eigenNaam?`<p class="verg-winkel-sub">${eigenNaam}</p>`:''}
               ${vkp?`<p class="verg-winkel-sub">${vkp}</p>`:''}
+              <p class="verg-tijd">Prijs bijgewerkt op ${Vergelijk.datumTijd(r.tijd)}</p>
+              ${r.oud?'<p class="verg-let-op">Ouder dan 48 uur, telt niet mee voor de beste prijs</p>':''}
+              ${w.prijsVerdacht?'<p class="verg-let-op">Prijs wijkt sterk af van andere winkels, telt niet mee voor de beste prijs</p>':''}
             </div>
             <div class="verg-prijs-blok">
               <span class="verg-prijs">€${Number(w.prijs).toFixed(2).replace('.',',')}</span>
