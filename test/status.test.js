@@ -7,6 +7,7 @@ const assert = require("node:assert");
 const { isDagelijks, winkelStatus, maakStatus } = require("../lib/status");
 const Vergelijk = require("../js/vergelijk");
 const config = require("../config/prijscontrole.json");
+const verzending = require("../config/verzending.json").winkels;
 
 const UUR = 3600e3;
 const NU = Date.parse("2027-01-02T05:02:00Z");
@@ -76,7 +77,7 @@ test("prijs ouder dan 48 uur telt niet mee voor Beste prijs", () => {
     { winkel: "huisdierenbazaar", winkelnaam: "Huisdierenbazaar", prijs: 19.99, bijgewerkt: iso(NU - 60 * UUR) },
     { winkel: "zooplus", winkelnaam: "Zooplus", prijs: 23.99 },
   ];
-  const { rijen, beste } = Vergelijk.rangschik(deals, { nu: NU, winkelTijden });
+  const { rijen, beste } = Vergelijk.rangschik(deals, { nu: NU, winkelTijden, verzending });
   assert.strictEqual(beste.deal.winkel, "zooplus");
   assert.deepStrictEqual(rijen.map(r => r.deal.winkel), ["zooplus", "huisdierenbazaar"]);
   assert.strictEqual(rijen[1].oud, true);
@@ -84,7 +85,7 @@ test("prijs ouder dan 48 uur telt niet mee voor Beste prijs", () => {
 
 test("alle prijzen te oud: geen Beste prijs", () => {
   const deals = [{ winkel: "brekz", winkelnaam: "Brekz", prijs: 10 }];
-  const { beste } = Vergelijk.rangschik(deals, { nu: NU, winkelTijden: { brekz: iso(NU - 72 * UUR) } });
+  const { beste } = Vergelijk.rangschik(deals, { nu: NU, winkelTijden: { brekz: iso(NU - 72 * UUR) }, verzending });
   assert.strictEqual(beste, null);
 });
 
@@ -94,5 +95,5 @@ test("verdachte prijs telt niet mee voor Beste prijs", () => {
     { winkel: "zooplus", winkelnaam: "Zooplus", prijs: 7.9, prijsVerdacht: true },
     { winkel: "brekz", winkelnaam: "Brekz", prijs: 19.5 },
   ];
-  assert.strictEqual(Vergelijk.rangschik(deals, { nu: NU, winkelTijden: t }).beste.deal.winkel, "brekz");
+  assert.strictEqual(Vergelijk.rangschik(deals, { nu: NU, winkelTijden: t, verzending }).beste.deal.winkel, "brekz");
 });

@@ -109,6 +109,11 @@
     .card-footer{padding:10px 18px 14px;border-top:1px solid var(--groen-ultra);display:flex;align-items:center;justify-content:space-between}
     .geldig-tot{font-size:11px;color:var(--grijs)}
     .gratis-verzending{font-size:11px;color:var(--groen-mid);font-weight:600}
+    .prijs-label{font-size:12px;color:var(--grijs)}
+    .prijs-opbouw{font-size:12px;color:var(--grijs);margin-bottom:6px}
+    .prijs-opbouw s{color:var(--grijs)}
+    .prijs-uitleg{max-width:1100px;margin:0 auto;padding:0 20px 10px;font-size:12px;color:var(--grijs);line-height:1.5}
+    .prijs-uitleg a{color:var(--groen-mid);font-weight:600}
     .geen-resultaten{text-align:center;padding:60px 20px}
     .geen-resultaten p{color:var(--grijs);font-size:16px;line-height:2.2}
 
@@ -266,6 +271,7 @@
     <option value="kiloprijs">Kiloprijs: laag → hoog</option>
   </select>
 </div>
+<p class="prijs-uitleg">Alle prijzen zijn inclusief btw. Het grote bedrag is inclusief verzendkosten bij een bestelling van alleen dat product, voor zover we die kennen. De kiloprijs is berekend op de productprijs, zonder verzendkosten.</p>
 
 <div class="deals-wrap">
   <div class="deals-grid" id="grid"></div>
@@ -350,26 +356,9 @@
       .replace(/\s+/g,'-').replace(/-+/g,'-')
       .replace(/^-+|-+$/g,'');
   }
-  function detectKg(naam) {
-    // Multipacks: "2 x 15 kg", "2x15kg", "24x400g", "12 x 400 g"
-    const mp = naam.match(/(\d+)\s*x\s*(\d+[,.]?\d*)\s*(kg|g|gr|gram)\b/i);
-    if (mp) { const w = parseFloat(mp[2].replace(',','.')); return parseInt(mp[1]) * (/^k/i.test(mp[3]) ? w : w/1000); }
-    const m = naam.match(/(\d+[,.]?\d*)\s*kg/i);
-    if (m) return parseFloat(m[1].replace(',','.'));
-    const g = naam.match(/(\d+)\s*(g|gr|gram)\b/i);
-    if (g) return parseInt(g[1])/1000;
-    return null;
-  }
-  function kpLabel(prijs, naam) {
-    const kg = detectKg(naam);
-    if (!kg||kg<=0) return '';
-    return `€${(parseFloat(prijs)/kg).toFixed(2).replace('.',',')}/kg`;
-  }
-  function kpWaarde(prijs, naam) {
-    const kg = detectKg(naam);
-    if (!kg||kg<=0) return Infinity;
-    return parseFloat(prijs)/kg;
-  }
+  const euro = Vergelijk.euro;
+  // Kiloprijs altijd op dezelfde basis: de productprijs zonder verzendkosten (gewicht uit de build)
+  const kpLabel = kp => kp ? `${euro(kp)}/kg (productprijs)` : '';
   function groeperNaarProducten(deals, tijden) {
     const groepen = new Map();
     for (const d of deals) {
@@ -392,13 +381,16 @@
       g.deals.push(d);
       g.winkels.push({ winkel: d.winkel, winkelnaam: d.winkelnaam, prijs: parseFloat(d.prijs), url: d.url, korting: d.korting });
     }
-    // Beste prijs met dezelfde regels als de productpagina (js/vergelijk.js): prijzen ouder dan 48 uur of
-    // verdachte prijzen tellen niet mee. Telt niets mee, dan de laagste prijs met de datum erbij.
+    // Beste prijs met dezelfde regels als de productpagina (js/vergelijk.js): op prijs inclusief verzending;
+    // prijzen ouder dan 48 uur, verdachte prijzen en onbekende verzendkosten tellen niet mee.
+    // Telt niets mee, dan de eerste in de volgorde van de productpagina, met wat er ontbreekt erbij.
     for (const g of groepen.values()) {
       if (!g.deals) continue;
       const { rijen, beste } = Vergelijk.rangschik(g.deals, tijden);
       const r = beste || rijen[0];
-      g.bestePrijs = r.prijs; g.besteDeal = r.deal; g.actueel = !!beste; g.prijsTijd = r.tijd;
+      g.rij = r; g.besteDeal = r.deal;
+      g.bestePrijs = r.totaal ?? r.prijs;
+      g.kiloprijs = r.kiloprijs ?? Infinity;
       g.afbeelding = r.deal.afbeelding || g.afbeelding;
       delete g.deals;
     }
@@ -506,7 +498,7 @@
       let deals  = data.deals || [];
       if (soortSlug) deals = deals.filter(d => d.textuur === soortSlug);
       if (faseSlug)  deals = deals.filter(d => d.fase    === faseSlug);
-      alleProducten = groeperNaarProducten(deals, { winkelTijden: data.winkels, bijgewerkt: data.bijgewerkt });
+      alleProducten = groeperNaarProducten(deals, { winkelTijden: data.winkels, bijgewerkt: data.bijgewerkt, verzending: data.verzending });
       renderProducten();
     } catch {
       grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:60px 20px;color:var(--grijs)">
@@ -559,7 +551,7 @@
       // Meeste winkels: producten met de meeste prijzen om te vergelijken bovenaan, daarbinnen prijs hoog → laag
       if (sortering==='winkels') return aantalWinkels(b) - aantalWinkels(a) || b.bestePrijs - a.bestePrijs;
       if (sortering==='prijs-laag') return a.bestePrijs - b.bestePrijs;
-      if (sortering==='kiloprijs')  return kpWaarde(a.bestePrijs,a.naam) - kpWaarde(b.bestePrijs,b.naam);
+      if (sortering==='kiloprijs')  return a.kiloprijs - b.kiloprijs;
       return b.bestePrijs - a.bestePrijs;
     });
 
@@ -578,7 +570,12 @@
       const d    = p.besteDeal;
       const logo = MERKLOGOS[p.merk] || { bg:'var(--groen)', color:'#fff', text:(p.merkNaam||'').toUpperCase() };
       const foto = p.afbeelding || `${ph}${encodeURIComponent(p.merkNaam||p.naam)}`;
-      const kp   = kpLabel(p.bestePrijs, p.naam);
+      const r    = p.rij;
+      const kp   = kpLabel(r.kiloprijs);
+      const v    = r.verzending;
+      const verzendTekst = v.status === 'minimum' ? v.reden : v.status !== 'bekend' ? 'verzendkosten onbekend'
+        : v.kosten === 0 ? 'gratis verzending' : `${v.maximaal ? 'max. ' : ''}${euro(v.kosten)} verzending`;
+      const oud  = d.prijsOud ? ` <s>${euro(d.prijsOud)}</s>` : '';
       const n    = new Set(p.winkels.map(w => w.winkel)).size;
 
       return `
@@ -602,9 +599,10 @@
           <p class="card-merk">${p.merkNaam||p.merk}</p>
           <p class="card-naam">${p.naam}</p>
           <div class="prijzen">
-            <span class="prijs-nieuw">€${p.bestePrijs.toFixed(2).replace('.',',')}</span>
-            ${d.prijsOud?`<span class="prijs-oud">€${Number(d.prijsOud).toFixed(2).replace('.',',')}</span>`:''}
+            <span class="prijs-nieuw">${euro(p.bestePrijs)}</span>
+            <span class="prijs-label">${r.totaal != null ? 'incl. verzending' : 'excl. verzending'}</span>
           </div>
+          <p class="prijs-opbouw">${euro(r.prijs)}${oud}${r.totaal != null ? ' + ' : ', '}${verzendTekst}${n > 1 ? ` · bij ${d.winkelnaam}` : ''}</p>
           <div class="prijs-meta">
             ${d.besparing?`<span class="besparing">Bespaar €${Number(d.besparing).toFixed(2).replace('.',',')}</span>`:''}
             ${kp?`<span class="kiloprijs">${kp}</span>`:''}
@@ -614,8 +612,8 @@
           </button>
         </div>
         <div class="card-footer">
-          <span class="geldig-tot">${n===1?`Alleen bij ${d.winkelnaam}`:n+' winkels vergeleken'}${p.amazon?' · ook bij Amazon':''}${p.actueel?'':` · prijs van ${Vergelijk.datumTijd(p.prijsTijd)}`}</span>
-          ${d.gratis_verzending?'<span class="gratis-verzending">✓ Gratis verzending</span>':''}
+          <span class="geldig-tot">${n===1?`Alleen bij ${d.winkelnaam}`:n+' winkels vergeleken'}${p.amazon?' · ook bij Amazon':''}${r.oud?` · prijs van ${Vergelijk.datumTijd(r.tijd)}`:''}</span>
+          ${v.status==='bekend' && v.kosten===0?'<span class="gratis-verzending">✓ Gratis verzending</span>':''}
         </div>
       </div>`;
     }).join('');

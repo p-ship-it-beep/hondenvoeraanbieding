@@ -19,6 +19,7 @@ const { koppelAmazon } = require("../lib/amazon");
 const { controleerPrijzen, STANDAARD: PRIJSCONTROLE } = require("../lib/prijscontrole");
 const { maakStatus, vorigeStatus, herstelWinkels } = require("../lib/status");
 const Vergelijk = require("../js/vergelijk");
+const VERZENDING = require("../config/verzending.json");
 
 // De vorige stand (data/status.json) en bij een mislukte feed de vorige aanbiedingen komen van de live site.
 // STATUS_BASIS="" zet dat uit.
@@ -97,6 +98,27 @@ function merkKaart(m, i) {
     </a>`;
 }
 
+// Verzendregels per winkel (config/verzending.json), zoals de pagina's ze nodig hebben
+let VERZENDREGELS = {};
+function zetVerzendregels(winkelSlugs) {
+  VERZENDREGELS = {};
+  for (const slug of winkelSlugs) {
+    const w = VERZENDING.winkels[slug];
+    if (!w) { console.warn(`Let op: geen verzendkosten voor ${slug} in config/verzending.json, de site toont "verzendkosten onbekend"`); continue; }
+    VERZENDREGELS[slug] = {
+      schijven: w.schijven, gratisVanaf: w.gratisVanaf ?? null, minBestelwaarde: w.minBestelwaarde || null,
+      maxGram: w.maxGram || null, maximaal: !!w.maximaal, bron: w.bron, gecontroleerd: w.gecontroleerd,
+    };
+  }
+}
+// Regel onder de prijs: wat de verzending kost bij een bestelling van alleen dit product
+function verzendRegel(d) {
+  const v = Vergelijk.verzendkosten(d, VERZENDREGELS);
+  if (v.status !== "bekend") return v.status === "minimum" ? `incl. btw · ${v.reden}` : "incl. btw · verzendkosten onbekend";
+  if (v.kosten === 0) return "incl. btw · gratis verzending";
+  return `incl. btw · ${v.maximaal ? "max. " : ""}${euro(v.kosten)} verzending`;
+}
+
 function dealKaart(d) {
   return `    <a class="top-deal" href="${esc(d.url)}" data-winkel="${esc(d.winkelnaam)}" data-merk="${esc(d.merk)}" target="_blank" rel="noopener sponsored">
       <span class="top-deal-badge">-${d.korting}%</span>
@@ -104,6 +126,7 @@ function dealKaart(d) {
       <span class="top-deal-merk">${esc(d.merkNaam)}</span>
       <span class="top-deal-naam">${esc(d.naam)}</span>
       <span class="top-deal-prijs"><strong>${euro(d.prijs)}</strong> <s>${euro(d.prijsOud)}</s></span>
+      <span class="top-deal-verzend">${esc(verzendRegel(d))}</span>
       <span class="top-deal-winkel">bij ${esc(d.winkelnaam)}</span>
     </a>`;
 }
@@ -206,6 +229,7 @@ async function main() {
   const status = maakStatus(debugInfo, vorige, nu);
   const winkelTijd = Object.fromEntries(Object.entries(status.winkels).filter(([, w]) => w.laatsteSucces).map(([s, w]) => [s, w.laatsteSucces]));
   const tijdVan = d => d.bijgewerkt || winkelTijd[d.winkel] || null;
+  zetVerzendregels(Object.keys(winkelTijd));
   console.log(`Status: ${status.dagelijks ? "dagelijks bijgewerkt" : "niet aantoonbaar dagelijks"} (${status.builds.length} builds in de laatste dagen)`);
 
   // Groeperen per merk, en per merk hetzelfde product bij verschillende winkels koppelen
@@ -267,7 +291,7 @@ async function main() {
     // Amazon-productfoto's mogen alleen uit de Amazon-API komen: bij producten die alleen bij Amazon staan het merklogo
     const alle = [...lijst, ...(alleenAmazon.get(slug) || []).map(d => ({ ...d, afbeelding: logoPad(slug) || "" }))];
     fs.writeFileSync(path.join(DATA, "merk", `${slug}.json`),
-      JSON.stringify({ merk: slug, naam: MERK_NAMEN[slug] || lijst[0].merkNaam || slug, bijgewerkt, winkels: winkelTijd, deals: alle.map(slim) }));
+      JSON.stringify({ merk: slug, naam: MERK_NAMEN[slug] || lijst[0].merkNaam || slug, bijgewerkt, winkels: winkelTijd, verzending: VERZENDREGELS, deals: alle.map(slim) }));
   }
   fs.writeFileSync(path.join(DATA, "merken.json"), JSON.stringify({ bijgewerkt, merken }));
 
