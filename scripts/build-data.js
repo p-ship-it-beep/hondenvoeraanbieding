@@ -5,6 +5,7 @@
 //   data/merk/<slug>.json     alle producten van één merk (subpagina's, productpagina's)
 //   data/top-deals.json       hoogste kortingen
 //   data/build-rapport.json   per feed: status, regels, deals; plus onbekende merken
+//   data/prijscontrole.json   elke prijs en van-prijs die de prijscontrole heeft afgevangen (lib/prijscontrole.js)
 //   sitemap.xml               alle merk-, soort- en productpagina's voor Google
 // En vult de voorpagina (index.html) en het merkmenu (subpage.html) met de merken die nu producten hebben,
 // en zet de Amazon-partnertag (AMAZON_TAG) in de footer van index.html, subpage.html en product.html.
@@ -14,6 +15,7 @@ const path = require("path");
 const { haalAlleDeals, MERK_NAMEN, POPULARITEIT } = require("../lib/feeds");
 const { koppelProducten } = require("../lib/producten");
 const { koppelAmazon } = require("../lib/amazon");
+const { controleerPrijzen, STANDAARD: PRIJSCONTROLE } = require("../lib/prijscontrole");
 
 const ROOT = path.join(__dirname, "..");
 const DATA = path.join(ROOT, "data");
@@ -38,6 +40,9 @@ const slim = d => ({
   prijs: d.prijs, prijsOud: d.prijsOud, korting: d.korting, besparing: d.besparing,
   afbeelding: d.afbeelding, url: d.url, gratis_verzending: d.gratis_verzending,
   product: d.product, productNaam: d.productNaam,
+  ...(d.gram ? { gram: d.gram } : {}),                                       // totaalgewicht uit de naam (kiloprijs)
+  ...(d.prijsVerdacht ? { prijsVerdacht: d.prijsVerdacht } : {}),           // telt niet mee voor "Beste prijs"
+  ...(d.kiloprijsVerdacht ? { kiloprijsVerdacht: d.kiloprijsVerdacht } : {}), // geen kiloprijs tonen
   ...(d.ean ? { ean: d.ean } : {}), // om de productkoppeling te kunnen controleren
   ...(d.amazon ? { amazon: d.amazon } : {}),            // directe Amazon-link (lib/amazon.js)
   ...(d.alleenAmazon ? { alleenAmazon: true } : {}),    // product alleen bij Amazon, zonder prijs
@@ -188,6 +193,14 @@ async function main() {
   }
   console.log(`Productkoppeling: ${deals.length} aanbiedingen → ${productenTotaal} producten, ${inMeerdereWinkels} bij meerdere winkels`);
 
+  // Prijscontrole (config/prijscontrole.json): verdachte van-prijzen weg, verdachte prijzen en kiloprijzen markeren.
+  // Elk geval in het buildlog en in data/prijscontrole.json.
+  const prijsLog = controleerPrijzen(deals);
+  const perSoort = {};
+  for (const l of prijsLog) perSoort[l.soort] = (perSoort[l.soort] || 0) + 1;
+  console.log(`Prijscontrole: ${prijsLog.length} gevallen afgevangen${prijsLog.length ? ` (${Object.entries(perSoort).map(([k, n]) => `${k}: ${n}`).join(", ")})` : ""}`);
+  for (const l of prijsLog) console.log(`  [${l.soort}] ${l.winkel}: ${l.naam} · ${euro(l.prijs)}${typeof l.prijsOud === "number" ? ` (van ${euro(l.prijsOud)})` : ""} · ${l.reden}`);
+
   // Amazon-producten uit amazon/producten.json: directe link bij bestaande producten, en producten die alleen
   // bij Amazon staan zonder prijs op de merkpagina (alleen in data/merk, niet in de tellingen of topdeals)
   const { extra: alleenAmazon, rapport: amazonRapport } = koppelAmazon(perMerk, AMAZON_TAG);
@@ -219,11 +232,13 @@ async function main() {
 
   // Topdeals: hoogste korting, maximaal 2 per merk voor variatie
   const perMerkTeller = {};
-  const topDeals = deals.filter(d => d.korting > 0 && d.afbeelding).filter(d => {
+  const topDeals = deals.filter(d => d.korting > 0 && d.afbeelding && !d.prijsVerdacht).filter(d => {
     perMerkTeller[d.merk] = (perMerkTeller[d.merk] || 0) + 1;
     return perMerkTeller[d.merk] <= 2;
   }).slice(0, 8).map(slim);
   fs.writeFileSync(path.join(DATA, "top-deals.json"), JSON.stringify({ bijgewerkt, deals: topDeals }));
+
+  fs.writeFileSync(path.join(DATA, "prijscontrole.json"), JSON.stringify({ bijgewerkt, drempels: PRIJSCONTROLE, gevallen: prijsLog }, null, 1));
 
   const onbekend = Object.entries(stats.onbekend).sort((a, b) => b[1] - a[1]).slice(0, 100);
   fs.writeFileSync(path.join(DATA, "build-rapport.json"), JSON.stringify({ bijgewerkt, feeds: debugInfo, onbekendeMerken: onbekend, amazon: amazonRapport }, null, 1));
