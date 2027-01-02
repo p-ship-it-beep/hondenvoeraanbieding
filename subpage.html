@@ -617,7 +617,7 @@
           </button>
         </div>
         <div class="card-footer">
-          <span class="geldig-tot">${n===1?`Alleen bij ${d.winkelnaam}`:n+' winkels vergeleken'}${p.amazon?' · ook bij Amazon':''}${r.oud?` · prijs van ${Vergelijk.datumTijd(r.tijd)}`:''}</span>
+          <span class="geldig-tot">${n===1?`Alleen bij ${d.winkelnaam}`:n+' winkels vergeleken'}${p.amazon?' · ook bij Amazon':''}${r.oud?` · prijs van ${Vergelijk.datumTijd(r.tijd)}`:''}${r.groep===3?' · gewicht niet bevestigd':''}</span>
           ${v.status==='bekend' && v.kosten===0?'<span class="gratis-verzending">✓ Gratis verzending</span>':''}
         </div>
       </div>`;

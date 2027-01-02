@@ -54,7 +54,9 @@ const slim = d => ({
   product: d.product, productNaam: d.productNaam,
   ...(d.bijgewerkt ? { bijgewerkt: d.bijgewerkt } : {}),                     // eigen tijd (crawler of vorige build)
   ...(d.hersteld ? { hersteld: true } : {}),                                 // feed mislukt: uit de vorige build
-  ...(d.gram ? { gram: d.gram } : {}),                                       // totaalgewicht uit de naam (kiloprijs)
+  ...(d.gram ? { gram: d.gram } : {}),
+  // Geen gewicht of aantal in de naam: telt niet mee in de vergelijking (DierenwinkelXL noemt vaak geen maat)
+  ...(d.maatOnbekend ? { maatOnbekend: true } : {}),                                       // totaalgewicht uit de naam (kiloprijs)
   ...(d.prijsVerdacht ? { prijsVerdacht: d.prijsVerdacht } : {}),           // telt niet mee voor "Beste prijs"
   ...(d.kiloprijsVerdacht ? { kiloprijsVerdacht: d.kiloprijsVerdacht } : {}), // geen kiloprijs tonen
   ...(d.ean ? { ean: d.ean } : {}), // om de productkoppeling te kunnen controleren

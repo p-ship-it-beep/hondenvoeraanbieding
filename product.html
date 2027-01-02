@@ -278,9 +278,12 @@
     const topRij = besteRij || rijen[0];
     const beste  = topRij.deal;
     const actueel = rijen.filter(r => r.groep < 2).length;
+    const vergeleken = rijen.filter(r => r.groep < 3);
+    const nietVergeleken = rijen.filter(r => r.groep === 3);
     const boxLabel = zeker ? 'Beste prijs inclusief verzending'
       : besteRij ? (actueel === 1 ? 'Prijs inclusief verzending' : 'Laagste bekende prijs inclusief verzending')
-      : topRij.groep === 1 ? 'Laagste prijs, verzendkosten onbekend' : 'Laagste getoonde prijs';
+      : topRij.groep === 1 ? 'Laagste prijs, verzendkosten onbekend'
+      : topRij.groep === 3 ? 'Prijs, gewicht niet bevestigd' : 'Laagste getoonde prijs';
     const ph     = 'https://placehold.co/400x400/e8f5e3/2d5a27?text=';
     const foto   = ref.afbeelding || `${ph}${encodeURIComponent(ref.naam.substring(0,30))}`;
     const kp     = kpTekst(topRij.kiloprijs);
@@ -334,8 +337,9 @@
       </div>
 
       <div class="vergelijk-wrap">
-        <h2 class="vergelijk-kop">Prijsvergelijking (${winkels.length} ${winkels.length===1?'winkel':'winkels'})</h2>
+        <h2 class="vergelijk-kop">Prijsvergelijking (${vergeleken.length} ${vergeleken.length===1?'winkel':'winkels'})</h2>
         ${rijen.map((r,i) => {
+          if (r.groep === 3) return '';
           const w = r.deal;
           const vkp = kpTekst(r.kiloprijs);
           const isBeste = zeker && r === besteRij;
@@ -362,6 +366,23 @@
             <span class="verg-btn">Bekijk →</span>
           </a>`;
         }).join('')}
+        ${nietVergeleken.length ? `
+          <p class="niet-vergeleken-kop">Niet vergeleken: gewicht of aantal niet bevestigd</p>
+          <p class="verg-winkel-sub" style="margin-bottom:10px">Deze winkel noemt bij de aanbieding geen gewicht of aantal. Het kan dus om een andere maat gaan. Controleer de maat in de winkel.</p>
+          ${nietVergeleken.map(r => `
+          <a class="verg-rij amazon-rij" href="${r.deal.url}" data-winkel="${escAttr(r.deal.winkelnaam)}" target="_blank" rel="noopener sponsored">
+            <span class="verg-positie">?</span>
+            <div class="verg-winkel-info">
+              <p class="verg-winkel-naam">${r.deal.winkelnaam}</p>
+              <p class="verg-winkel-sub">${r.deal.naam}</p>
+              <p class="verg-tijd">Prijs bijgewerkt op ${Vergelijk.datumTijd(r.tijd)}</p>
+            </div>
+            <div class="verg-prijs-blok">
+              <span class="verg-prijs">${euro(r.prijs)}</span>
+              <span class="verg-opbouw">productprijs, ${verzendTekst(r)}</span>
+            </div>
+            <span class="verg-btn verg-btn-licht">Bekijk →</span>
+          </a>`).join('')}` : ''}
         <div class="verg-uitleg">
           <p>Commissie bepaalt de volgorde niet. We sorteren op prijs inclusief verzending, voor zover bekend.</p>
           <p>Alle prijzen zijn inclusief btw. Het grote bedrag is het totaal: de productprijs plus de verzendkosten bij een

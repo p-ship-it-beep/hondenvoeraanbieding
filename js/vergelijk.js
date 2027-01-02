@@ -70,6 +70,7 @@
   //   0  actueel, prijs niet verdacht, verzendkosten bekend: op totaal (product plus verzending)
   //   1  actueel, maar verzendkosten onbekend of niet los te bestellen: op productprijs
   //   2  prijs ouder dan 48 uur of verdacht: op productprijs
+  //   3  gewicht of aantal niet bevestigd (niet in de naam): niet vergeleken, apart getoond, op productprijs
   // Bij een gelijk bedrag beslist de productprijs en daarna de winkelnaam (alfabetisch), nooit de feedvolgorde.
   // beste: de eerste uit groep 0. zeker: er viel iets te vergelijken en geen winkel met onbekende verzendkosten
   // kan goedkoper zijn; alleen dan mag er "Beste prijs inclusief verzending" staan.
@@ -85,7 +86,8 @@
       const redenen = [];
       if (oud) redenen.push("oud");
       if (d.prijsVerdacht) redenen.push("verdacht");
-      const groep = redenen.length ? 2 : totaal == null ? 1 : 0;
+      const groep = d.maatOnbekend ? 3 : redenen.length ? 2 : totaal == null ? 1 : 0;
+      if (d.maatOnbekend) redenen.push("maat");
       return { deal: d, tijd, oud, prijs, verzending, totaal, kiloprijs: kiloprijs(d), groep, telt: groep === 0, redenen };
     });
     const bedrag = r => (r.groep === 0 ? r.totaal : r.prijs);
