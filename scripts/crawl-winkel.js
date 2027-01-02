@@ -33,6 +33,22 @@ const meta = (html, prop) => {
   return m ? ontsmet(m[1]).trim() : "";
 };
 
+// Prijs en voorraad van Huisdierenbazaar. "product:price:amount" is de normale prijs; bij een actie staat de
+// prijs die je betaalt in het Offer-blok (microdata itemprop="price"). De normale prijs wordt dan de van-prijs.
+// Uitverkochte producten (availability OutOfStock) nemen we niet op.
+function leesAanbod(html) {
+  const regulier = meta(html, "product:price:amount");
+  const i = html.search(/itemprop="offers"/i);
+  const blok = i === -1 ? "" : html.slice(i, html.indexOf("</div>", i) === -1 ? i + 2000 : html.indexOf("</div>", i));
+  const veld = naam => (blok.match(new RegExp(`itemprop="${naam}"[^>]*content="([^"]*)"`, "i"))
+                      || blok.match(new RegExp(`content="([^"]*)"[^>]*itemprop="${naam}"`, "i")) || [])[1] || "";
+  const actie = veld("price");
+  const prijs = actie || regulier;
+  const prijsOud = actie && regulier && +regulier > +actie ? regulier : "";
+  const uitverkocht = /OutOfStock|SoldOut|Discontinued/i.test(veld("availability"));
+  return { prijs, prijsOud, uitverkocht };
+}
+
 function jsonLd(html, type) {
   for (const m of html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
     try {
@@ -55,7 +71,9 @@ const WINKELS = {
   huisdierenbazaar: {
     basis: "https://huisdierenbazaar.nl",
     pauzeMs: 2000,          // robots.txt: Crawl-delay 1
-    maxPaginas: 400,
+    // Alle ongeveer 1.200 producten elke nacht, zodat elke prijs bij de build van 05:00 UTC jonger is dan
+    // 48 uur (oudere prijzen tellen niet mee voor "Beste prijs"). Een pagina kost ongeveer 3 seconden.
+    maxPaginas: 1250,
     async sitemaps() {
       const index = locs(await haal(`${this.basis}/sitemap.xml`));
       let urls = [], merkSlugs = [];
@@ -80,8 +98,9 @@ const WINKELS = {
       const hit = (this.merkSlugs || []).filter(m => slug === m || slug.startsWith(m + "-")).sort((a, b) => b.length - a.length)[0];
       // EAN uit de specificatietabel ("EAN Code"), voor de productkoppeling met andere winkels
       const ean = (html.match(/EAN Code<\/dt>\s*<dd[^>]*>\s*(\d{8,14})\s*</i) || [])[1] || "";
+      const aanbod = leesAanbod(html);
       return {
-        naam, isVoer, prijs: meta(html, "product:price:amount"), afbeelding: meta(html, "og:image"),
+        naam, isVoer, ...aanbod, afbeelding: meta(html, "og:image"),
         merk: hit ? naam.split(/\s+/).slice(0, hit.split("-").length).join(" ") : "",
         categorie: pad.map(h => h.split("/").pop().replace(/-/g, " ")).join(" > "), ean,
       };
@@ -148,7 +167,10 @@ async function main() {
       const p = w.lees(await haal(url), url);
       const nu = new Date().toISOString();
       if (p.naam && p.prijs && p.isVoer && !isKattenproduct(p.naam)) {
-        producten[url] = { naam: p.naam, prijs: p.prijs, merk: p.merk, categorie: p.categorie, afbeelding: p.afbeelding, ...(p.ean ? { ean: p.ean } : {}), gecontroleerd: nu };
+        producten[url] = {
+          naam: p.naam, prijs: p.prijs, ...(p.prijsOud ? { prijsOud: p.prijsOud } : {}), merk: p.merk, categorie: p.categorie,
+          afbeelding: p.afbeelding, ...(p.ean ? { ean: p.ean } : {}), ...(p.uitverkocht ? { uitverkocht: true } : {}), gecontroleerd: nu,
+        };
       } else {
         producten[url] = { geenVoer: true, gecontroleerd: nu }; // onthouden, zodat we hem niet steeds opnieuw ophalen
       }
@@ -159,7 +181,7 @@ async function main() {
     await wacht(w.pauzeMs);
   }
 
-  const voer = Object.values(producten).filter(p => !p.geenVoer).length;
+  const voer = Object.values(producten).filter(p => !p.geenVoer && !p.uitverkocht).length;
   fs.mkdirSync(path.dirname(UIT), { recursive: true });
   const gesorteerd = Object.fromEntries(Object.entries(producten).sort((a, b) => a[0].localeCompare(b[0])));
   fs.writeFileSync(UIT, JSON.stringify({ bijgewerkt: new Date().toISOString(), producten: gesorteerd }, null, 1));
@@ -167,4 +189,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch(e => { console.error(e); process.exit(1); });
-module.exports = { WINKELS };
+module.exports = { WINKELS, leesAanbod };

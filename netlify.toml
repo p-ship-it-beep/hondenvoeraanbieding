@@ -24,6 +24,12 @@
   [headers.values]
     Cache-Control = "public, max-age=2592000"
 
+# Vaste pagina zonder .html in de link. Moet vóór de regels met :merk staan, anders wordt het een merkpagina.
+[[redirects]]
+  from = "/zo-vergelijken-wij"
+  to = "/zo-vergelijken-wij.html"
+  status = 200
+
 [[redirects]]
   from = "/:merk/product/:slug"
   to = "/product.html"

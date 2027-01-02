@@ -5,7 +5,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Hondenvoer aanbiedingen | HondenvoerDeal.nl</title>
-  <meta name="description" content="Vergelijk de beste hondenvoer aanbiedingen per merk en soort. Altijd de scherpste prijs op droogvoer, natvoer en snacks." />
+  <meta name="description" content="Vergelijk prijzen van hondenvoer per merk en soort bij een selectie van Nederlandse webwinkels: droogvoer, natvoer en snacks." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="HondenvoerDeal.nl" />
   <meta property="og:image" content="https://hondenvoerdeal.nl/og-image.png" />
@@ -109,6 +109,11 @@
     .card-footer{padding:10px 18px 14px;border-top:1px solid var(--groen-ultra);display:flex;align-items:center;justify-content:space-between}
     .geldig-tot{font-size:11px;color:var(--grijs)}
     .gratis-verzending{font-size:11px;color:var(--groen-mid);font-weight:600}
+    .prijs-label{font-size:12px;color:var(--grijs)}
+    .prijs-opbouw{font-size:12px;color:var(--grijs);margin-bottom:6px}
+    .prijs-opbouw s{color:var(--grijs)}
+    .prijs-uitleg{max-width:1100px;margin:0 auto;padding:0 20px 10px;font-size:12px;color:var(--grijs);line-height:1.5}
+    .prijs-uitleg a{color:var(--groen-mid);font-weight:600}
     .geen-resultaten{text-align:center;padding:60px 20px}
     .geen-resultaten p{color:var(--grijs);font-size:16px;line-height:2.2}
 
@@ -179,7 +184,8 @@
         <span class="logo-hondenvoer">Hondenvoer</span><span class="logo-dot">.</span><span class="logo-deal">Deal</span><span class="logo-nl">.nl</span>
       </span>
     </a>
-    <span class="header-badge">Dagelijks bijgewerkt</span>
+<!--UPDATE:START-->
+<!--UPDATE:END-->
   </div>
 </header>
 
@@ -265,6 +271,7 @@
     <option value="kiloprijs">Kiloprijs: laag → hoog</option>
   </select>
 </div>
+<p class="prijs-uitleg">Alle prijzen zijn inclusief btw. Het grote bedrag is inclusief verzendkosten bij een bestelling van alleen dat product, voor zover we die kennen. De kiloprijs is berekend op de productprijs, zonder verzendkosten. Commissie bepaalt de volgorde niet: je kiest hierboven zelf hoe je sorteert. Links naar winkels zijn affiliate links: je betaalt geen extra kosten door via onze link te bestellen. <a href="/zo-vergelijken-wij">Zo vergelijken wij</a></p>
 
 <div class="deals-wrap">
   <div class="deals-grid" id="grid"></div>
@@ -273,7 +280,7 @@
     <a href="/" style="color:var(--groen-mid);font-weight:600">← Terug naar alle merken</a></p>
   </div>
   <a class="amazon-balk" id="amazon-balk" data-winkel="Amazon" hidden target="_blank" rel="noopener sponsored nofollow">
-    <span class="amazon-balk-tekst"><strong id="amazon-balk-titel">Ook kijken op Amazon.nl?</strong><span>De prijs en levertijd zie je bij Amazon.</span></span>
+    <span class="amazon-balk-tekst"><strong id="amazon-balk-titel">Ook kijken op Amazon.nl?</strong><span>Niet in de prijsvergelijking: we hebben geen prijzen van Amazon. De prijs en levertijd zie je daar.</span></span>
     <span class="amazon-balk-knop">Zoek op Amazon →</span>
   </a>
 </div>
@@ -287,18 +294,22 @@
 </div>
 
 <footer>
-  <p><strong style="color:#fff">HondenvoerDeal.nl</strong> · Dagelijks de beste hondenvoer aanbiedingen</p>
-  <p>Wij vergelijken Zooplus · Brekz · Medpets · Petsplace · Bol.com · Bitiba en meer</p>
+<!--FOOTER:START-->
+  <p><strong style="color:#fff">HondenvoerDeal.nl</strong> · Prijzen van hondenvoer vergelijken</p>
+  <p>We vergelijken een selectie van webwinkels, niet de hele markt: Brekz · DierenwinkelXL · Huisdierenbazaar · Joybuy · Medpets · Petgamma · Plein.nl · Zooplus</p>
   <nav style="margin-top:14px;display:flex;justify-content:center;gap:20px;flex-wrap:wrap">
-    <a href="/" style="color:rgba(255,255,255,.75);text-decoration:none;font-size:13px">🏠 Home</a>
-    <a href="/blog.html" style="color:rgba(255,255,255,.75);text-decoration:none;font-size:13px">📝 Blog</a>
-    <a href="/over-ons.html" style="color:rgba(255,255,255,.75);text-decoration:none;font-size:13px">ℹ️ Over ons</a>
+    <a href="/" style="color:rgba(255,255,255,.8);text-decoration:none">Home</a>
+    <a href="/blog.html" style="color:rgba(255,255,255,.8);text-decoration:none">Blog</a>
+    <a href="/over-ons.html" style="color:rgba(255,255,255,.8);text-decoration:none">Over ons</a>
+    <a href="/zo-vergelijken-wij" style="color:rgba(255,255,255,.8);text-decoration:none">Zo vergelijken wij</a>
   </nav>
-  <p style="margin-top:10px;font-size:11px">Deze site bevat affiliate links. Bij aankoop ontvangen wij een kleine commissie, zonder extra kosten voor jou.</p>
-<!--AMAZON:START-->
-<!--AMAZON:END-->
+  <p style="margin-top:10px;font-size:11px">Deze site bevat affiliate links. Bestel je via zo'n link, dan krijgt HondenvoerDeal.nl een commissie van de winkel. Je betaalt geen extra kosten door via onze link te bestellen. De prijs in de winkel is leidend. Commissie bepaalt de volgorde niet.</p>
+  <p style="margin-top:10px;font-size:11px">HondenvoerDeal.nl is een website van StudioPSJ, KvK 71984755. Contact: <a href="mailto:info@hondenvoerdeal.nl" style="color:rgba(255,255,255,.85)">info@hondenvoerdeal.nl</a></p>
+  <p style="margin-top:2px;font-size:11px">Vestigingsadres: Charlotte Jacobslaan 87, Den Haag · Btw-identificatienummer: TODO btw-id</p>
+<!--FOOTER:END-->
 </footer>
 
+<script src="/js/vergelijk.js"></script>
 <script>
   // ── CONSTANTEN ──
   const MERKEN = {
@@ -348,27 +359,10 @@
       .replace(/\s+/g,'-').replace(/-+/g,'-')
       .replace(/^-+|-+$/g,'');
   }
-  function detectKg(naam) {
-    // Multipacks: "2 x 15 kg", "2x15kg", "24x400g", "12 x 400 g"
-    const mp = naam.match(/(\d+)\s*x\s*(\d+[,.]?\d*)\s*(kg|g|gr|gram)\b/i);
-    if (mp) { const w = parseFloat(mp[2].replace(',','.')); return parseInt(mp[1]) * (/^k/i.test(mp[3]) ? w : w/1000); }
-    const m = naam.match(/(\d+[,.]?\d*)\s*kg/i);
-    if (m) return parseFloat(m[1].replace(',','.'));
-    const g = naam.match(/(\d+)\s*(g|gr|gram)\b/i);
-    if (g) return parseInt(g[1])/1000;
-    return null;
-  }
-  function kpLabel(prijs, naam) {
-    const kg = detectKg(naam);
-    if (!kg||kg<=0) return '';
-    return `€${(parseFloat(prijs)/kg).toFixed(2).replace('.',',')}/kg`;
-  }
-  function kpWaarde(prijs, naam) {
-    const kg = detectKg(naam);
-    if (!kg||kg<=0) return Infinity;
-    return parseFloat(prijs)/kg;
-  }
-  function groeperNaarProducten(deals) {
+  const euro = Vergelijk.euro;
+  // Kiloprijs altijd op dezelfde basis: de productprijs zonder verzendkosten (gewicht uit de build)
+  const kpLabel = kp => kp ? `${euro(kp)}/kg (productprijs)` : '';
+  function groeperNaarProducten(deals, tijden) {
     const groepen = new Map();
     for (const d of deals) {
       // d.product koppelt hetzelfde product bij verschillende winkels (zie lib/producten.js)
@@ -385,9 +379,23 @@
       }
       const g = groepen.get(slug);
       if (d.amazon && !g.amazon) g.amazon = d.amazon;
-      const p = parseFloat(d.prijs);
-      if (p < g.bestePrijs) { g.bestePrijs = p; g.besteDeal = d; g.afbeelding = d.afbeelding || g.afbeelding; }
-      g.winkels.push({ winkel: d.winkel, winkelnaam: d.winkelnaam, prijs: p, url: d.url, korting: d.korting });
+      if (d.alleenAmazon) continue;
+      g.deals = g.deals || [];
+      g.deals.push(d);
+      g.winkels.push({ winkel: d.winkel, winkelnaam: d.winkelnaam, prijs: parseFloat(d.prijs), url: d.url, korting: d.korting });
+    }
+    // Beste prijs met dezelfde regels als de productpagina (js/vergelijk.js): op prijs inclusief verzending;
+    // prijzen ouder dan 48 uur, verdachte prijzen en onbekende verzendkosten tellen niet mee.
+    // Telt niets mee, dan de eerste in de volgorde van de productpagina, met wat er ontbreekt erbij.
+    for (const g of groepen.values()) {
+      if (!g.deals) continue;
+      const { rijen, beste } = Vergelijk.rangschik(g.deals, tijden);
+      const r = beste || rijen[0];
+      g.rij = r; g.besteDeal = r.deal;
+      g.bestePrijs = r.totaal ?? r.prijs;
+      g.kiloprijs = r.kiloprijs ?? Infinity;
+      g.afbeelding = r.deal.afbeelding || g.afbeelding;
+      delete g.deals;
     }
     return [...groepen.values()];
   }
@@ -493,7 +501,7 @@
       let deals  = data.deals || [];
       if (soortSlug) deals = deals.filter(d => d.textuur === soortSlug);
       if (faseSlug)  deals = deals.filter(d => d.fase    === faseSlug);
-      alleProducten = groeperNaarProducten(deals);
+      alleProducten = groeperNaarProducten(deals, { winkelTijden: data.winkels, bijgewerkt: data.bijgewerkt, verzending: data.verzending });
       renderProducten();
     } catch {
       grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:60px 20px;color:var(--grijs)">
@@ -519,7 +527,7 @@
         <div class="card-body">
           <p class="card-merk">${esc(p.merkNaam||p.merk)}</p>
           <p class="card-naam">${esc(p.naam)}</p>
-          <p class="amazon-kaart-prijs">De prijs zie je bij Amazon.nl</p>
+          <p class="amazon-kaart-prijs">Niet in de prijsvergelijking. De prijs zie je bij Amazon.nl</p>
           <span class="deal-btn deal-btn-licht">Bekijk op Amazon</span>
         </div>
         <div class="card-footer"><span class="geldig-tot">Alleen bij Amazon.nl</span></div>
@@ -543,11 +551,13 @@
       // Producten zonder prijs (alleen bij Amazon) altijd achteraan
       if (a.alleenAmazon !== b.alleenAmazon) return a.alleenAmazon ? 1 : -1;
       if (a.alleenAmazon) return a.naam.localeCompare(b.naam, 'nl');
+      // Bij een gelijke waarde beslist de productnaam (alfabet), nooit de volgorde van de feeds of de winkel
+      const opNaam = a.naam.localeCompare(b.naam, 'nl');
       // Meeste winkels: producten met de meeste prijzen om te vergelijken bovenaan, daarbinnen prijs hoog → laag
-      if (sortering==='winkels') return aantalWinkels(b) - aantalWinkels(a) || b.bestePrijs - a.bestePrijs;
-      if (sortering==='prijs-laag') return a.bestePrijs - b.bestePrijs;
-      if (sortering==='kiloprijs')  return kpWaarde(a.bestePrijs,a.naam) - kpWaarde(b.bestePrijs,b.naam);
-      return b.bestePrijs - a.bestePrijs;
+      if (sortering==='winkels') return aantalWinkels(b) - aantalWinkels(a) || b.bestePrijs - a.bestePrijs || opNaam;
+      if (sortering==='prijs-laag') return a.bestePrijs - b.bestePrijs || opNaam;
+      if (sortering==='kiloprijs')  return (a.kiloprijs - b.kiloprijs) || opNaam;
+      return b.bestePrijs - a.bestePrijs || opNaam;
     });
 
     const MAX    = 30;
@@ -565,7 +575,12 @@
       const d    = p.besteDeal;
       const logo = MERKLOGOS[p.merk] || { bg:'var(--groen)', color:'#fff', text:(p.merkNaam||'').toUpperCase() };
       const foto = p.afbeelding || `${ph}${encodeURIComponent(p.merkNaam||p.naam)}`;
-      const kp   = kpLabel(p.bestePrijs, p.naam);
+      const r    = p.rij;
+      const kp   = kpLabel(r.kiloprijs);
+      const v    = r.verzending;
+      const verzendTekst = v.status === 'minimum' ? v.reden : v.status !== 'bekend' ? 'verzendkosten onbekend'
+        : v.kosten === 0 ? 'gratis verzending' : `${v.maximaal ? 'max. ' : ''}${euro(v.kosten)} verzending`;
+      const oud  = d.prijsOud ? ` <s>${euro(d.prijsOud)}</s>` : '';
       const n    = new Set(p.winkels.map(w => w.winkel)).size;
 
       return `
@@ -589,9 +604,10 @@
           <p class="card-merk">${p.merkNaam||p.merk}</p>
           <p class="card-naam">${p.naam}</p>
           <div class="prijzen">
-            <span class="prijs-nieuw">€${p.bestePrijs.toFixed(2).replace('.',',')}</span>
-            ${d.prijsOud?`<span class="prijs-oud">€${Number(d.prijsOud).toFixed(2).replace('.',',')}</span>`:''}
+            <span class="prijs-nieuw">${euro(p.bestePrijs)}</span>
+            <span class="prijs-label">${r.totaal != null ? 'incl. verzending' : 'excl. verzending'}</span>
           </div>
+          <p class="prijs-opbouw">${euro(r.prijs)}${oud}${r.totaal != null ? ' + ' : ', '}${verzendTekst}${n > 1 ? ` · bij ${d.winkelnaam}` : ''}</p>
           <div class="prijs-meta">
             ${d.besparing?`<span class="besparing">Bespaar €${Number(d.besparing).toFixed(2).replace('.',',')}</span>`:''}
             ${kp?`<span class="kiloprijs">${kp}</span>`:''}
@@ -601,8 +617,8 @@
           </button>
         </div>
         <div class="card-footer">
-          <span class="geldig-tot">${n===1?`Alleen bij ${d.winkelnaam}`:n+' winkels vergeleken'}${p.amazon?' · ook bij Amazon':''}</span>
-          ${d.gratis_verzending?'<span class="gratis-verzending">✓ Gratis verzending</span>':''}
+          <span class="geldig-tot">${n===1?`Alleen bij ${d.winkelnaam}`:n+' winkels vergeleken'}${p.amazon?' · ook bij Amazon':''}${r.oud?` · prijs van ${Vergelijk.datumTijd(r.tijd)}`:''}${r.groep===3?' · gewicht niet bevestigd':''}</span>
+          ${v.status==='bekend' && v.kosten===0?'<span class="gratis-verzending">✓ Gratis verzending</span>':''}
         </div>
       </div>`;
     }).join('');

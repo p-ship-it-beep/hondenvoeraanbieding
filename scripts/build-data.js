@@ -5,15 +5,29 @@
 //   data/merk/<slug>.json     alle producten van één merk (subpagina's, productpagina's)
 //   data/top-deals.json       hoogste kortingen
 //   data/build-rapport.json   per feed: status, regels, deals; plus onbekende merken
+//   data/prijscontrole.json   elke prijs en van-prijs die de prijscontrole heeft afgevangen (lib/prijscontrole.js)
+//   data/status.json          per winkel de laatste geslaagde feedupdate, de laatste builds en of dat dagelijks was
 //   sitemap.xml               alle merk-, soort- en productpagina's voor Google
 // En vult de voorpagina (index.html) en het merkmenu (subpage.html) met de merken die nu producten hebben,
 // en zet de Amazon-partnertag (AMAZON_TAG) in de footer van index.html, subpage.html en product.html.
 
 const fs = require("fs");
 const path = require("path");
-const { haalAlleDeals, MERK_NAMEN, POPULARITEIT } = require("../lib/feeds");
+const { haalAlleDeals, FEEDS, MERK_NAMEN, POPULARITEIT } = require("../lib/feeds");
 const { koppelProducten } = require("../lib/producten");
 const { koppelAmazon } = require("../lib/amazon");
+const { controleerPrijzen, STANDAARD: PRIJSCONTROLE } = require("../lib/prijscontrole");
+const { maakStatus, vorigeStatus, herstelWinkels } = require("../lib/status");
+const Vergelijk = require("../js/vergelijk");
+const VERZENDING = require("../config/verzending.json");
+const { kiesTopDeals } = require("../lib/topdeals");
+const Paginas = require("../lib/paginas");
+const EIGENAAR = require("../config/eigenaar.json");
+
+// De vorige stand (data/status.json) en bij een mislukte feed de vorige aanbiedingen komen van de live site.
+// STATUS_BASIS="" zet dat uit.
+const STATUS_BASIS = process.env.STATUS_BASIS ?? "https://hondenvoerdeal.nl";
+const UUR = 3600e3;
 
 const ROOT = path.join(__dirname, "..");
 const DATA = path.join(ROOT, "data");
@@ -38,6 +52,13 @@ const slim = d => ({
   prijs: d.prijs, prijsOud: d.prijsOud, korting: d.korting, besparing: d.besparing,
   afbeelding: d.afbeelding, url: d.url, gratis_verzending: d.gratis_verzending,
   product: d.product, productNaam: d.productNaam,
+  ...(d.bijgewerkt ? { bijgewerkt: d.bijgewerkt } : {}),                     // eigen tijd (crawler of vorige build)
+  ...(d.hersteld ? { hersteld: true } : {}),                                 // feed mislukt: uit de vorige build
+  ...(d.gram ? { gram: d.gram } : {}),
+  // Geen gewicht of aantal in de naam: telt niet mee in de vergelijking (DierenwinkelXL noemt vaak geen maat)
+  ...(d.maatOnbekend ? { maatOnbekend: true } : {}),                                       // totaalgewicht uit de naam (kiloprijs)
+  ...(d.prijsVerdacht ? { prijsVerdacht: d.prijsVerdacht } : {}),           // telt niet mee voor "Beste prijs"
+  ...(d.kiloprijsVerdacht ? { kiloprijsVerdacht: d.kiloprijsVerdacht } : {}), // geen kiloprijs tonen
   ...(d.ean ? { ean: d.ean } : {}), // om de productkoppeling te kunnen controleren
   ...(d.amazon ? { amazon: d.amazon } : {}),            // directe Amazon-link (lib/amazon.js)
   ...(d.alleenAmazon ? { alleenAmazon: true } : {}),    // product alleen bij Amazon, zonder prijs
@@ -82,6 +103,27 @@ function merkKaart(m, i) {
     </a>`;
 }
 
+// Verzendregels per winkel (config/verzending.json), zoals de pagina's ze nodig hebben
+let VERZENDREGELS = {};
+function zetVerzendregels(winkelSlugs) {
+  VERZENDREGELS = {};
+  for (const slug of winkelSlugs) {
+    const w = VERZENDING.winkels[slug];
+    if (!w) { console.warn(`Let op: geen verzendkosten voor ${slug} in config/verzending.json, de site toont "verzendkosten onbekend"`); continue; }
+    VERZENDREGELS[slug] = {
+      schijven: w.schijven, gratisVanaf: w.gratisVanaf ?? null, minBestelwaarde: w.minBestelwaarde || null,
+      maxGram: w.maxGram || null, maximaal: !!w.maximaal, bron: w.bron, gecontroleerd: w.gecontroleerd,
+    };
+  }
+}
+// Regel onder de prijs: wat de verzending kost bij een bestelling van alleen dit product
+function verzendRegel(d) {
+  const v = Vergelijk.verzendkosten(d, VERZENDREGELS);
+  if (v.status !== "bekend") return v.status === "minimum" ? `incl. btw · ${v.reden}` : "incl. btw · verzendkosten onbekend";
+  if (v.kosten === 0) return "incl. btw · gratis verzending";
+  return `incl. btw · ${v.maximaal ? "max. " : ""}${euro(v.kosten)} verzending`;
+}
+
 function dealKaart(d) {
   return `    <a class="top-deal" href="${esc(d.url)}" data-winkel="${esc(d.winkelnaam)}" data-merk="${esc(d.merk)}" target="_blank" rel="noopener sponsored">
       <span class="top-deal-badge">-${d.korting}%</span>
@@ -89,6 +131,7 @@ function dealKaart(d) {
       <span class="top-deal-merk">${esc(d.merkNaam)}</span>
       <span class="top-deal-naam">${esc(d.naam)}</span>
       <span class="top-deal-prijs"><strong>${euro(d.prijs)}</strong> <s>${euro(d.prijsOud)}</s></span>
+      <span class="top-deal-verzend">${esc(verzendRegel(d))}</span>
       <span class="top-deal-winkel">bij ${esc(d.winkelnaam)}</span>
     </a>`;
 }
@@ -129,7 +172,7 @@ const SOORT_FASE = /^(droogvoer|natvoer|snacks)(\/(puppy|adult|senior))?$/; // d
 const MIN_PRODUCTEN = 3;
 
 function schrijfSitemap(merken, perMerk, dag) {
-  const urls = [{ pad: "/", lastmod: dag }, { pad: "/blog.html" }, { pad: "/over-ons.html" }];
+  const urls = [{ pad: "/", lastmod: dag }, { pad: "/blog.html" }, { pad: "/over-ons.html" }, { pad: "/zo-vergelijken-wij" }];
   for (const f of fs.readdirSync(path.join(ROOT, "blog")).filter(f => f.endsWith(".html")).sort()) urls.push({ pad: `/blog/${f}` });
   for (const m of merken) {
     urls.push({ pad: `/${m.slug}/`, lastmod: dag });
@@ -152,16 +195,49 @@ function schrijfSitemap(merken, perMerk, dag) {
   console.log(`Sitemap: ${urls.length} adressen`);
 }
 
+// Updatemelding: de build zet de tijd en of het dagelijks is; js/vergelijk.js maakt daar in de browser de tekst
+// van die op dat moment klopt (zo blijft er geen "Dagelijks bijgewerkt" staan als de builds stoppen)
+function updateMelding(status, nu, klasse) {
+  return `<span${klasse ? ` class="${klasse}"` : ""} data-update-bijgewerkt="${status.bijgewerkt}" data-update-dagelijks="${status.dagelijks ? 1 : 0}">${esc(Vergelijk.updateTekst(status, nu))}</span>`;
+}
+
 async function main() {
   const t0 = Date.now();
+  // Gegevens van de eigenaar eerst controleren: een verkeerd btw-nummer mag nooit op de site komen
+  const eigenaarFouten = Paginas.controleerEigenaar(EIGENAAR);
+  if (eigenaarFouten.length) { console.error("config/eigenaar.json: " + eigenaarFouten.join("; ")); process.exit(1); }
+  const nu = Date.now();
+  const vorige = await vorigeStatus(STATUS_BASIS);
   const { deals, debugInfo, stats } = await haalAlleDeals({ timeoutMs: 180000 });
-  for (const f of debugInfo) console.log(`  ${f.winkel.padEnd(13)} ${f.url.padEnd(10)} ${String(f.status ?? "").padEnd(4)} regels=${f.aantalRegels ?? "-"} deals=${f.deals} ${f.seconden}s${f.fout ? " FOUT: " + f.fout : ""}`);
+  for (const f of debugInfo) console.log(`  ${f.winkel.padEnd(13)} ${f.url.padEnd(10)} ${String(f.status ?? "").padEnd(4)} regels=${f.aantalRegels ?? "-"} deals=${f.deals} ${f.seconden}s${f.fout ? " FOUT: " + f.fout : ""}${f.url !== "ontbreekt" && !f.geslaagd ? " MISLUKT" : ""}`);
 
   if (deals.length === 0) {
     // Build laten mislukken: Netlify houdt dan de vorige, werkende versie online.
     console.error("Geen enkele deal uit de feeds. Build gestopt, de vorige versie blijft online.");
     process.exit(1);
   }
+
+  // Mislukte feeds krijgen geen nieuwe datum. Hun aanbiedingen komen uit de vorige build, met de oude tijd; na
+  // 48 uur krijgen ze een markering en na wegNaDagen verdwijnen ze.
+  const wegNa = PRIJSCONTROLE.actualiteit.wegNaDagen;
+  const mislukt = debugInfo.filter(f => f.url !== "ontbreekt" && !f.geslaagd).map(f => ({ slug: f.slug, naam: f.winkel }));
+  if (mislukt.length) {
+    const hersteld = await herstelWinkels(mislukt, STATUS_BASIS, nu, wegNa);
+    const alleenEan = new Set(FEEDS.filter(f => f.alleenEan).map(f => f.winkel));
+    for (const d of hersteld) { if (alleenEan.has(d.winkel)) d.alleenEan = true; deals.push(d); }
+    console.log(`Mislukte feeds: ${mislukt.map(w => w.naam).join(", ")}. Uit de vorige build teruggezet: ${hersteld.length} aanbiedingen (met hun oude tijd)`);
+  }
+  // Crawlprijzen die al wegNaDagen niet zijn gecontroleerd niet meer tonen
+  const teOud = d => d.bijgewerkt && (nu - Date.parse(d.bijgewerkt)) / UUR > wegNa * 24;
+  const aantalTeOud = deals.filter(teOud).length;
+  if (aantalTeOud) {
+    for (let i = deals.length - 1; i >= 0; i--) if (teOud(deals[i])) deals.splice(i, 1);
+    console.log(`Weggelaten omdat de prijs ouder is dan ${wegNa} dagen: ${aantalTeOud}`);
+  }
+  const status = maakStatus(debugInfo, vorige, nu);
+  const winkelTijd = Object.fromEntries(Object.entries(status.winkels).filter(([, w]) => w.laatsteSucces).map(([s, w]) => [s, w.laatsteSucces]));
+  zetVerzendregels(Object.keys(winkelTijd));
+  console.log(`Status: ${status.dagelijks ? "dagelijks bijgewerkt" : "niet aantoonbaar dagelijks"} (${status.builds.length} builds in de laatste dagen)`);
 
   // Groeperen per merk, en per merk hetzelfde product bij verschillende winkels koppelen
   const perMerk = new Map();
@@ -188,6 +264,14 @@ async function main() {
   }
   console.log(`Productkoppeling: ${deals.length} aanbiedingen → ${productenTotaal} producten, ${inMeerdereWinkels} bij meerdere winkels`);
 
+  // Prijscontrole (config/prijscontrole.json): verdachte van-prijzen weg, verdachte prijzen en kiloprijzen markeren.
+  // Elk geval in het buildlog en in data/prijscontrole.json.
+  const prijsLog = controleerPrijzen(deals);
+  const perSoort = {};
+  for (const l of prijsLog) perSoort[l.soort] = (perSoort[l.soort] || 0) + 1;
+  console.log(`Prijscontrole: ${prijsLog.length} gevallen afgevangen${prijsLog.length ? ` (${Object.entries(perSoort).map(([k, n]) => `${k}: ${n}`).join(", ")})` : ""}`);
+  for (const l of prijsLog) console.log(`  [${l.soort}] ${l.winkel}: ${l.naam} · ${euro(l.prijs)}${typeof l.prijsOud === "number" ? ` (van ${euro(l.prijsOud)})` : ""} · ${l.reden}`);
+
   // Amazon-producten uit amazon/producten.json: directe link bij bestaande producten, en producten die alleen
   // bij Amazon staan zonder prijs op de merkpagina (alleen in data/merk, niet in de tellingen of topdeals)
   const { extra: alleenAmazon, rapport: amazonRapport } = koppelAmazon(perMerk, AMAZON_TAG);
@@ -195,7 +279,8 @@ async function main() {
 
   fs.rmSync(DATA, { recursive: true, force: true });
   fs.mkdirSync(path.join(DATA, "merk"), { recursive: true });
-  const bijgewerkt = new Date().toISOString();
+  const bijgewerkt = status.bijgewerkt;
+  fs.writeFileSync(path.join(DATA, "status.json"), JSON.stringify(status, null, 1));
 
   const rang = slug => { const i = POPULARITEIT.indexOf(slug); return i === -1 ? 999 : i; };
   const merken = [...perMerk.entries()].map(([slug, lijst]) => ({
@@ -213,17 +298,17 @@ async function main() {
     // Amazon-productfoto's mogen alleen uit de Amazon-API komen: bij producten die alleen bij Amazon staan het merklogo
     const alle = [...lijst, ...(alleenAmazon.get(slug) || []).map(d => ({ ...d, afbeelding: logoPad(slug) || "" }))];
     fs.writeFileSync(path.join(DATA, "merk", `${slug}.json`),
-      JSON.stringify({ merk: slug, naam: MERK_NAMEN[slug] || lijst[0].merkNaam || slug, bijgewerkt, deals: alle.map(slim) }));
+      JSON.stringify({ merk: slug, naam: MERK_NAMEN[slug] || lijst[0].merkNaam || slug, bijgewerkt, winkels: winkelTijd, verzending: VERZENDREGELS, deals: alle.map(slim) }));
   }
   fs.writeFileSync(path.join(DATA, "merken.json"), JSON.stringify({ bijgewerkt, merken }));
 
   // Topdeals: hoogste korting, maximaal 2 per merk voor variatie
-  const perMerkTeller = {};
-  const topDeals = deals.filter(d => d.korting > 0 && d.afbeelding).filter(d => {
-    perMerkTeller[d.merk] = (perMerkTeller[d.merk] || 0) + 1;
-    return perMerkTeller[d.merk] <= 2;
-  }).slice(0, 8).map(slim);
+  // Hoogste kortingen: vaste regels zonder commissie of winkel, en alleen als het ook de laagste prijs is (lib/topdeals.js)
+  const topDeals = kiesTopDeals(deals, { nu, winkelTijden: winkelTijd, bijgewerkt, verzending: VERZENDREGELS }).map(slim);
+  console.log(`Hoogste kortingen: ${topDeals.map(d => `${d.winkelnaam} -${d.korting}%`).join(", ")}`);
   fs.writeFileSync(path.join(DATA, "top-deals.json"), JSON.stringify({ bijgewerkt, deals: topDeals }));
+
+  fs.writeFileSync(path.join(DATA, "prijscontrole.json"), JSON.stringify({ bijgewerkt, drempels: PRIJSCONTROLE, gevallen: prijsLog }, null, 1));
 
   const onbekend = Object.entries(stats.onbekend).sort((a, b) => b[1] - a[1]).slice(0, 100);
   fs.writeFileSync(path.join(DATA, "build-rapport.json"), JSON.stringify({ bijgewerkt, feeds: debugInfo, onbekendeMerken: onbekend, amazon: amazonRapport }, null, 1));
@@ -243,28 +328,66 @@ async function main() {
         `    <a href="/${m.slug}/">${esc(m.naam)} <span>${m.aantal}</span></a>`).join("\n")}\n  </div>`
     : "");
   index = vervangBlok(index, "TOPDEALS", topDeals.length
-    ? `  <section class="topdeals-sectie">\n  <p class="sectie-titel">Hoogste kortingen van vandaag</p>\n  <div class="topdeals-grid">\n${topDeals.map(dealKaart).join("\n")}\n  </div>\n  </section>`
+    ? `  <section class="topdeals-sectie">\n  <p class="sectie-titel">Hoogste kortingen volgens de winkels</p>\n  <p class="topdeals-uitleg">Korting ten opzichte van de van-prijs die de winkel zelf opgeeft. Alleen aanbiedingen die voor dat product ook de laagste prijs hebben, inclusief verzending voor zover bekend. Commissie bepaalt de volgorde niet. <a href="/zo-vergelijken-wij">Zo vergelijken wij</a></p>\n  <div class="topdeals-grid">\n${topDeals.map(dealKaart).join("\n")}\n  </div>\n  </section>`
     : "");
   index = vervangBlok(index, "OPTIES", opNaam.map(m => `        <option value="${m.slug}">${esc(m.naam)}</option>`).join("\n"));
   index = vervangBlok(index, "STATS", `    <div class="stat"><span class="stat-num">${productenTotaal.toLocaleString("nl-NL")}</span><span class="stat-label">Producten</span></div>
     <div class="stat"><span class="stat-num">${merken.length}</span><span class="stat-label">Merken</span></div>
     <div class="stat"><span class="stat-num">${winkels.length}</span><span class="stat-label">${winkels.length === 1 ? "Winkel" : "Winkels"}</span></div>`);
-  index = vervangBlok(index, "WINKELS", esc(winkels.join(" · ")));
   index = vervangBlok(index, "BLOG", UITGELICHT.map(blogTegel).join("\n"));
-  index = vervangBlok(index, "AMAZON", AMAZON_BLOK);
+  index = vervangBlok(index, "UPDATE", updateMelding(status, nu, ""));
   fs.writeFileSync(path.join(ROOT, "index.html"), index);
 
   let sub = fs.readFileSync(path.join(ROOT, "subpage.html"), "utf8");
-  const winkelSlugs = [...new Map(deals.map(d => [d.winkel, d.winkelnaam])).entries()];
+  // Op alfabet, zodat geen winkel vooraan staat omdat zijn feed eerder komt
+  const winkelSlugs = [...new Map(deals.map(d => [d.winkel, d.winkelnaam])).entries()].sort((a, b) => a[1].localeCompare(b[1], "nl"));
   sub = vervangBlok(sub, "WINKELFILTER", winkelSlugs.map(([slug, naam]) =>
     `      <button class="fbtn" data-winkel="${slug}">${esc(naam)}</button>`).join("\n"));
   sub = vervangBlok(sub, "OPTIES", opNaam.map(m => `          <option value="${m.slug}">${esc(m.naam)}</option>`).join("\n"));
-  sub = vervangBlok(sub, "AMAZON", AMAZON_BLOK);
+  sub = vervangBlok(sub, "UPDATE", updateMelding(status, nu, "header-badge"));
   fs.writeFileSync(path.join(ROOT, "subpage.html"), sub);
 
   const productPagina = path.join(ROOT, "product.html");
-  fs.writeFileSync(productPagina, vervangBlok(fs.readFileSync(productPagina, "utf8"), "AMAZON", AMAZON_BLOK));
+  let prod = vervangBlok(fs.readFileSync(productPagina, "utf8"), "UPDATE", updateMelding(status, nu, "header-badge"));
+  fs.writeFileSync(productPagina, prod);
   console.log(AMAZON_TAG ? `Amazon: zoeklinks aan met tag ${AMAZON_TAG}` : "Amazon: uit (geen AMAZON_TAG)");
+
+  // ── Centrale winkellijst, footer en uitlegpagina's ──
+  // Eén lijst: de winkels waarvan nu prijzen op de site staan (geslaagde feeds, en mislukte feeds waarvan de
+  // prijzen uit de vorige build nog getoond worden)
+  const opSite = winkelSlugs.map(([slug, naam]) => {
+    const feed = FEEDS.find(f => f.winkel === slug) || {};
+    const w = status.winkels[slug] || {};
+    const bron = `${feed.type === "bestand" ? "productpagina's" : "productfeed"}${w.laatsteSucces ? ` · bijgewerkt ${Vergelijk.datumTijd(w.laatsteSucces)}` : ""}${w.status === "mislukt" ? " · laatste poging mislukt" : ""}`;
+    return { slug, naam, bron };
+  });
+  const footer = Paginas.footerHtml({ winkels: opSite.map(w => w.naam), eigenaar: EIGENAAR, amazonBlok: AMAZON_BLOK });
+  const htmlBestanden = ["index.html", "subpage.html", "product.html", "over-ons.html", "blog.html", "zo-vergelijken-wij.html",
+    ...fs.readdirSync(path.join(ROOT, "blog")).filter(f => f.endsWith(".html")).map(f => `blog/${f}`)];
+  for (const f of htmlBestanden) {
+    const pad = path.join(ROOT, f);
+    let html = vervangBlok(fs.readFileSync(pad, "utf8"), "FOOTER", footer);
+    if (f === "over-ons.html") {
+      html = vervangBlok(html, "WINKELTEGELS", Paginas.winkelTegels(opSite, false));
+      html = vervangBlok(html, "EIGENAAR", Paginas.eigenaarBlok(EIGENAAR));
+    }
+    if (f === "zo-vergelijken-wij.html") {
+      html = vervangBlok(html, "WINKELLIJST", Paginas.winkelTegels(opSite, true));
+      html = vervangBlok(html, "UPDATE", updateMelding(status, nu, ""));
+      html = vervangBlok(html, "VERZENDTABEL", Paginas.verzendTabel(VERZENDING, opSite.map(w => w.slug)));
+      html = vervangBlok(html, "DREMPELS", Paginas.drempelLijst(PRIJSCONTROLE));
+    }
+    fs.writeFileSync(pad, html);
+  }
+
+  // Zolang er ergens TODO staat (vestigingsadres of btw-nummer), gaat de site niet live. Op Netlify is
+  // CONTEXT=production bij de echte site: dan stopt de build en blijft de vorige versie online.
+  const metTodo = Paginas.vindTodo(htmlBestanden, f => fs.readFileSync(path.join(ROOT, f), "utf8"));
+  if (metTodo.length) {
+    const melding = `TODO op ${metTodo.length} pagina's (${metTodo.slice(0, 5).join(", ")}${metTodo.length > 5 ? ", …" : ""}). Vul config/eigenaar.json aan.`;
+    if (process.env.CONTEXT === "production") { console.error(`Livegang geblokkeerd: ${melding}`); process.exit(1); }
+    console.warn(`Let op: ${melding} Een productiebuild stopt hierop.`);
+  }
 
   console.log(`Klaar: ${deals.length} aanbiedingen, ${merken.length} merken, ${winkels.length} winkels in ${((Date.now() - t0) / 1000).toFixed(1)}s`);
   if (onbekend.length) console.log("Meest voorkomende onbekende merken:", onbekend.slice(0, 15).map(([k, n]) => `${k} (${n})`).join(", "));

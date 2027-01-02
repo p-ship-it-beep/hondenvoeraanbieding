@@ -1,0 +1,29 @@
+{
+  "_uitleg": "Drempels voor de prijscontrole in lib/prijscontrole.js. Een verdachte van-prijs wordt weggelaten (dan geen korting). Een verdachte huidige prijs blijft zichtbaar met een waarschuwing, maar telt niet mee voor 'Beste prijs' en de uitgelichte aanbiedingen. Elk afgevangen geval staat in data/prijscontrole.json en in het buildlog.",
+  "huidigePrijs": {
+    "min": 0.5,
+    "max": 500,
+    "_minTovAndereWinkels": "Verdacht als de prijs lager is dan deze fractie van de mediaan bij de andere winkels voor hetzelfde product en gewicht.",
+    "minTovAndereWinkels": 0.5
+  },
+  "kiloprijs": {
+    "_uitleg": "Vergelijking met de mediane kiloprijs van hetzelfde merk en dezelfde soort (droogvoer, natvoer of snacks), alleen als er minstens minAantal producten met een gewicht zijn. Merken verkopen goedkope grootverpakkingen en dure snacks, dus de marges zijn ruim. Lager dan minTovMediaan: de prijs is verdacht. Hoger dan maxTovMediaan: dan klopt meestal het gewicht in de naam niet; we tonen geen kiloprijs en het aanbod telt niet mee voor 'Beste prijs'.",
+    "minAantal": 8,
+    "minTovMediaan": 0.1,
+    "maxTovMediaan": 10
+  },
+  "vanPrijs": {
+    "_maxKortingPct": "Een hogere korting geloven we niet zonder meer.",
+    "maxKortingPct": 75,
+    "_maxTovAndereWinkels": "Verdacht als de van-prijs hoger is dan deze factor maal de hoogste huidige prijs bij een andere winkel voor hetzelfde product en gewicht.",
+    "maxTovAndereWinkels": 1.5,
+    "_maxKiloprijsTovMediaan": "Verdacht als de kiloprijs van de van-prijs hoger is dan deze factor maal de mediane kiloprijs van hetzelfde merk en dezelfde soort, terwijl de kiloprijs van de huidige prijs daar wel onder blijft. Zijn ze allebei hoog, dan ligt het aan het gewicht en niet aan de van-prijs.",
+    "maxKiloprijsTovMediaan": 4
+  },
+  "actualiteit": {
+    "_maxLeeftijdUur": "Prijzen die langer geleden zijn opgehaald krijgen een markering en tellen niet mee voor 'Beste prijs'. De browser rekent dit opnieuw uit, zodat het ook klopt als er een tijd geen nieuwe build is geweest.",
+    "maxLeeftijdUur": 48,
+    "_wegNaDagen": "Prijzen die zo lang niet zijn bijgewerkt (crawler of een mislukte feed) tonen we helemaal niet meer.",
+    "wegNaDagen": 7
+  }
+}

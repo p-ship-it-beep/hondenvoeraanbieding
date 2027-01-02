@@ -1,0 +1,102 @@
+{
+  "_uitleg": "Verzendkosten per winkel voor een bestelling van alleen dat ene product, bezorgd in Nederland (niet op de Waddeneilanden). Bron: de officiële verzendpagina van de winkel. schijven: vanaf welk orderbedrag (inclusief btw, zonder verzendkosten) welk tarief geldt. gratisVanaf: vanaf dit bedrag gratis ('boven €29,00' staat hier als 29.01). Onder de eerste schijf, boven maxGram of onder minBestelwaarde zijn de verzendkosten onbekend of kan het product niet los besteld worden: dan geen totaalprijs en geen 'Beste prijs inclusief verzending'. maximaal: de pagina noemt alleen een bovengrens. Controleer de tarieven regelmatig en pas 'gecontroleerd' aan. De feeds hebben soms een eigen verzendveld, maar dat klopt niet altijd (Petgamma geeft de tarieven van Plein.nl), dus we gebruiken de verzendpagina.",
+  "winkels": {
+    "zooplus": {
+      "naam": "Zooplus",
+      "bron": "https://www.zooplus.nl/info/about/shippingcosts",
+      "gecontroleerd": "2027-01-02",
+      "tarief": "€4,99 bij €9,00 tot €19,00; €2,99 bij €19,00 tot en met €29,00",
+      "schijven": [{ "vanaf": 9.00, "kosten": 4.99 }, { "vanaf": 19.00, "kosten": 2.99 }],
+      "gratisVanaf": 29.01,
+      "gratisTekst": "gratis boven €29,00",
+      "maxGram": 31000,
+      "uitzonderingen": [
+        "De tabel op de verzendpagina begint bij €9,00. Onder dat bedrag noemen we de verzendkosten onbekend.",
+        "Een pakket weegt maximaal 31 kg. Daarboven kan per extra pakket €2,99 bijkomen. Producten zwaarder dan 31 kg krijgen daarom 'verzendkosten onbekend'."
+      ]
+    },
+    "brekz": {
+      "naam": "Brekz",
+      "bron": "https://www.brekz.nl/verzenden-en-retourneren",
+      "gecontroleerd": "2027-01-02",
+      "tarief": "€4,99 onder €39,90",
+      "schijven": [{ "vanaf": 15.00, "kosten": 4.99 }],
+      "gratisVanaf": 39.90,
+      "gratisTekst": "gratis vanaf €39,90",
+      "minBestelwaarde": 15.00,
+      "uitzonderingen": [
+        "Minimaal bestelbedrag €15,00.",
+        "Waddeneilanden en Marken: €8,00 toeslag (niet meegerekend)."
+      ]
+    },
+    "medpets": {
+      "naam": "Medpets",
+      "bron": "https://www.medpets.nl/klantenservice/verzending-bezorging?option=verzendkosten",
+      "gecontroleerd": "2027-01-02",
+      "tarief": "€4,95 onder €69,00",
+      "schijven": [{ "vanaf": 14.95, "kosten": 4.95 }],
+      "gratisVanaf": 69.00,
+      "gratisTekst": "gratis vanaf €69,00",
+      "minBestelwaarde": 14.95,
+      "uitzonderingen": ["Minimaal bestelbedrag €14,95 zonder verzendkosten."]
+    },
+    "petgamma": {
+      "naam": "Petgamma",
+      "bron": "https://www.petgamma.nl/nl/customer-service/verzendkosten/",
+      "gecontroleerd": "2027-01-02",
+      "tarief": "€7,95 onder €15,00; €4,95 bij €15,00 tot €50,00",
+      "schijven": [{ "vanaf": 0, "kosten": 7.95 }, { "vanaf": 15.00, "kosten": 4.95 }],
+      "gratisVanaf": 50.00,
+      "gratisTekst": "gratis vanaf €50,00",
+      "minBestelwaarde": 15.00,
+      "uitzonderingen": [
+        "De bezorgpagina noemt een minimaal bestelbedrag van €15,00, de verzendpagina een tarief onder €15,00. Onder €15,00 rekenen we daarom geen totaal uit.",
+        "Het verzendveld in de Petgamma-feed (€3,90, gratis vanaf €35) komt niet overeen met de verzendpagina en gebruiken we niet."
+      ]
+    },
+    "plein": {
+      "naam": "Plein.nl",
+      "bron": "https://www.plein.nl/klantenservice/verzendkosten/",
+      "gecontroleerd": "2027-01-02",
+      "tarief": "€6,95 onder €15,00; €3,90 bij €15,00 tot €35,00",
+      "schijven": [{ "vanaf": 0, "kosten": 6.95 }, { "vanaf": 15.00, "kosten": 3.90 }],
+      "gratisVanaf": 35.00,
+      "gratisTekst": "gratis vanaf €35,00",
+      "uitzonderingen": ["Een locatietoeslag geldt alleen als een bestelling uit twee magazijnen komt. Bij één product is dat niet zo."]
+    },
+    "dierenwinkelxl": {
+      "naam": "DierenwinkelXL",
+      "bron": "https://dierenwinkelxl.nl/klantenservice/bestellen-en-bezorging/",
+      "gecontroleerd": "2027-01-02",
+      "tarief": "€6,95 verzend- en administratiekosten onder €15,00; €4,95 bij €15,00 tot €39,00",
+      "schijven": [{ "vanaf": 0, "kosten": 6.95 }, { "vanaf": 15.00, "kosten": 4.95 }],
+      "gratisVanaf": 39.00,
+      "gratisTekst": "gratis vanaf €39,00",
+      "uitzonderingen": []
+    },
+    "huisdierenbazaar": {
+      "naam": "Huisdierenbazaar",
+      "bron": "https://huisdierenbazaar.nl/klantenservice",
+      "gecontroleerd": "2027-01-02",
+      "tarief": "maximaal €3,95",
+      "schijven": [{ "vanaf": 0, "kosten": 3.95 }],
+      "maximaal": true,
+      "gratisVanaf": 49.01,
+      "gratisTekst": "gratis boven €49,00",
+      "uitzonderingen": [
+        "De klantenservicepagina noemt alleen een bovengrens: maximaal €3,95. Het totaal is dus een bovengrens.",
+        "Sommige producten worden altijd gratis verzonden, maar welke staat er niet bij. Daar rekenen we toch €3,95."
+      ]
+    },
+    "joybuy": {
+      "naam": "Joybuy",
+      "bron": "https://www.joybuy.nl/help/shipping-fees",
+      "gecontroleerd": "2027-01-02",
+      "tarief": "€3,99 onder €29,00",
+      "schijven": [{ "vanaf": 0, "kosten": 3.99 }],
+      "gratisVanaf": 29.00,
+      "gratisTekst": "gratis vanaf €29,00",
+      "uitzonderingen": ["Geldt voor producten die Joybuy zelf verkoopt en verstuurt. Bij andere verkopers op Joybuy kan het anders zijn."]
+    }
+  }
+}
