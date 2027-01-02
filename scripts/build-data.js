@@ -20,6 +20,7 @@ const { controleerPrijzen, STANDAARD: PRIJSCONTROLE } = require("../lib/prijscon
 const { maakStatus, vorigeStatus, herstelWinkels } = require("../lib/status");
 const Vergelijk = require("../js/vergelijk");
 const VERZENDING = require("../config/verzending.json");
+const { kiesTopDeals } = require("../lib/topdeals");
 
 // De vorige stand (data/status.json) en bij een mislukte feed de vorige aanbiedingen komen van de live site.
 // STATUS_BASIS="" zet dat uit.
@@ -228,7 +229,6 @@ async function main() {
   }
   const status = maakStatus(debugInfo, vorige, nu);
   const winkelTijd = Object.fromEntries(Object.entries(status.winkels).filter(([, w]) => w.laatsteSucces).map(([s, w]) => [s, w.laatsteSucces]));
-  const tijdVan = d => d.bijgewerkt || winkelTijd[d.winkel] || null;
   zetVerzendregels(Object.keys(winkelTijd));
   console.log(`Status: ${status.dagelijks ? "dagelijks bijgewerkt" : "niet aantoonbaar dagelijks"} (${status.builds.length} builds in de laatste dagen)`);
 
@@ -296,11 +296,9 @@ async function main() {
   fs.writeFileSync(path.join(DATA, "merken.json"), JSON.stringify({ bijgewerkt, merken }));
 
   // Topdeals: hoogste korting, maximaal 2 per merk voor variatie
-  const perMerkTeller = {};
-  const topDeals = deals.filter(d => d.korting > 0 && d.afbeelding && !d.prijsVerdacht && !Vergelijk.isOud(tijdVan(d), nu)).filter(d => {
-    perMerkTeller[d.merk] = (perMerkTeller[d.merk] || 0) + 1;
-    return perMerkTeller[d.merk] <= 2;
-  }).slice(0, 8).map(slim);
+  // Hoogste kortingen: vaste regels zonder commissie of winkel, en alleen als het ook de laagste prijs is (lib/topdeals.js)
+  const topDeals = kiesTopDeals(deals, { nu, winkelTijden: winkelTijd, bijgewerkt, verzending: VERZENDREGELS }).map(slim);
+  console.log(`Hoogste kortingen: ${topDeals.map(d => `${d.winkelnaam} -${d.korting}%`).join(", ")}`);
   fs.writeFileSync(path.join(DATA, "top-deals.json"), JSON.stringify({ bijgewerkt, deals: topDeals }));
 
   fs.writeFileSync(path.join(DATA, "prijscontrole.json"), JSON.stringify({ bijgewerkt, drempels: PRIJSCONTROLE, gevallen: prijsLog }, null, 1));
@@ -323,7 +321,7 @@ async function main() {
         `    <a href="/${m.slug}/">${esc(m.naam)} <span>${m.aantal}</span></a>`).join("\n")}\n  </div>`
     : "");
   index = vervangBlok(index, "TOPDEALS", topDeals.length
-    ? `  <section class="topdeals-sectie">\n  <p class="sectie-titel">Hoogste kortingen van vandaag</p>\n  <div class="topdeals-grid">\n${topDeals.map(dealKaart).join("\n")}\n  </div>\n  </section>`
+    ? `  <section class="topdeals-sectie">\n  <p class="sectie-titel">Hoogste kortingen volgens de winkels</p>\n  <p class="topdeals-uitleg">Korting ten opzichte van de van-prijs die de winkel zelf opgeeft. Alleen aanbiedingen die voor dat product ook de laagste prijs hebben, inclusief verzending voor zover bekend. Commissie bepaalt de volgorde niet.</p>\n  <div class="topdeals-grid">\n${topDeals.map(dealKaart).join("\n")}\n  </div>\n  </section>`
     : "");
   index = vervangBlok(index, "OPTIES", opNaam.map(m => `        <option value="${m.slug}">${esc(m.naam)}</option>`).join("\n"));
   index = vervangBlok(index, "STATS", `    <div class="stat"><span class="stat-num">${productenTotaal.toLocaleString("nl-NL")}</span><span class="stat-label">Producten</span></div>

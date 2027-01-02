@@ -271,7 +271,7 @@
     <option value="kiloprijs">Kiloprijs: laag → hoog</option>
   </select>
 </div>
-<p class="prijs-uitleg">Alle prijzen zijn inclusief btw. Het grote bedrag is inclusief verzendkosten bij een bestelling van alleen dat product, voor zover we die kennen. De kiloprijs is berekend op de productprijs, zonder verzendkosten.</p>
+<p class="prijs-uitleg">Alle prijzen zijn inclusief btw. Het grote bedrag is inclusief verzendkosten bij een bestelling van alleen dat product, voor zover we die kennen. De kiloprijs is berekend op de productprijs, zonder verzendkosten. Commissie bepaalt de volgorde niet: je kiest hierboven zelf hoe je sorteert.</p>
 
 <div class="deals-wrap">
   <div class="deals-grid" id="grid"></div>
@@ -280,7 +280,7 @@
     <a href="/" style="color:var(--groen-mid);font-weight:600">← Terug naar alle merken</a></p>
   </div>
   <a class="amazon-balk" id="amazon-balk" data-winkel="Amazon" hidden target="_blank" rel="noopener sponsored nofollow">
-    <span class="amazon-balk-tekst"><strong id="amazon-balk-titel">Ook kijken op Amazon.nl?</strong><span>De prijs en levertijd zie je bij Amazon.</span></span>
+    <span class="amazon-balk-tekst"><strong id="amazon-balk-titel">Ook kijken op Amazon.nl?</strong><span>Niet in de prijsvergelijking: we hebben geen prijzen van Amazon. De prijs en levertijd zie je daar.</span></span>
     <span class="amazon-balk-knop">Zoek op Amazon →</span>
   </a>
 </div>
@@ -524,7 +524,7 @@
         <div class="card-body">
           <p class="card-merk">${esc(p.merkNaam||p.merk)}</p>
           <p class="card-naam">${esc(p.naam)}</p>
-          <p class="amazon-kaart-prijs">De prijs zie je bij Amazon.nl</p>
+          <p class="amazon-kaart-prijs">Niet in de prijsvergelijking. De prijs zie je bij Amazon.nl</p>
           <span class="deal-btn deal-btn-licht">Bekijk op Amazon</span>
         </div>
         <div class="card-footer"><span class="geldig-tot">Alleen bij Amazon.nl</span></div>
@@ -548,11 +548,13 @@
       // Producten zonder prijs (alleen bij Amazon) altijd achteraan
       if (a.alleenAmazon !== b.alleenAmazon) return a.alleenAmazon ? 1 : -1;
       if (a.alleenAmazon) return a.naam.localeCompare(b.naam, 'nl');
+      // Bij een gelijke waarde beslist de productnaam (alfabet), nooit de volgorde van de feeds of de winkel
+      const opNaam = a.naam.localeCompare(b.naam, 'nl');
       // Meeste winkels: producten met de meeste prijzen om te vergelijken bovenaan, daarbinnen prijs hoog → laag
-      if (sortering==='winkels') return aantalWinkels(b) - aantalWinkels(a) || b.bestePrijs - a.bestePrijs;
-      if (sortering==='prijs-laag') return a.bestePrijs - b.bestePrijs;
-      if (sortering==='kiloprijs')  return a.kiloprijs - b.kiloprijs;
-      return b.bestePrijs - a.bestePrijs;
+      if (sortering==='winkels') return aantalWinkels(b) - aantalWinkels(a) || b.bestePrijs - a.bestePrijs || opNaam;
+      if (sortering==='prijs-laag') return a.bestePrijs - b.bestePrijs || opNaam;
+      if (sortering==='kiloprijs')  return (a.kiloprijs - b.kiloprijs) || opNaam;
+      return b.bestePrijs - a.bestePrijs || opNaam;
     });
 
     const MAX    = 30;

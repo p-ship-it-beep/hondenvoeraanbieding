@@ -97,6 +97,7 @@
     @media(max-width:520px){.verg-rij{flex-wrap:wrap;gap:10px}.verg-btn{width:100%;justify-content:center}}
     /* Amazon: alleen een zoeklink, zonder prijs (prijzen mogen alleen uit de Amazon-API komen) */
     .verg-rij.amazon-rij{border-style:dashed;background:transparent}
+    .niet-vergeleken-kop{font-size:14px;font-weight:800;color:var(--grijs);margin:22px 0 10px}
     .verg-rij.amazon-rij .verg-positie{font-size:18px}
     .verg-btn.verg-btn-licht{background:var(--wit);color:var(--groen);border:2px solid var(--groen)}
     .verg-rij.amazon-rij:hover .verg-btn-licht{background:var(--groen-pale)}
@@ -356,12 +357,21 @@
             <span class="verg-btn">Bekijk →</span>
           </a>`;
         }).join('')}
+        <p class="verg-uitleg">
+          Commissie bepaalt de volgorde niet. We sorteren op prijs inclusief verzending, voor zover bekend.
+          Alle prijzen zijn inclusief btw. Het grote bedrag is het totaal: de productprijs plus de verzendkosten bij een
+          bestelling van alleen dit product, bezorgd in Nederland (niet op de Waddeneilanden).
+          Verzendkosten volgens de verzendpagina van elke winkel${uitslag.verzendDatum ? `, gecontroleerd op ${Vergelijk.datumTijd(uitslag.verzendDatum + 'T12:00:00Z').replace(/,.*$/, '')}` : ''}.
+          Kennen we de verzendkosten niet, dan staat er "verzendkosten onbekend" en telt die winkel niet mee voor de beste prijs.
+          De kiloprijs is berekend op de productprijs, zonder verzendkosten. De prijs in de winkel is leidend.
+        </p>
+        ${AMAZON_TAG ? '<p class="niet-vergeleken-kop">Niet in de prijsvergelijking</p>' : ''}
         ${AMAZON_TAG && ref.amazon ? `
           <a class="verg-rij amazon-rij" href="${escAttr(ref.amazon)}" data-winkel="Amazon" target="_blank" rel="noopener sponsored nofollow">
             <span class="verg-positie">🛒</span>
             <div class="verg-winkel-info">
               <p class="verg-winkel-naam">Amazon.nl</p>
-              <p class="verg-winkel-sub">Dit product is ook bij Amazon te koop. De prijs en levertijd zie je daar.</p>
+              <p class="verg-winkel-sub">Dit product is ook bij Amazon te koop. We hebben geen prijzen van Amazon, dus Amazon staat niet in de vergelijking. De prijs en levertijd zie je daar.</p>
             </div>
             <span class="verg-btn verg-btn-licht">Bekijk op Amazon →</span>
           </a>` : AMAZON_TAG ? `
@@ -369,17 +379,10 @@
             <span class="verg-positie">🔎</span>
             <div class="verg-winkel-info">
               <p class="verg-winkel-naam">Ook bij Amazon.nl</p>
-              <p class="verg-winkel-sub">Zoek dit product op Amazon. De prijs en levertijd zie je daar.</p>
+              <p class="verg-winkel-sub">Een zoeklink, geen aanbieding uit de vergelijking: we hebben geen prijzen van Amazon. De prijs en levertijd zie je daar.</p>
             </div>
             <span class="verg-btn verg-btn-licht">Zoek op Amazon →</span>
           </a>` : ''}
-        <p class="verg-uitleg">
-          Alle prijzen zijn inclusief btw. Het grote bedrag is het totaal: de productprijs plus de verzendkosten bij een
-          bestelling van alleen dit product, bezorgd in Nederland (niet op de Waddeneilanden). De volgorde is op dit totaal.
-          Verzendkosten volgens de verzendpagina van elke winkel${uitslag.verzendDatum ? `, gecontroleerd op ${Vergelijk.datumTijd(uitslag.verzendDatum + 'T12:00:00Z').replace(/,.*$/, '')}` : ''}.
-          Kennen we de verzendkosten niet, dan staat er "verzendkosten onbekend" en telt die winkel niet mee voor de beste prijs.
-          De kiloprijs is berekend op de productprijs, zonder verzendkosten. De prijs in de winkel is leidend.
-        </p>
       </div>
 
       <div class="terug-link">
