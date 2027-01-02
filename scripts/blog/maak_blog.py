@@ -61,7 +61,8 @@ CSS = """    :root{--groen:#2d5a27;--groen-mid:#4a7c3f;--groen-licht:#7ab369;--g
     @media(max-width:480px){.logo-paw{font-size:20px}.logo-hondenvoer,.logo-deal{font-size:16px}.logo-nl{display:none}header nav{white-space:nowrap}header nav a{padding:6px 8px;margin-left:0;font-size:13px}.artikel-wrap th,.artikel-wrap td{padding:8px;font-size:14px}}
     footer{background:var(--groen);color:rgba(255,255,255,.7);text-align:center;padding:28px 20px;font-size:13px;line-height:1.8}
     footer nav{display:flex;justify-content:center;gap:20px;margin-top:10px;flex-wrap:wrap}
-    footer nav a{color:rgba(255,255,255,.75);text-decoration:none}"""
+    footer nav a{color:rgba(255,255,255,.75);text-decoration:none}
+    @media(max-width:560px){header nav .nav-home{display:none}.header-inner{flex-wrap:wrap;height:auto;padding:10px 0;row-gap:6px}header nav{gap:4px}header nav a{padding:6px 10px;font-size:13px}}"""
 
 TRADETRACKER = """<!-- Begin TradeTracker SuperTag Code -->
 <script type="text/javascript">
@@ -118,7 +119,7 @@ def render(a):
 <header>
   <div class="header-inner">
     <a class="logo" href="/"><span class="logo-paw">🐾</span><span style="display:flex;align-items:baseline"><span class="logo-hondenvoer">Hondenvoer</span><span style="color:var(--groen-licht);font-weight:900">.</span><span class="logo-deal">Deal</span><span class="logo-nl">.nl</span></span></a>
-    <nav><a href="/">Home</a><a href="/blog.html">Blog</a><a href="/over-ons.html">Over ons</a></nav>
+    <nav><a href="/" class="nav-home">Home</a><a href="/blog.html">Blog</a><a href="/over-ons.html">Over ons</a><a href="/zo-vergelijken-wij">Zo vergelijken wij</a></nav>
   </div>
 </header>
 
@@ -143,9 +144,9 @@ def render(a):
 </article>
 
 <footer>
-  <p><strong style="color:#fff">HondenvoerDeal.nl</strong> · Dagelijks de beste hondenvoer aanbiedingen</p>
-  <nav><a href="/">🏠 Home</a><a href="/blog.html">📝 Blog</a><a href="/over-ons.html">ℹ️ Over ons</a></nav>
-  <p style="margin-top:10px;font-size:11px">Affiliate links: bij aankoop ontvangen wij een commissie, zonder extra kosten voor jou.</p>
+<!--FOOTER:START-->
+<!-- De build (scripts/build-data.js, lib/paginas.js) vult hier de centrale footer in -->
+<!--FOOTER:END-->
 </footer>
 {TRADETRACKER}
 </body>

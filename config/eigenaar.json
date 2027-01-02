@@ -1,0 +1,8 @@
+{
+  "_uitleg": "Gegevens van de eigenaar voor de footer en Over ons (art. 3:15d lid 1 BW). Vul vestigingsadres en btwId alleen in met gegevens van de eigenaar zelf. btwId is het btw-identificatienummer: NL, 9 cijfers, B, 2 cijfers. Gebruik nooit het omzetbelastingnummer, want dat bevat bij een eenmanszaak het BSN. Zolang hier TODO staat, stopt een productiebuild op Netlify (CONTEXT=production): dan blijft de vorige versie online.",
+  "naam": "StudioPSJ",
+  "kvk": "71984755",
+  "email": "info@hondenvoerdeal.nl",
+  "vestigingsadres": "TODO vestigingsadres",
+  "btwId": "TODO btw-id"
+}

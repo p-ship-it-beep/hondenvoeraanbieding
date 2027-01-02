@@ -6,13 +6,13 @@
   <link rel="preload" as="image" href="/img/hero-honden-1280.webp" type="image/webp" fetchpriority="high"
         imagesrcset="/img/hero-honden-800.webp 800w, /img/hero-honden-1280.webp 1280w, /img/hero-honden-1672.webp 1672w" imagesizes="100vw"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HondenvoerDeal.nl | Beste hondenvoer aanbiedingen per merk</title>
-  <meta name="description" content="Vergelijk de beste hondenvoer aanbiedingen van grote dierenwinkels. Kies je merk en vind direct de scherpste kortingen op Royal Canin, Hill's, Purina en meer." />
+  <title>HondenvoerDeal.nl | Prijzen van hondenvoer vergelijken per merk</title>
+  <meta name="description" content="Vergelijk prijzen van hondenvoer bij een selectie van Nederlandse webwinkels, inclusief verzendkosten. Kies je merk: Royal Canin, Hill's, Purina en meer." />
   <link rel="canonical" href="https://hondenvoerdeal.nl/" />
   <meta property="og:type"        content="website" />
   <meta property="og:url"         content="https://hondenvoerdeal.nl/" />
-  <meta property="og:title"       content="HondenvoerDeal.nl | Beste hondenvoer aanbiedingen per merk" />
-  <meta property="og:description" content="Kies je merk en vergelijk dagelijks de prijzen en aanbiedingen van grote online dierenwinkels." />
+  <meta property="og:title"       content="HondenvoerDeal.nl | Prijzen van hondenvoer vergelijken per merk" />
+  <meta property="og:description" content="Kies je merk en vergelijk de prijzen van hondenvoer bij een selectie van Nederlandse webwinkels." />
   <meta property="og:image"       content="https://hondenvoerdeal.nl/og-image.png" />
   <meta property="og:locale"      content="nl_NL" />
   <meta property="og:site_name"   content="HondenvoerDeal.nl" />
@@ -21,8 +21,8 @@
   {
     "@context":"https://schema.org","@type":"WebSite",
     "name":"HondenvoerDeal.nl","url":"https://hondenvoerdeal.nl/",
-    "description":"Vergelijk de beste hondenvoer aanbiedingen per merk.",
-    "publisher":{"@type":"Organization","name":"HondenvoerDeal.nl","url":"https://hondenvoerdeal.nl/"}
+    "description":"Vergelijk prijzen van hondenvoer per merk.",
+    "publisher":{"@type":"Organization","name":"StudioPSJ","url":"https://hondenvoerdeal.nl/"}
   }
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -133,6 +133,7 @@
     /* TOP DEALS */
     .topdeals-sectie{max-width:1100px;margin:56px auto 0;padding:0 20px}
     .topdeals-uitleg{font-size:13px;color:var(--grijs);margin:-8px 0 16px;line-height:1.5}
+    .topdeals-uitleg a{color:var(--groen-mid);font-weight:700}
     .topdeals-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
     .top-deal{position:relative;background:var(--wit);border:1px solid var(--rand);border-radius:16px;padding:14px;text-decoration:none;display:flex;flex-direction:column;gap:4px;transition:transform .18s,box-shadow .18s}
     .top-deal:hover{transform:translateY(-3px);box-shadow:var(--schaduw)}
@@ -182,6 +183,7 @@
       <a href="#merken">Merken</a>
       <a href="/blog.html">Blog</a>
       <a href="/over-ons.html">Over ons</a>
+      <a href="/zo-vergelijken-wij">Zo vergelijken wij</a>
     </nav>
   </div>
 </header>
@@ -194,7 +196,7 @@
        alt="Vrolijke honden rennen samen over een grasveld in de zon">
   <div class="hero-inhoud">
     <h1>Kies je merk,<br>vind de <em>beste prijs</em></h1>
-    <p>Wij vergelijken elke dag de prijzen van online dierenwinkels. Kies je hondenvoermerk en zie direct waar je het voordeligst koopt.</p>
+    <p>We vergelijken de prijzen van hondenvoer bij een selectie van Nederlandse webwinkels. Kies je merk en zie waar een product op dit moment voordelig is.</p>
     <div class="kiezer">
       <label class="sr-only" for="merkSelect">Kies een merk</label>
       <select class="kiezer-select" id="merkSelect">
@@ -240,22 +242,25 @@
 <!--TOPDEALS:END-->
 
 <section class="info-sectie">
-  <h2>Elke dag de scherpste prijs voor hondenvoer</h2>
-  <p>HondenvoerDeal.nl haalt elke dag de actuele prijzen op bij online dierenwinkels. Kies jouw merk, of het nu Royal Canin, Hill's, Purina of een ander merk is, en zie in één oogopslag waar je het voordeligst koopt.</p>
-  <p>Filter daarna op soort (droogvoer, natvoer of snacks) en levensfase (puppy, adult of senior) om precies het voer te vinden dat bij jouw hond past.</p>
+  <h2>Prijzen van hondenvoer vergelijken</h2>
+  <p>HondenvoerDeal.nl haalt de prijzen op uit de productfeeds van een selectie van Nederlandse webwinkels. Bij elke prijs staat wanneer die is bijgewerkt, en het totaal is inclusief verzendkosten voor zover bekend. Hoe dat werkt, lees je op <a href="/zo-vergelijken-wij" style="font-weight:700">Zo vergelijken wij</a>. Kies jouw merk, of het nu Royal Canin, Hill's, Purina of een ander merk is, en zie welke van deze winkels een product op dit moment het voordeligst aanbiedt.</p>
+  <p>Filter daarna op soort (droogvoer, natvoer of snacks) en levensfase (puppy, adult of senior) om sneller het voer te vinden dat je zoekt.</p>
 </section>
 
 <footer>
-  <p><strong style="color:#fff">HondenvoerDeal.nl</strong> · Elke dag de beste prijzen voor hondenvoer</p>
-  <p>Wij vergelijken <!--WINKELS:START-->online dierenwinkels<!--WINKELS:END--></p>
-  <nav>
-    <a href="/">Home</a>
-    <a href="/blog.html">Blog</a>
-    <a href="/over-ons.html">Over ons</a>
+<!--FOOTER:START-->
+  <p><strong style="color:#fff">HondenvoerDeal.nl</strong> · Prijzen van hondenvoer vergelijken</p>
+  <p>We vergelijken een selectie van webwinkels, niet de hele markt: Brekz · DierenwinkelXL · Huisdierenbazaar · Joybuy · Medpets · Petgamma · Plein.nl · Zooplus</p>
+  <nav style="margin-top:14px;display:flex;justify-content:center;gap:20px;flex-wrap:wrap">
+    <a href="/" style="color:rgba(255,255,255,.8);text-decoration:none">Home</a>
+    <a href="/blog.html" style="color:rgba(255,255,255,.8);text-decoration:none">Blog</a>
+    <a href="/over-ons.html" style="color:rgba(255,255,255,.8);text-decoration:none">Over ons</a>
+    <a href="/zo-vergelijken-wij" style="color:rgba(255,255,255,.8);text-decoration:none">Zo vergelijken wij</a>
   </nav>
-  <p style="margin-top:10px;font-size:11px">Deze site bevat affiliate links. Bij aankoop ontvangen wij een kleine commissie, zonder extra kosten voor jou.</p>
-<!--AMAZON:START-->
-<!--AMAZON:END-->
+  <p style="margin-top:10px;font-size:11px">Deze site bevat affiliate links. Bestel je via zo'n link, dan krijgt HondenvoerDeal.nl een commissie van de winkel. Je betaalt geen extra kosten door via onze link te bestellen. De prijs in de winkel is leidend. Commissie bepaalt de volgorde niet.</p>
+  <p style="margin-top:10px;font-size:11px">HondenvoerDeal.nl is een website van StudioPSJ, KvK 71984755. Contact: <a href="mailto:info@hondenvoerdeal.nl" style="color:rgba(255,255,255,.85)">info@hondenvoerdeal.nl</a></p>
+  <p style="margin-top:2px;font-size:11px">Vestigingsadres: TODO vestigingsadres · Btw-identificatienummer: TODO btw-id</p>
+<!--FOOTER:END-->
 </footer>
 
 <script>

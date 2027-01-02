@@ -1,0 +1,211 @@
+﻿<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Zo vergelijken wij | HondenvoerDeal.nl</title>
+  <meta name="description" content="Hoe HondenvoerDeal.nl prijzen vergelijkt: welke winkels, hoe vaak, hoe het totaal en de kiloprijs worden berekend, hoe de volgorde ontstaat en wat commissie betekent."/>
+  <link rel="canonical" href="https://hondenvoerdeal.nl/zo-vergelijken-wij"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://hondenvoerdeal.nl/zo-vergelijken-wij"/>
+  <meta property="og:title" content="Zo vergelijken wij | HondenvoerDeal.nl"/>
+  <meta property="og:description" content="Hoe HondenvoerDeal.nl prijzen vergelijkt, en wat de beperkingen zijn."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <style>
+    :root{--groen:#2d5a27;--groen-mid:#4a7c3f;--groen-licht:#7ab369;--groen-pale:#e8f5e3;--groen-ultra:#f3faf0;--wit:#ffffff;--tekst:#1a2e17;--grijs:#6b7c6a;--rand:#d4e8ce;--schaduw:0 4px 24px rgba(45,90,39,.10)}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'DM Sans',sans-serif;background:var(--groen-ultra);color:var(--tekst);min-height:100vh}
+    header{background:var(--groen);padding:0 20px;position:sticky;top:0;z-index:100;box-shadow:0 2px 20px rgba(0,0,0,.2)}
+    .header-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:64px}
+    .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+    .logo-paw{font-size:24px}
+    .logo-text{display:flex;align-items:baseline;gap:0;line-height:1}
+    .logo-hondenvoer{font-size:18px;font-weight:800;color:#fff;letter-spacing:-0.5px}
+    .logo-deal{font-size:18px;font-weight:900;color:var(--groen-licht);letter-spacing:-0.5px}
+    .logo-nl{font-size:12px;font-weight:500;color:rgba(255,255,255,.55);align-self:flex-end;margin-bottom:1px;margin-left:1px}
+    nav{display:flex;gap:16px}
+    nav a{color:rgba(255,255,255,.8);text-decoration:none;font-size:14px;font-weight:500;padding:6px 12px;border-radius:20px;transition:background .2s}
+    nav a:hover{background:rgba(255,255,255,.12);color:#fff}
+
+    .hero{background:linear-gradient(135deg,var(--groen) 0%,var(--groen-mid) 100%);padding:60px 20px;text-align:center}
+    .hero h1{font-size:clamp(28px,5vw,44px);font-weight:900;color:#fff;line-height:1.1;margin-bottom:14px}
+    .hero h1 em{color:var(--groen-licht);font-style:normal}
+    .hero p{color:rgba(255,255,255,.8);font-size:17px;max-width:520px;margin:0 auto;line-height:1.7}
+
+    .inhoud{max-width:780px;margin:60px auto;padding:0 20px 80px}
+    .sectie{background:var(--wit);border-radius:20px;padding:36px 40px;margin-bottom:24px;box-shadow:var(--schaduw)}
+    @media(max-width:600px){.sectie{padding:28px 24px}}
+    .sectie h2{font-size:22px;font-weight:800;color:var(--tekst);margin-bottom:14px;letter-spacing:-0.5px}
+    .sectie p{font-size:16px;color:#3a4a38;line-height:1.75;margin-bottom:14px}
+    .sectie p:last-child{margin-bottom:0}
+    .sectie ul{list-style:none;padding:0;margin:14px 0}
+    .sectie ul li{padding:10px 0 10px 28px;position:relative;font-size:16px;color:#3a4a38;line-height:1.6;border-bottom:1px solid var(--groen-pale)}
+    .sectie ul li:last-child{border-bottom:none}
+    .sectie ul li::before{content:'🐾';position:absolute;left:0;top:10px;font-size:14px}
+    .icon-sectie{display:flex;gap:8px;align-items:center;margin-bottom:6px}
+    .icon-sectie span{font-size:28px}
+
+    .winkel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;margin-top:16px}
+    .winkel-sub{display:block;font-size:11px;font-weight:500;color:var(--grijs);margin-top:2px}
+    .sectie a{color:var(--groen-mid);font-weight:600}
+    .tabel-wrap{overflow-x:auto;margin:14px 0}
+    .tabel{border-collapse:collapse;width:100%;font-size:13px;color:#3a4a38;line-height:1.5}
+    .tabel th{text-align:left;background:var(--groen-pale);color:var(--groen);font-weight:700;padding:8px 10px}
+    .tabel td{padding:8px 10px;border-bottom:1px solid var(--groen-pale);vertical-align:top}
+    .tabel .klein{font-size:11px;color:var(--grijs)}
+    .sectie h3{font-size:17px;font-weight:800;margin:18px 0 8px}
+    .update-regel{font-weight:700;color:var(--groen)}
+    .winkel-chip{background:var(--groen-pale);border:1.5px solid var(--rand);border-radius:12px;padding:10px 16px;text-align:center;font-size:14px;font-weight:600;color:var(--groen)}
+
+    footer{background:var(--groen);color:rgba(255,255,255,.7);text-align:center;padding:28px 20px;font-size:13px;line-height:1.8}
+    footer nav{display:flex;justify-content:center;gap:20px;margin-top:10px;flex-wrap:wrap}
+    footer nav a{color:rgba(255,255,255,.75);text-decoration:none;font-size:13px}
+    @media(max-width:560px){header nav .nav-home{display:none}.header-inner{flex-wrap:wrap;height:auto;padding:10px 0;row-gap:6px}header nav{gap:4px}header nav a{padding:6px 10px;font-size:13px}}
+  </style>
+  <script defer src="/js/meten.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a class="logo" href="/">
+      <span class="logo-paw">🐾</span>
+      <span class="logo-text">
+        <span class="logo-hondenvoer">Hondenvoer</span><span style="color:var(--groen-licht);font-weight:900">.</span><span class="logo-deal">Deal</span><span class="logo-nl">.nl</span>
+      </span>
+    </a>
+    <nav>
+      <a href="/" class="nav-home">Home</a>
+      <a href="/blog.html">Blog</a>
+      <a href="/over-ons.html">Over ons</a>
+      <a href="/zo-vergelijken-wij">Zo vergelijken wij</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Zo vergelijken <em>wij</em></h1>
+  <p>Hoe de prijzen op HondenvoerDeal.nl tot stand komen, en wat de beperkingen zijn.</p>
+</section>
+
+<main class="inhoud">
+
+  <div class="sectie">
+    <div class="icon-sectie"><span>🏪</span></div>
+    <h2>Welke winkels?</h2>
+    <p>We vergelijken een selectie van webwinkels, niet de hele markt. Op dit moment staan prijzen van deze winkels op de site:</p>
+    <div class="winkel-grid">
+<!--WINKELLIJST:START-->
+<!--WINKELLIJST:END-->
+    </div>
+    <p>Andere winkels staan er niet in. Bij sommige producten staat een zoeklink naar Amazon.nl. Die hoort niet bij de vergelijking: we hebben geen prijzen van Amazon.</p>
+  </div>
+
+  <div class="sectie">
+    <div class="icon-sectie"><span>🕕</span></div>
+    <h2>Hoe vaak halen we prijzen op?</h2>
+    <p>Elke ochtend om 05:00 uur UTC (06:00 uur Nederlandse wintertijd) staat een update gepland. Die haalt de feeds van de winkels op en zet een nieuwe versie van de site online. Huisdierenbazaar heeft geen feed: daar staat 's avonds het lezen van de productpagina's gepland.</p>
+    <p>Bij elke prijs staat wanneer die voor het laatst is bijgewerkt. Lukt het ophalen van een feed niet, dan krijgt die winkel geen nieuwe datum: de prijzen houden hun oude datum. Prijzen ouder dan 48 uur krijgen een markering en tellen niet mee voor de beste prijs. Na 7 dagen tonen we ze niet meer.</p>
+    <p>Bovenaan de pagina's staat "Dagelijks bijgewerkt" alleen als de update de afgelopen 7 dagen elke dag is gelukt en alle feeds actueel zijn. Anders staat daar de datum van de laatste update.</p>
+    <p>Laatste update: <span class="update-regel">
+<!--UPDATE:START-->
+<!--UPDATE:END-->
+</span></p>
+  </div>
+
+  <div class="sectie">
+    <div class="icon-sectie"><span>🧮</span></div>
+    <h2>Hoe berekenen we het totaal en de kiloprijs?</h2>
+    <p>Alle prijzen zijn inclusief btw. Het totaal is de productprijs plus de verzendkosten bij een bestelling van alleen dat product, bezorgd in Nederland (niet op de Waddeneilanden). Bestel je meer tegelijk, dan kan het totaal anders uitvallen, bijvoorbeeld omdat je boven de grens voor gratis verzending komt.</p>
+    <p>De verzendkosten halen we van de verzendpagina van elke winkel:</p>
+<!--VERZENDTABEL:START-->
+<!--VERZENDTABEL:END-->
+    <p>Kennen we de verzendkosten niet, bijvoorbeeld omdat het bedrag onder de laagste schijf of het minimale bestelbedrag ligt, dan staat er "verzendkosten onbekend". Die aanbieding krijgt geen totaal en telt niet mee voor de beste prijs inclusief verzending.</p>
+    <p>De kiloprijs is de productprijs gedeeld door het gewicht, zonder verzendkosten. Het gewicht halen we uit de productnaam. Staat daar geen gewicht in, dan tonen we geen kiloprijs.</p>
+  </div>
+
+  <div class="sectie">
+    <div class="icon-sectie"><span>↕️</span></div>
+    <h2>Hoe komt de volgorde tot stand?</h2>
+    <p>Commissie bepaalt de volgorde niet. We sorteren op prijs inclusief verzending, voor zover bekend.</p>
+    <h3>Op de productpagina</h3>
+    <ul>
+      <li>Eerst de aanbiedingen met bekende verzendkosten, op totaal (productprijs plus verzending).</li>
+      <li>Dan de aanbiedingen met onbekende verzendkosten, op productprijs.</li>
+      <li>Dan prijzen die ouder zijn dan 48 uur of verdacht zijn, op productprijs.</li>
+      <li>Is het bedrag gelijk, dan gaat de laagste productprijs voor en daarna de winkelnaam op alfabet.</li>
+      <li>"Beste prijs inclusief verzending" staat er alleen als er iets te vergelijken valt en geen winkel met onbekende verzendkosten goedkoper kan zijn.</li>
+    </ul>
+    <h3>Op de merkpagina</h3>
+    <p>Je kiest zelf de sortering: meeste winkels, prijs of kiloprijs. Bij een gelijke waarde beslist de productnaam op alfabet.</p>
+    <h3>Hoogste kortingen op de voorpagina</h3>
+    <p>De hoogste korting eerst, ten opzichte van de van-prijs die de winkel zelf opgeeft. Een aanbieding komt er alleen in als het voor dat product ook de laagste prijs is, inclusief verzending voor zover bekend. Maximaal twee per merk.</p>
+  </div>
+
+  <div class="sectie">
+    <div class="icon-sectie"><span>💰</span></div>
+    <h2>Wat betekent commissie?</h2>
+    <p>De meeste links naar winkels zijn affiliate links via Awin, TradeTracker en Daisycon. Bestel je via zo'n link, dan krijgt HondenvoerDeal.nl een commissie van de winkel. Je betaalt geen extra kosten door via onze link te bestellen. De prijs in de winkel is leidend.</p>
+    <p>De links naar Huisdierenbazaar zijn gewone links, zonder commissie. De zoeklink naar Amazon.nl is een partnerlink van het Amazon Partnerprogramma.</p>
+    <p>De vergelijking kent de hoogte van de commissie niet: die staat nergens in de gegevens waarmee we sorteren. Een test in de code controleert dat een andere commissie de volgorde, de beste prijs en de keuze van de hoogste kortingen niet verandert.</p>
+  </div>
+
+  <div class="sectie">
+    <div class="icon-sectie"><span>🔎</span></div>
+    <h2>Wat gebeurt er met verdachte prijzen?</h2>
+    <p>Voordat een prijs op de site komt, controleren we hem. Elk geval dat we afvangen, komt in een logbestand.</p>
+<!--DREMPELS:START-->
+<!--DREMPELS:END-->
+    <p>De doorgestreepte prijs en het kortingspercentage komen uit de feed van de winkel. Dat kan een eerdere prijs of een adviesprijs zijn. We kunnen niet controleren of de winkel het product eerder echt voor die prijs verkocht.</p>
+  </div>
+
+  <div class="sectie">
+    <div class="icon-sectie"><span>⚠️</span></div>
+    <h2>Beperkingen</h2>
+    <ul>
+      <li>We vergelijken een selectie van winkels, niet de hele markt.</li>
+      <li>Een prijs kan in de winkel intussen anders zijn. De prijs in de winkel is leidend.</li>
+      <li>Het totaal geldt voor een bestelling van alleen dat product. Met meer producten, een andere bezorgregio of een kortingscode kan het anders zijn.</li>
+      <li>De verzendkosten controleren we met de hand op de verzendpagina's. Ze kunnen intussen veranderd zijn. De controledatum staat in de tabel hierboven.</li>
+      <li>Bij Huisdierenbazaar noemt de site alleen een bovengrens voor de verzendkosten. Daar is het totaal een bovengrens.</li>
+      <li>Hetzelfde product bij verschillende winkels koppelen we automatisch op naam, gewicht en EAN. Dat gaat soms mis.</li>
+      <li>We geven geen advies over voeding of gezondheid.</li>
+    </ul>
+    <p>Klopt een prijs niet? Bij elk product staat "Klopt deze prijs niet? Meld het". Of mail naar <a href="mailto:info@hondenvoerdeal.nl">info@hondenvoerdeal.nl</a>.</p>
+  </div>
+
+</main>
+
+<footer>
+<!--FOOTER:START-->
+  <p><strong style="color:#fff">HondenvoerDeal.nl</strong> · Prijzen van hondenvoer vergelijken</p>
+  <p>We vergelijken een selectie van webwinkels, niet de hele markt: Brekz · DierenwinkelXL · Huisdierenbazaar · Joybuy · Medpets · Petgamma · Plein.nl · Zooplus</p>
+  <nav style="margin-top:14px;display:flex;justify-content:center;gap:20px;flex-wrap:wrap">
+    <a href="/" style="color:rgba(255,255,255,.8);text-decoration:none">Home</a>
+    <a href="/blog.html" style="color:rgba(255,255,255,.8);text-decoration:none">Blog</a>
+    <a href="/over-ons.html" style="color:rgba(255,255,255,.8);text-decoration:none">Over ons</a>
+    <a href="/zo-vergelijken-wij" style="color:rgba(255,255,255,.8);text-decoration:none">Zo vergelijken wij</a>
+  </nav>
+  <p style="margin-top:10px;font-size:11px">Deze site bevat affiliate links. Bestel je via zo'n link, dan krijgt HondenvoerDeal.nl een commissie van de winkel. Je betaalt geen extra kosten door via onze link te bestellen. De prijs in de winkel is leidend. Commissie bepaalt de volgorde niet.</p>
+  <p style="margin-top:10px;font-size:11px">HondenvoerDeal.nl is een website van StudioPSJ, KvK 71984755. Contact: <a href="mailto:info@hondenvoerdeal.nl" style="color:rgba(255,255,255,.85)">info@hondenvoerdeal.nl</a></p>
+  <p style="margin-top:2px;font-size:11px">Vestigingsadres: TODO vestigingsadres · Btw-identificatienummer: TODO btw-id</p>
+<!--FOOTER:END-->
+</footer>
+
+<!-- Begin TradeTracker SuperTag Code -->
+<script type="text/javascript">
+
+    var _TradeTrackerTagOptions = {
+        t: 'a',
+        s: '511916',
+        chk: '7a6390617dbd18b48127403ce497bff4',
+        overrideOptions: {}
+    };
+
+    (function() {var tt = document.createElement('script'), s = document.getElementsByTagName('script')[0]; tt.setAttribute('type', 'text/javascript'); tt.setAttribute('src', (document.location.protocol == 'https:' ? 'https' : 'http') + '://tm.tradetracker.net/tag?t=' + _TradeTrackerTagOptions.t + '&s=' + _TradeTrackerTagOptions.s + '&chk=' + _TradeTrackerTagOptions.chk); s.parentNode.insertBefore(tt, s);})();
+</script>
+<!-- End TradeTracker SuperTag Code -->
+</body>
+</html>

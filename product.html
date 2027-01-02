@@ -5,7 +5,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Prijsvergelijking | HondenvoerDeal.nl</title>
-  <meta name="description" content="Vergelijk de prijs van dit hondenvoer bij alle grote dierenwinkels." />
+  <meta name="description" content="Vergelijk de prijs van dit hondenvoer bij een selectie van Nederlandse webwinkels, inclusief verzendkosten." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="HondenvoerDeal.nl" />
   <meta property="og:image" content="https://hondenvoerdeal.nl/og-image.png" />
@@ -93,6 +93,8 @@
     .verg-opbouw{font-size:12px;color:var(--grijs);display:block;margin-top:1px}
     .verg-uitleg{font-size:12px;color:var(--grijs);line-height:1.6;margin-top:14px;background:var(--wit);border:1px solid var(--rand);border-radius:12px;padding:12px 16px}
     .verg-uitleg a{color:var(--groen-mid);font-weight:600}
+    .verg-uitleg p+p{margin-top:8px}
+    .meld-link{display:inline-block;margin-top:12px;font-size:13px;font-weight:700;color:var(--groen-mid)}
     .verg-beste-badge{background:var(--groen);color:#fff;font-size:10px;font-weight:700;padding:2px 8px;border-radius:8px;display:inline-block;margin-bottom:3px;letter-spacing:.5px}
     @media(max-width:520px){.verg-rij{flex-wrap:wrap;gap:10px}.verg-btn{width:100%;justify-content:center}}
     /* Amazon: alleen een zoeklink, zonder prijs (prijzen mogen alleen uit de Amazon-API komen) */
@@ -146,16 +148,19 @@
 </div>
 
 <footer>
+<!--FOOTER:START-->
   <p><strong style="color:#fff">HondenvoerDeal.nl</strong> · Prijzen van hondenvoer vergelijken</p>
-  <p>Wij vergelijken Zooplus · Brekz · Medpets · Petsplace · Bol.com · Bitiba en meer</p>
+  <p>We vergelijken een selectie van webwinkels, niet de hele markt: Brekz · DierenwinkelXL · Huisdierenbazaar · Joybuy · Medpets · Petgamma · Plein.nl · Zooplus</p>
   <nav style="margin-top:14px;display:flex;justify-content:center;gap:20px;flex-wrap:wrap">
-    <a href="/" style="color:rgba(255,255,255,.75);text-decoration:none;font-size:13px">🏠 Home</a>
-    <a href="/blog.html" style="color:rgba(255,255,255,.75);text-decoration:none;font-size:13px">📝 Blog</a>
-    <a href="/over-ons.html" style="color:rgba(255,255,255,.75);text-decoration:none;font-size:13px">ℹ️ Over ons</a>
+    <a href="/" style="color:rgba(255,255,255,.8);text-decoration:none">Home</a>
+    <a href="/blog.html" style="color:rgba(255,255,255,.8);text-decoration:none">Blog</a>
+    <a href="/over-ons.html" style="color:rgba(255,255,255,.8);text-decoration:none">Over ons</a>
+    <a href="/zo-vergelijken-wij" style="color:rgba(255,255,255,.8);text-decoration:none">Zo vergelijken wij</a>
   </nav>
-  <p style="margin-top:10px;font-size:11px">Deze site bevat affiliate links. Bij aankoop ontvangen wij een kleine commissie, zonder extra kosten voor jou.</p>
-<!--AMAZON:START-->
-<!--AMAZON:END-->
+  <p style="margin-top:10px;font-size:11px">Deze site bevat affiliate links. Bestel je via zo'n link, dan krijgt HondenvoerDeal.nl een commissie van de winkel. Je betaalt geen extra kosten door via onze link te bestellen. De prijs in de winkel is leidend. Commissie bepaalt de volgorde niet.</p>
+  <p style="margin-top:10px;font-size:11px">HondenvoerDeal.nl is een website van StudioPSJ, KvK 71984755. Contact: <a href="mailto:info@hondenvoerdeal.nl" style="color:rgba(255,255,255,.85)">info@hondenvoerdeal.nl</a></p>
+  <p style="margin-top:2px;font-size:11px">Vestigingsadres: TODO vestigingsadres · Btw-identificatienummer: TODO btw-id</p>
+<!--FOOTER:END-->
 </footer>
 
 <script src="/js/vergelijk.js"></script>
@@ -357,14 +362,18 @@
             <span class="verg-btn">Bekijk →</span>
           </a>`;
         }).join('')}
-        <p class="verg-uitleg">
-          Commissie bepaalt de volgorde niet. We sorteren op prijs inclusief verzending, voor zover bekend.
-          Alle prijzen zijn inclusief btw. Het grote bedrag is het totaal: de productprijs plus de verzendkosten bij een
+        <div class="verg-uitleg">
+          <p>Commissie bepaalt de volgorde niet. We sorteren op prijs inclusief verzending, voor zover bekend.</p>
+          <p>Alle prijzen zijn inclusief btw. Het grote bedrag is het totaal: de productprijs plus de verzendkosten bij een
           bestelling van alleen dit product, bezorgd in Nederland (niet op de Waddeneilanden).
           Verzendkosten volgens de verzendpagina van elke winkel${uitslag.verzendDatum ? `, gecontroleerd op ${Vergelijk.datumTijd(uitslag.verzendDatum + 'T12:00:00Z').replace(/,.*$/, '')}` : ''}.
           Kennen we de verzendkosten niet, dan staat er "verzendkosten onbekend" en telt die winkel niet mee voor de beste prijs.
-          De kiloprijs is berekend op de productprijs, zonder verzendkosten. De prijs in de winkel is leidend.
-        </p>
+          De kiloprijs is berekend op de productprijs, zonder verzendkosten.</p>
+          <p>De knoppen naar de winkels zijn affiliate links. Bestel je via zo'n link, dan krijgt HondenvoerDeal.nl een commissie van de winkel.
+          Je betaalt geen extra kosten door via onze link te bestellen. De prijs in de winkel is leidend.
+          <a href="/zo-vergelijken-wij">Zo vergelijken wij</a></p>
+          <a class="meld-link" href="${meldLink(ref.naam)}">Klopt deze prijs niet? Meld het</a>
+        </div>
         ${AMAZON_TAG ? '<p class="niet-vergeleken-kop">Niet in de prijsvergelijking</p>' : ''}
         ${AMAZON_TAG && ref.amazon ? `
           <a class="verg-rij amazon-rij" href="${escAttr(ref.amazon)}" data-winkel="Amazon" target="_blank" rel="noopener sponsored nofollow">
@@ -388,6 +397,12 @@
       <div class="terug-link">
         <a class="terug-a" href="/${merkSlug}/">← Terug naar alle ${merkNaam} producten</a>
       </div>`;
+  }
+
+  // Mail naar info@ met het product en de pagina in het onderwerp
+  function meldLink(naam) {
+    const onderwerp = `Prijs klopt niet: ${naam} (${location.origin}${location.pathname})`;
+    return `mailto:info@hondenvoerdeal.nl?subject=${encodeURIComponent(onderwerp)}`;
   }
 
   function renderNietGevonden() {

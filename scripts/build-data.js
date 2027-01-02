@@ -21,6 +21,8 @@ const { maakStatus, vorigeStatus, herstelWinkels } = require("../lib/status");
 const Vergelijk = require("../js/vergelijk");
 const VERZENDING = require("../config/verzending.json");
 const { kiesTopDeals } = require("../lib/topdeals");
+const Paginas = require("../lib/paginas");
+const EIGENAAR = require("../config/eigenaar.json");
 
 // De vorige stand (data/status.json) en bij een mislukte feed de vorige aanbiedingen komen van de live site.
 // STATUS_BASIS="" zet dat uit.
@@ -168,7 +170,7 @@ const SOORT_FASE = /^(droogvoer|natvoer|snacks)(\/(puppy|adult|senior))?$/; // d
 const MIN_PRODUCTEN = 3;
 
 function schrijfSitemap(merken, perMerk, dag) {
-  const urls = [{ pad: "/", lastmod: dag }, { pad: "/blog.html" }, { pad: "/over-ons.html" }];
+  const urls = [{ pad: "/", lastmod: dag }, { pad: "/blog.html" }, { pad: "/over-ons.html" }, { pad: "/zo-vergelijken-wij" }];
   for (const f of fs.readdirSync(path.join(ROOT, "blog")).filter(f => f.endsWith(".html")).sort()) urls.push({ pad: `/blog/${f}` });
   for (const m of merken) {
     urls.push({ pad: `/${m.slug}/`, lastmod: dag });
@@ -199,6 +201,9 @@ function updateMelding(status, nu, klasse) {
 
 async function main() {
   const t0 = Date.now();
+  // Gegevens van de eigenaar eerst controleren: een verkeerd btw-nummer mag nooit op de site komen
+  const eigenaarFouten = Paginas.controleerEigenaar(EIGENAAR);
+  if (eigenaarFouten.length) { console.error("config/eigenaar.json: " + eigenaarFouten.join("; ")); process.exit(1); }
   const nu = Date.now();
   const vorige = await vorigeStatus(STATUS_BASIS);
   const { deals, debugInfo, stats } = await haalAlleDeals({ timeoutMs: 180000 });
@@ -321,32 +326,66 @@ async function main() {
         `    <a href="/${m.slug}/">${esc(m.naam)} <span>${m.aantal}</span></a>`).join("\n")}\n  </div>`
     : "");
   index = vervangBlok(index, "TOPDEALS", topDeals.length
-    ? `  <section class="topdeals-sectie">\n  <p class="sectie-titel">Hoogste kortingen volgens de winkels</p>\n  <p class="topdeals-uitleg">Korting ten opzichte van de van-prijs die de winkel zelf opgeeft. Alleen aanbiedingen die voor dat product ook de laagste prijs hebben, inclusief verzending voor zover bekend. Commissie bepaalt de volgorde niet.</p>\n  <div class="topdeals-grid">\n${topDeals.map(dealKaart).join("\n")}\n  </div>\n  </section>`
+    ? `  <section class="topdeals-sectie">\n  <p class="sectie-titel">Hoogste kortingen volgens de winkels</p>\n  <p class="topdeals-uitleg">Korting ten opzichte van de van-prijs die de winkel zelf opgeeft. Alleen aanbiedingen die voor dat product ook de laagste prijs hebben, inclusief verzending voor zover bekend. Commissie bepaalt de volgorde niet. <a href="/zo-vergelijken-wij">Zo vergelijken wij</a></p>\n  <div class="topdeals-grid">\n${topDeals.map(dealKaart).join("\n")}\n  </div>\n  </section>`
     : "");
   index = vervangBlok(index, "OPTIES", opNaam.map(m => `        <option value="${m.slug}">${esc(m.naam)}</option>`).join("\n"));
   index = vervangBlok(index, "STATS", `    <div class="stat"><span class="stat-num">${productenTotaal.toLocaleString("nl-NL")}</span><span class="stat-label">Producten</span></div>
     <div class="stat"><span class="stat-num">${merken.length}</span><span class="stat-label">Merken</span></div>
     <div class="stat"><span class="stat-num">${winkels.length}</span><span class="stat-label">${winkels.length === 1 ? "Winkel" : "Winkels"}</span></div>`);
-  index = vervangBlok(index, "WINKELS", esc(winkels.join(" · ")));
   index = vervangBlok(index, "BLOG", UITGELICHT.map(blogTegel).join("\n"));
-  index = vervangBlok(index, "AMAZON", AMAZON_BLOK);
   index = vervangBlok(index, "UPDATE", updateMelding(status, nu, ""));
   fs.writeFileSync(path.join(ROOT, "index.html"), index);
 
   let sub = fs.readFileSync(path.join(ROOT, "subpage.html"), "utf8");
-  const winkelSlugs = [...new Map(deals.map(d => [d.winkel, d.winkelnaam])).entries()];
+  // Op alfabet, zodat geen winkel vooraan staat omdat zijn feed eerder komt
+  const winkelSlugs = [...new Map(deals.map(d => [d.winkel, d.winkelnaam])).entries()].sort((a, b) => a[1].localeCompare(b[1], "nl"));
   sub = vervangBlok(sub, "WINKELFILTER", winkelSlugs.map(([slug, naam]) =>
     `      <button class="fbtn" data-winkel="${slug}">${esc(naam)}</button>`).join("\n"));
   sub = vervangBlok(sub, "OPTIES", opNaam.map(m => `          <option value="${m.slug}">${esc(m.naam)}</option>`).join("\n"));
-  sub = vervangBlok(sub, "AMAZON", AMAZON_BLOK);
   sub = vervangBlok(sub, "UPDATE", updateMelding(status, nu, "header-badge"));
   fs.writeFileSync(path.join(ROOT, "subpage.html"), sub);
 
   const productPagina = path.join(ROOT, "product.html");
-  let prod = vervangBlok(fs.readFileSync(productPagina, "utf8"), "AMAZON", AMAZON_BLOK);
-  prod = vervangBlok(prod, "UPDATE", updateMelding(status, nu, "header-badge"));
+  let prod = vervangBlok(fs.readFileSync(productPagina, "utf8"), "UPDATE", updateMelding(status, nu, "header-badge"));
   fs.writeFileSync(productPagina, prod);
   console.log(AMAZON_TAG ? `Amazon: zoeklinks aan met tag ${AMAZON_TAG}` : "Amazon: uit (geen AMAZON_TAG)");
+
+  // ── Centrale winkellijst, footer en uitlegpagina's ──
+  // Eén lijst: de winkels waarvan nu prijzen op de site staan (geslaagde feeds, en mislukte feeds waarvan de
+  // prijzen uit de vorige build nog getoond worden)
+  const opSite = winkelSlugs.map(([slug, naam]) => {
+    const feed = FEEDS.find(f => f.winkel === slug) || {};
+    const w = status.winkels[slug] || {};
+    const bron = `${feed.type === "bestand" ? "productpagina's" : "productfeed"}${w.laatsteSucces ? ` · bijgewerkt ${Vergelijk.datumTijd(w.laatsteSucces)}` : ""}${w.status === "mislukt" ? " · laatste poging mislukt" : ""}`;
+    return { slug, naam, bron };
+  });
+  const footer = Paginas.footerHtml({ winkels: opSite.map(w => w.naam), eigenaar: EIGENAAR, amazonBlok: AMAZON_BLOK });
+  const htmlBestanden = ["index.html", "subpage.html", "product.html", "over-ons.html", "blog.html", "zo-vergelijken-wij.html",
+    ...fs.readdirSync(path.join(ROOT, "blog")).filter(f => f.endsWith(".html")).map(f => `blog/${f}`)];
+  for (const f of htmlBestanden) {
+    const pad = path.join(ROOT, f);
+    let html = vervangBlok(fs.readFileSync(pad, "utf8"), "FOOTER", footer);
+    if (f === "over-ons.html") {
+      html = vervangBlok(html, "WINKELTEGELS", Paginas.winkelTegels(opSite, false));
+      html = vervangBlok(html, "EIGENAAR", Paginas.eigenaarBlok(EIGENAAR));
+    }
+    if (f === "zo-vergelijken-wij.html") {
+      html = vervangBlok(html, "WINKELLIJST", Paginas.winkelTegels(opSite, true));
+      html = vervangBlok(html, "UPDATE", updateMelding(status, nu, ""));
+      html = vervangBlok(html, "VERZENDTABEL", Paginas.verzendTabel(VERZENDING, opSite.map(w => w.slug)));
+      html = vervangBlok(html, "DREMPELS", Paginas.drempelLijst(PRIJSCONTROLE));
+    }
+    fs.writeFileSync(pad, html);
+  }
+
+  // Zolang er ergens TODO staat (vestigingsadres of btw-nummer), gaat de site niet live. Op Netlify is
+  // CONTEXT=production bij de echte site: dan stopt de build en blijft de vorige versie online.
+  const metTodo = Paginas.vindTodo(htmlBestanden, f => fs.readFileSync(path.join(ROOT, f), "utf8"));
+  if (metTodo.length) {
+    const melding = `TODO op ${metTodo.length} pagina's (${metTodo.slice(0, 5).join(", ")}${metTodo.length > 5 ? ", …" : ""}). Vul config/eigenaar.json aan.`;
+    if (process.env.CONTEXT === "production") { console.error(`Livegang geblokkeerd: ${melding}`); process.exit(1); }
+    console.warn(`Let op: ${melding} Een productiebuild stopt hierop.`);
+  }
 
   console.log(`Klaar: ${deals.length} aanbiedingen, ${merken.length} merken, ${winkels.length} winkels in ${((Date.now() - t0) / 1000).toFixed(1)}s`);
   if (onbekend.length) console.log("Meest voorkomende onbekende merken:", onbekend.slice(0, 15).map(([k, n]) => `${k} (${n})`).join(", "));
